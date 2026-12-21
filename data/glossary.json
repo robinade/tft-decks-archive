@@ -1,0 +1,9380 @@
+{
+ "meta": {
+  "set": "TFTSet19",
+  "set_name_ko": "프리즘 투어",
+  "patch_scope": "19.2 / 19.2b",
+  "source": "Riot client data for TFTSet19 (release rls-19.2.0.6144448.Set19.Shipping), extracted 2026-12-15; copied from /workspace/tft_19_2_research/set19_*.json",
+  "source_note": "CommunityDragon cdragon/tft/{latest,pbe,16.24} ko_kr/en_us only contain sets up to 18, and its lol stringtable has no Set 19 strings, so the Set 19 client extract is the official-name source.",
+  "cross_check": "Official Korean patch notes: https://teamfighttactics.leagueoflegends.com/ko-kr/news/game-updates/teamfight-tactics-patch-19-2/ and .../teamfight-tactics-patch-19-1/ . They keep HEARTSTEEL, Ionic Spark, True Damage in Latin letters, matching the client data.",
+  "rule": "Only names present in the official data are filled in. Terms without an official source are listed under unverified with ko=null."
+ },
+ "champions": {
+  "The Golden Egg": {
+   "ko": "황금 알",
+   "apiName": "TFT_GoldenEgg",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "金蛋",
+   "in_official_ko_patch_notes": true
+  },
+  "The Tower": {
+   "ko": "탑",
+   "apiName": "DA_TheTower_TrainingDummy",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "高塔",
+   "in_official_ko_patch_notes": false
+  },
+  "Golem": {
+   "ko": "골렘",
+   "apiName": "TFT_BlueGolem",
+   "cost": 1,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "魔像",
+   "in_official_ko_patch_notes": false
+  },
+  "Training Dummy": {
+   "ko": "훈련 봇",
+   "apiName": "DA_TrainingDummy",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "训练假人",
+   "in_official_ko_patch_notes": true
+  },
+  "Ahri": {
+   "ko": "아리",
+   "apiName": "DA_19_Ahri",
+   "cost": 4,
+   "traits_ko": [
+    "K/DA",
+    "안무가"
+   ],
+   "team_planner_code": "3e9",
+   "shop_unit": true,
+   "zh": "阿狸",
+   "in_official_ko_patch_notes": true
+  },
+  "Akali": {
+   "ko": "아칼리",
+   "apiName": "DA_AkaliKDA19",
+   "cost": 5,
+   "traits_ko": [
+    "K/DA"
+   ],
+   "team_planner_code": "3ec",
+   "shop_unit": true,
+   "zh": "阿卡丽",
+   "in_official_ko_patch_notes": true
+  },
+  "Alistar": {
+   "ko": "알리스타",
+   "apiName": "DA_Alistar19",
+   "cost": 4,
+   "traits_ko": [
+    "컨트리"
+   ],
+   "team_planner_code": "3ed",
+   "shop_unit": true,
+   "zh": "阿利斯塔",
+   "in_official_ko_patch_notes": false
+  },
+  "Alune": {
+   "ko": "알룬",
+   "apiName": "DA_Alune19",
+   "cost": 4,
+   "traits_ko": [
+    "HEARTSTEEL",
+    "매니저",
+    "신동"
+   ],
+   "team_planner_code": "3ee",
+   "shop_unit": true,
+   "zh": "拉露恩",
+   "in_official_ko_patch_notes": false
+  },
+  "Amumu": {
+   "ko": "아무무",
+   "apiName": "DA_Amumu19",
+   "cost": 3,
+   "traits_ko": [
+    "이모코어"
+   ],
+   "team_planner_code": "3ef",
+   "shop_unit": true,
+   "zh": "阿木木",
+   "in_official_ko_patch_notes": false
+  },
+  "Annie": {
+   "ko": "애니",
+   "apiName": "DA_Annie19",
+   "cost": 2,
+   "traits_ko": [
+    "Ionic Spark",
+    "비전 마법사",
+    "전쟁기계"
+   ],
+   "team_planner_code": "3f0",
+   "shop_unit": true,
+   "zh": "安妮",
+   "in_official_ko_patch_notes": true
+  },
+  "Aphelios": {
+   "ko": "아펠리오스",
+   "apiName": "DA_Aphelios19",
+   "cost": 5,
+   "traits_ko": [
+    "HEARTSTEEL"
+   ],
+   "team_planner_code": "3f1",
+   "shop_unit": true,
+   "zh": "厄斐琉斯",
+   "in_official_ko_patch_notes": true
+  },
+  "Ashe": {
+   "ko": "애쉬",
+   "apiName": "DA_Ashe19",
+   "cost": 2,
+   "traits_ko": [
+    "비치 팝",
+    "신속타격대"
+   ],
+   "team_planner_code": "3f2",
+   "shop_unit": true,
+   "zh": "艾希",
+   "in_official_ko_patch_notes": true
+  },
+  "Aurora": {
+   "ko": "오로라",
+   "apiName": "DA_Aurora19",
+   "cost": 4,
+   "traits_ko": [
+    "Ionic Spark",
+    "무법자"
+   ],
+   "team_planner_code": "3f3",
+   "shop_unit": true,
+   "zh": "阿萝拉",
+   "in_official_ko_patch_notes": true
+  },
+  "Bard": {
+   "ko": "바드",
+   "apiName": "DA_Bard19",
+   "cost": 3,
+   "traits_ko": [
+    "재즈",
+    "신속타격대"
+   ],
+   "team_planner_code": "3f4",
+   "shop_unit": true,
+   "zh": "巴德",
+   "in_official_ko_patch_notes": true
+  },
+  "MEEP! (Sell us for XP!)": {
+   "ko": "정령! (판매하고 경험치를 받으세요!)",
+   "apiName": "Meep",
+   "cost": 0,
+   "traits_ko": [
+    "재즈",
+    "신속타격대"
+   ],
+   "shop_unit": false,
+   "zh": "木灵！(卖掉我们换取经验！)",
+   "in_official_ko_patch_notes": false
+  },
+  "Accordion": {
+   "ko": "아코디언",
+   "apiName": "DA_BaronNashor19_Accordian",
+   "cost": 2,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "手风琴",
+   "in_official_ko_patch_notes": false
+  },
+  "Cello": {
+   "ko": "첼로",
+   "apiName": "DA_BaronNashor19_Banjo",
+   "cost": 3,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "大提琴",
+   "in_official_ko_patch_notes": false
+  },
+  "Baron Nashor": {
+   "ko": "내셔 남작",
+   "apiName": "DA_BaronNashor19",
+   "cost": 7,
+   "traits_ko": [
+    "원 몬스터 밴드"
+   ],
+   "team_planner_code": "3f5",
+   "shop_unit": true,
+   "zh": "纳什男爵",
+   "in_official_ko_patch_notes": false
+  },
+  "Drum": {
+   "ko": "드럼",
+   "apiName": "DA_BaronNashor19_Drum",
+   "cost": 1,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "鼓",
+   "in_official_ko_patch_notes": false
+  },
+  "Riff Herald": {
+   "ko": "협주의 전령",
+   "apiName": "DA_BaronNashor19_RiftHerald",
+   "cost": 5,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "即兴先锋",
+   "in_official_ko_patch_notes": false
+  },
+  "Trumpet": {
+   "ko": "트럼펫",
+   "apiName": "DA_BaronNashor19_Trumpet",
+   "cost": 4,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "小号",
+   "in_official_ko_patch_notes": false
+  },
+  "Braum": {
+   "ko": "브라움",
+   "apiName": "DA_Braum19",
+   "cost": 3,
+   "traits_ko": [
+    "일류 비트",
+    "전쟁기계"
+   ],
+   "team_planner_code": "3f6",
+   "shop_unit": true,
+   "zh": "布隆",
+   "in_official_ko_patch_notes": true
+  },
+  "Briar": {
+   "ko": "브라이어",
+   "apiName": "DA_Briar19",
+   "cost": 3,
+   "traits_ko": [
+    "Ionic Spark",
+    "학살자"
+   ],
+   "team_planner_code": "3f7",
+   "shop_unit": true,
+   "zh": "贝蕾亚",
+   "in_official_ko_patch_notes": true
+  },
+  "Camille": {
+   "ko": "카밀",
+   "apiName": "DA_Camille19",
+   "cost": 2,
+   "traits_ko": [
+    "락",
+    "학살자"
+   ],
+   "team_planner_code": "3f8",
+   "shop_unit": true,
+   "zh": "卡蜜尔",
+   "in_official_ko_patch_notes": true
+  },
+  "The Beast Who Devours All Song": {
+   "ko": "모든 노래를 삼키는 야수",
+   "apiName": "TFT19_Chogath",
+   "cost": 5,
+   "traits_ko": [],
+   "team_planner_code": "3f9",
+   "shop_unit": false,
+   "zh": "吞噬万曲之兽",
+   "in_official_ko_patch_notes": false
+  },
+  "Draven": {
+   "ko": "드레이븐",
+   "apiName": "DA_Draven19",
+   "cost": 3,
+   "traits_ko": [
+    "일류 비트",
+    "재주꾼"
+   ],
+   "team_planner_code": "3fa",
+   "shop_unit": true,
+   "zh": "德莱文",
+   "in_official_ko_patch_notes": false
+  },
+  "Dr. Mundo": {
+   "ko": "문도 박사",
+   "apiName": "DA_DrMundo19",
+   "cost": 5,
+   "traits_ko": [
+    "음반계 거물",
+    "매니저"
+   ],
+   "team_planner_code": "3fb",
+   "shop_unit": true,
+   "zh": "蒙多医生",
+   "in_official_ko_patch_notes": false
+  },
+  "Ekko": {
+   "ko": "에코",
+   "apiName": "DA_Ekko19",
+   "cost": 3,
+   "traits_ko": [
+    "True Damage",
+    "전쟁기계",
+    "신동"
+   ],
+   "team_planner_code": "3fc",
+   "shop_unit": true,
+   "zh": "艾克",
+   "in_official_ko_patch_notes": true
+  },
+  "Elise": {
+   "ko": "엘리스",
+   "apiName": "TFT19_Elise",
+   "cost": 1,
+   "traits_ko": [
+    "Ionic Spark",
+    "프론트맨"
+   ],
+   "team_planner_code": "3fd",
+   "shop_unit": false,
+   "zh": "伊莉丝",
+   "in_official_ko_patch_notes": true
+  },
+  "Evelynn": {
+   "ko": "이블린",
+   "apiName": "DA_Evelynn19",
+   "cost": 3,
+   "traits_ko": [
+    "K/DA",
+    "무법자"
+   ],
+   "team_planner_code": "3fe",
+   "shop_unit": true,
+   "zh": "伊芙琳",
+   "in_official_ko_patch_notes": true
+  },
+  "Ezreal": {
+   "ko": "이즈리얼",
+   "apiName": "DA_Ezreal19",
+   "cost": 2,
+   "traits_ko": [
+    "HEARTSTEEL",
+    "앙코르"
+   ],
+   "team_planner_code": "3ff",
+   "shop_unit": true,
+   "zh": "伊泽瑞尔",
+   "in_official_ko_patch_notes": true
+  },
+  "Galio": {
+   "ko": "갈리오",
+   "apiName": "DA_Galio19",
+   "cost": 3,
+   "traits_ko": [
+    "재즈",
+    "프론트맨"
+   ],
+   "team_planner_code": "400",
+   "shop_unit": true,
+   "zh": "加里奥",
+   "in_official_ko_patch_notes": true
+  },
+  "Garen": {
+   "ko": "가렌",
+   "apiName": "DA_Garen19",
+   "cost": 4,
+   "traits_ko": [
+    "신스웨이브",
+    "안무가"
+   ],
+   "team_planner_code": "401",
+   "shop_unit": true,
+   "zh": "盖伦",
+   "in_official_ko_patch_notes": true
+  },
+  "Gnar": {
+   "ko": "나르",
+   "apiName": "DA_Gnar19",
+   "cost": 1,
+   "traits_ko": [
+    "펜타킬",
+    "재주꾼"
+   ],
+   "team_planner_code": "402",
+   "shop_unit": true,
+   "zh": "纳尔",
+   "in_official_ko_patch_notes": false
+  },
+  "Gragas": {
+   "ko": "그라가스",
+   "apiName": "DA_Gragas19",
+   "cost": 2,
+   "traits_ko": [
+    "K/DA",
+    "전쟁기계"
+   ],
+   "team_planner_code": "403",
+   "shop_unit": true,
+   "zh": "古拉加斯",
+   "in_official_ko_patch_notes": true
+  },
+  "Graves": {
+   "ko": "그레이브즈",
+   "apiName": "DA_Graves19",
+   "cost": 4,
+   "traits_ko": [
+    "비치 팝",
+    "무법자"
+   ],
+   "team_planner_code": "449",
+   "shop_unit": true,
+   "zh": "格雷福斯",
+   "in_official_ko_patch_notes": true
+  },
+  "Gwen": {
+   "ko": "그웬",
+   "apiName": "DA_Gwen19",
+   "cost": 5,
+   "traits_ko": [
+    "Ionic Spark",
+    "선율의 심장"
+   ],
+   "team_planner_code": "404",
+   "shop_unit": true,
+   "zh": "格温",
+   "in_official_ko_patch_notes": true
+  },
+  "Illaoi": {
+   "ko": "일라오이",
+   "apiName": "DA_Illaoi19",
+   "cost": 2,
+   "traits_ko": [
+    "일류 비트",
+    "프론트맨"
+   ],
+   "team_planner_code": "405",
+   "shop_unit": true,
+   "zh": "俄洛伊",
+   "in_official_ko_patch_notes": false
+  },
+  "Janna": {
+   "ko": "잔나",
+   "apiName": "DA_Janna19",
+   "cost": 5,
+   "traits_ko": [
+    "바람의 축복",
+    "고풍",
+    "신동"
+   ],
+   "team_planner_code": "406",
+   "shop_unit": true,
+   "zh": "迦娜",
+   "in_official_ko_patch_notes": false
+  },
+  "Jax": {
+   "ko": "잭스",
+   "apiName": "DA_Jax19",
+   "cost": 2,
+   "traits_ko": [
+    "EDM",
+    "경호대",
+    "신속타격대"
+   ],
+   "team_planner_code": "407",
+   "shop_unit": true,
+   "zh": "贾克斯",
+   "in_official_ko_patch_notes": true
+  },
+  "Jhin": {
+   "ko": "진",
+   "apiName": "DA_Jhin19",
+   "cost": 4,
+   "traits_ko": [
+    "클래식",
+    "앙코르"
+   ],
+   "team_planner_code": "408",
+   "shop_unit": true,
+   "zh": "烬",
+   "in_official_ko_patch_notes": true
+  },
+  "Jinx": {
+   "ko": "징크스",
+   "apiName": "DA_Jinx19",
+   "cost": 4,
+   "traits_ko": [
+    "Ionic Spark",
+    "스타 제조기"
+   ],
+   "team_planner_code": "409",
+   "shop_unit": true,
+   "zh": "金克丝",
+   "in_official_ko_patch_notes": true
+  },
+  "Kai'Sa": {
+   "ko": "카이사",
+   "apiName": "DA_Kaisa19",
+   "cost": 3,
+   "traits_ko": [
+    "K/DA",
+    "재주꾼"
+   ],
+   "team_planner_code": "40a",
+   "shop_unit": true,
+   "zh": "卡莎",
+   "in_official_ko_patch_notes": true
+  },
+  "Karthus": {
+   "ko": "카서스",
+   "apiName": "DA_Karthus19",
+   "cost": 2,
+   "traits_ko": [
+    "펜타킬",
+    "비전 마법사"
+   ],
+   "team_planner_code": "40b",
+   "shop_unit": true,
+   "zh": "卡尔萨斯",
+   "in_official_ko_patch_notes": true
+  },
+  "Katarina": {
+   "ko": "카타리나",
+   "apiName": "DA_Katarina19",
+   "cost": 1,
+   "traits_ko": [
+    "클래식",
+    "학살자"
+   ],
+   "team_planner_code": "40c",
+   "shop_unit": true,
+   "zh": "卡特琳娜",
+   "in_official_ko_patch_notes": false
+  },
+  "Kayle": {
+   "ko": "케일",
+   "apiName": "DA_Kayle19",
+   "cost": 4,
+   "traits_ko": [
+    "펜타킬",
+    "신속타격대"
+   ],
+   "team_planner_code": "40d",
+   "shop_unit": true,
+   "zh": "凯尔",
+   "in_official_ko_patch_notes": true
+  },
+  "Kayn": {
+   "ko": "케인",
+   "apiName": "DA_Kayn19",
+   "cost": 1,
+   "traits_ko": [
+    "HEARTSTEEL",
+    "학살자"
+   ],
+   "team_planner_code": "40e",
+   "shop_unit": true,
+   "zh": "凯隐",
+   "in_official_ko_patch_notes": true
+  },
+  "Kennen": {
+   "ko": "케넨",
+   "apiName": "DA_Kennen19",
+   "cost": 1,
+   "traits_ko": [
+    "True Damage",
+    "경호대"
+   ],
+   "team_planner_code": "40f",
+   "shop_unit": true,
+   "zh": "凯南",
+   "in_official_ko_patch_notes": false
+  },
+  "Kobuko": {
+   "ko": "코부코",
+   "apiName": "DA_Kobuko19",
+   "cost": 1,
+   "traits_ko": [
+    "하이퍼팝",
+    "프론트맨"
+   ],
+   "team_planner_code": "410",
+   "shop_unit": true,
+   "zh": "可酷伯",
+   "in_official_ko_patch_notes": false
+  },
+  "K'Sante": {
+   "ko": "크산테",
+   "apiName": "DA_KSante19",
+   "cost": 3,
+   "traits_ko": [
+    "HEARTSTEEL",
+    "경호대"
+   ],
+   "team_planner_code": "411",
+   "shop_unit": true,
+   "zh": "奎桑提",
+   "in_official_ko_patch_notes": true
+  },
+  "Lee Sin": {
+   "ko": "리 신",
+   "apiName": "DA_LeeSin19",
+   "cost": 5,
+   "traits_ko": [
+    "고풍"
+   ],
+   "team_planner_code": "44f",
+   "shop_unit": true,
+   "zh": "李青",
+   "in_official_ko_patch_notes": false
+  },
+  "Leona": {
+   "ko": "레오나",
+   "apiName": "DA_Leona19",
+   "cost": 4,
+   "traits_ko": [
+    "K/DA",
+    "경호대",
+    "매니저"
+   ],
+   "team_planner_code": "412",
+   "shop_unit": true,
+   "zh": "蕾欧娜",
+   "in_official_ko_patch_notes": true
+  },
+  "Lillia": {
+   "ko": "릴리아",
+   "apiName": "DA_Lillia19",
+   "cost": 1,
+   "traits_ko": [
+    "K/DA",
+    "경호대"
+   ],
+   "team_planner_code": "413",
+   "shop_unit": true,
+   "zh": "莉莉娅",
+   "in_official_ko_patch_notes": true
+  },
+  "Locke": {
+   "ko": "로크",
+   "apiName": "DA_Locke19",
+   "cost": 4,
+   "traits_ko": [
+    "락",
+    "신속타격대"
+   ],
+   "team_planner_code": "414",
+   "shop_unit": true,
+   "zh": "洛克",
+   "in_official_ko_patch_notes": true
+  },
+  "Lucian": {
+   "ko": "루시안",
+   "apiName": "DA_Lucian19",
+   "cost": 2,
+   "traits_ko": [
+    "재즈",
+    "스타 제조기",
+    "앙코르"
+   ],
+   "team_planner_code": "415",
+   "shop_unit": true,
+   "zh": "卢锡安",
+   "in_official_ko_patch_notes": true
+  },
+  "Lulu": {
+   "ko": "룰루",
+   "apiName": "DA_Lulu19",
+   "cost": 2,
+   "traits_ko": [
+    "하이퍼팝",
+    "안무가"
+   ],
+   "team_planner_code": "416",
+   "shop_unit": true,
+   "zh": "璐璐",
+   "in_official_ko_patch_notes": true
+  },
+  "Lux": {
+   "ko": "럭스",
+   "apiName": "DA_Lux19",
+   "cost": 2,
+   "traits_ko": [
+    "Ionic Spark",
+    "신동"
+   ],
+   "team_planner_code": "417",
+   "shop_unit": true,
+   "zh": "拉克丝",
+   "in_official_ko_patch_notes": false
+  },
+  "Malzahar": {
+   "ko": "말자하",
+   "apiName": "DA_Malzahar19",
+   "cost": 3,
+   "traits_ko": [
+    "작곡가",
+    "신동"
+   ],
+   "team_planner_code": "418",
+   "shop_unit": true,
+   "zh": "玛尔扎哈",
+   "in_official_ko_patch_notes": false
+  },
+  "Mel": {
+   "ko": "멜",
+   "apiName": "DA_Mel19",
+   "cost": 4,
+   "traits_ko": [
+    "R&B",
+    "비전 마법사"
+   ],
+   "team_planner_code": "419",
+   "shop_unit": true,
+   "zh": "梅尔",
+   "in_official_ko_patch_notes": true
+  },
+  "Miss Fortune": {
+   "ko": "미스 포츈",
+   "apiName": "DA_MissFortune19",
+   "cost": 5,
+   "traits_ko": [
+    "8비트",
+    "스타 제조기"
+   ],
+   "team_planner_code": "41a",
+   "shop_unit": true,
+   "zh": "厄运小姐",
+   "in_official_ko_patch_notes": false
+  },
+  "Mordekaiser": {
+   "ko": "모데카이저",
+   "apiName": "DA_Mordekaiser19",
+   "cost": 5,
+   "traits_ko": [
+    "펜타킬"
+   ],
+   "team_planner_code": "44b",
+   "shop_unit": true,
+   "zh": "莫德凯撒",
+   "in_official_ko_patch_notes": false
+  },
+  "Nasus": {
+   "ko": "나서스",
+   "apiName": "DA_Nasus19",
+   "cost": 2,
+   "traits_ko": [
+    "클래식",
+    "경호대"
+   ],
+   "team_planner_code": "44a",
+   "shop_unit": true,
+   "zh": "内瑟斯",
+   "in_official_ko_patch_notes": true
+  },
+  "Neeko": {
+   "ko": "니코",
+   "apiName": "DA_Neeko19",
+   "cost": 1,
+   "traits_ko": [
+    "K/DA",
+    "앙코르",
+    "신동"
+   ],
+   "team_planner_code": "41c",
+   "shop_unit": true,
+   "zh": "妮蔻",
+   "in_official_ko_patch_notes": true
+  },
+  "Nidalee": {
+   "ko": "니달리",
+   "apiName": "DA_Nidalee19",
+   "cost": 5,
+   "traits_ko": [
+    "마리아치",
+    "안무가"
+   ],
+   "team_planner_code": "41d",
+   "shop_unit": true,
+   "zh": "奈德丽",
+   "in_official_ko_patch_notes": true
+  },
+  "Nunu & Willump": {
+   "ko": "누누와 윌럼프",
+   "apiName": "DA_Nunu19",
+   "cost": 5,
+   "traits_ko": [
+    "디스코",
+    "프론트맨"
+   ],
+   "team_planner_code": "41e",
+   "shop_unit": true,
+   "zh": "努努和威朗普",
+   "in_official_ko_patch_notes": false
+  },
+  "Olaf": {
+   "ko": "올라프",
+   "apiName": "DA_Olaf19",
+   "cost": 1,
+   "traits_ko": [
+    "펜타킬",
+    "락",
+    "전쟁기계"
+   ],
+   "team_planner_code": "447",
+   "shop_unit": true,
+   "zh": "奥拉夫",
+   "in_official_ko_patch_notes": false
+  },
+  "Infernal Idol": {
+   "ko": "지옥의 우상",
+   "apiName": "TFT19_Demonvision_InfernalIdol",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "地狱偶像",
+   "in_official_ko_patch_notes": true
+  },
+  "Pyke": {
+   "ko": "파이크",
+   "apiName": "DA_Pyke19",
+   "cost": 5,
+   "traits_ko": [
+    "락",
+    "무법자"
+   ],
+   "team_planner_code": "420",
+   "shop_unit": true,
+   "zh": "派克",
+   "in_official_ko_patch_notes": true
+  },
+  "Qiyana": {
+   "ko": "키아나",
+   "apiName": "DA_Qiyana19",
+   "cost": 2,
+   "traits_ko": [
+    "True Damage",
+    "무법자"
+   ],
+   "team_planner_code": "421",
+   "shop_unit": true,
+   "zh": "奇亚娜",
+   "in_official_ko_patch_notes": true
+  },
+  "Rakan": {
+   "ko": "라칸",
+   "apiName": "DA_Rakan19",
+   "cost": 7,
+   "traits_ko": [
+    "보이 밴드",
+    "안무가"
+   ],
+   "team_planner_code": "448",
+   "shop_unit": true,
+   "zh": "洛",
+   "in_official_ko_patch_notes": true
+  },
+  "Rell": {
+   "ko": "렐",
+   "apiName": "DA_Rell19",
+   "cost": 5,
+   "traits_ko": [
+    "R&B",
+    "비트의 대가"
+   ],
+   "team_planner_code": "422",
+   "shop_unit": true,
+   "zh": "芮尔",
+   "in_official_ko_patch_notes": false
+  },
+  "Renata Glasc": {
+   "ko": "레나타 글라스크",
+   "apiName": "DA_RenataGlasc19",
+   "cost": 2,
+   "traits_ko": [
+    "클래식",
+    "안무가"
+   ],
+   "team_planner_code": "423",
+   "shop_unit": true,
+   "zh": "烈娜塔·戈拉斯克",
+   "in_official_ko_patch_notes": false
+  },
+  "Renekton": {
+   "ko": "레넥톤",
+   "apiName": "DA_Renekton19",
+   "cost": 2,
+   "traits_ko": [
+    "비치 팝",
+    "프론트맨"
+   ],
+   "team_planner_code": "424",
+   "shop_unit": true,
+   "zh": "雷克顿",
+   "in_official_ko_patch_notes": true
+  },
+  "Samira": {
+   "ko": "사미라",
+   "apiName": "DA_Samira19",
+   "cost": 2,
+   "traits_ko": [
+    "클래식",
+    "무법자",
+    "재주꾼"
+   ],
+   "team_planner_code": "425",
+   "shop_unit": true,
+   "zh": "莎弥拉",
+   "in_official_ko_patch_notes": false
+  },
+  "Senna": {
+   "ko": "세나",
+   "apiName": "DA_Senna19",
+   "cost": 3,
+   "traits_ko": [
+    "True Damage",
+    "스타 제조기"
+   ],
+   "team_planner_code": "426",
+   "shop_unit": true,
+   "zh": "赛娜",
+   "in_official_ko_patch_notes": true
+  },
+  "Seraphine": {
+   "ko": "세라핀",
+   "apiName": "DA_Seraphine19_Indie",
+   "cost": 2,
+   "traits_ko": [
+    "인디"
+   ],
+   "team_planner_code": "427",
+   "shop_unit": true,
+   "zh": "萨勒芬妮",
+   "in_official_ko_patch_notes": true
+  },
+  "Sett": {
+   "ko": "세트",
+   "apiName": "DA_Sett19",
+   "cost": 1,
+   "traits_ko": [
+    "HEARTSTEEL",
+    "프론트맨"
+   ],
+   "team_planner_code": "428",
+   "shop_unit": true,
+   "zh": "瑟提",
+   "in_official_ko_patch_notes": true
+  },
+  "Shyvana": {
+   "ko": "쉬바나",
+   "apiName": "DA_Shyvana19",
+   "cost": 4,
+   "traits_ko": [
+    "Ionic Spark",
+    "프론트맨"
+   ],
+   "team_planner_code": "429",
+   "shop_unit": true,
+   "zh": "希瓦娜",
+   "in_official_ko_patch_notes": true
+  },
+  "Smeech": {
+   "ko": "스미치",
+   "apiName": "DA_Smeech19",
+   "cost": 7,
+   "traits_ko": [
+    "재즈",
+    "학살자"
+   ],
+   "team_planner_code": "42a",
+   "shop_unit": true,
+   "zh": "史密奇",
+   "in_official_ko_patch_notes": true
+  },
+  "Sona": {
+   "ko": "소나",
+   "apiName": "DA_Sona19",
+   "cost": 7,
+   "traits_ko": [
+    "프로듀서",
+    "콜라보"
+   ],
+   "team_planner_code": "42c",
+   "shop_unit": true,
+   "zh": "娑娜",
+   "in_official_ko_patch_notes": true
+  },
+  "Swain": {
+   "ko": "스웨인",
+   "apiName": "DA_Swain19",
+   "cost": 3,
+   "traits_ko": [
+    "락",
+    "비전 마법사",
+    "프론트맨"
+   ],
+   "team_planner_code": "42d",
+   "shop_unit": true,
+   "zh": "斯维因",
+   "in_official_ko_patch_notes": true
+  },
+  "Syndra": {
+   "ko": "신드라",
+   "apiName": "DA_Syndra19",
+   "cost": 3,
+   "traits_ko": [
+    "비치 팝",
+    "안무가"
+   ],
+   "team_planner_code": "42e",
+   "shop_unit": true,
+   "zh": "辛德拉",
+   "in_official_ko_patch_notes": true
+  },
+  "Taliyah": {
+   "ko": "탈리야",
+   "apiName": "DA_Taliyah19",
+   "cost": 5,
+   "traits_ko": [
+    "비치 팝",
+    "앙코르"
+   ],
+   "team_planner_code": "42f",
+   "shop_unit": true,
+   "zh": "塔莉垭",
+   "in_official_ko_patch_notes": true
+  },
+  "Taric": {
+   "ko": "타릭",
+   "apiName": "DA_Taric19",
+   "cost": 1,
+   "traits_ko": [
+    "비치 팝",
+    "전쟁기계"
+   ],
+   "team_planner_code": "430",
+   "shop_unit": true,
+   "zh": "塔里克",
+   "in_official_ko_patch_notes": false
+  },
+  "Teemo": {
+   "ko": "티모",
+   "apiName": "DA_Teemo19",
+   "cost": 5,
+   "traits_ko": [
+    "하이퍼팝",
+    "바람잡이"
+   ],
+   "team_planner_code": "431",
+   "shop_unit": true,
+   "zh": "提莫",
+   "in_official_ko_patch_notes": true
+  },
+  "Thresh": {
+   "ko": "쓰레쉬",
+   "apiName": "DA_Thresh19",
+   "cost": 4,
+   "traits_ko": [
+    "클래식",
+    "프론트맨"
+   ],
+   "team_planner_code": "432",
+   "shop_unit": true,
+   "zh": "锤石",
+   "in_official_ko_patch_notes": true
+  },
+  "Tibbers": {
+   "ko": "티버",
+   "apiName": "DA_Tibbers19",
+   "cost": 3,
+   "traits_ko": [
+    "Ionic Spark",
+    "경호대"
+   ],
+   "team_planner_code": "433",
+   "shop_unit": true,
+   "zh": "提伯斯",
+   "in_official_ko_patch_notes": false
+  },
+  "Tristana": {
+   "ko": "트리스타나",
+   "apiName": "DA_Tristana19",
+   "cost": 2,
+   "traits_ko": [
+    "하이퍼팝",
+    "스타 제조기"
+   ],
+   "team_planner_code": "434",
+   "shop_unit": true,
+   "zh": "崔丝塔娜",
+   "in_official_ko_patch_notes": true
+  },
+  "Twisted Fate": {
+   "ko": "트위스티드 페이트",
+   "apiName": "DA_TwistedFate19",
+   "cost": 5,
+   "traits_ko": [
+    "탱고",
+    "재주꾼"
+   ],
+   "team_planner_code": "435",
+   "shop_unit": true,
+   "zh": "崔斯特",
+   "in_official_ko_patch_notes": false
+  },
+  "Varus": {
+   "ko": "바루스",
+   "apiName": "DA_Varus19",
+   "cost": 1,
+   "traits_ko": [
+    "락",
+    "앙코르"
+   ],
+   "team_planner_code": "436",
+   "shop_unit": true,
+   "zh": "韦鲁斯",
+   "in_official_ko_patch_notes": true
+  },
+  "Vayne": {
+   "ko": "베인",
+   "apiName": "DA_Vayne19",
+   "cost": 4,
+   "traits_ko": [
+    "락",
+    "재주꾼"
+   ],
+   "team_planner_code": "437",
+   "shop_unit": true,
+   "zh": "薇恩",
+   "in_official_ko_patch_notes": true
+  },
+  "Vi": {
+   "ko": "바이",
+   "apiName": "DA_Vi19",
+   "cost": 5,
+   "traits_ko": [
+    "EDM",
+    "전쟁기계"
+   ],
+   "team_planner_code": "438",
+   "shop_unit": true,
+   "zh": "蔚",
+   "in_official_ko_patch_notes": true
+  },
+  "Viego": {
+   "ko": "비에고",
+   "apiName": "DA_Viego19",
+   "cost": 3,
+   "traits_ko": [
+    "펜타킬",
+    "안무가",
+    "학살자"
+   ],
+   "team_planner_code": "439",
+   "shop_unit": true,
+   "zh": "佛耶戈",
+   "in_official_ko_patch_notes": true
+  },
+  "Vladimir": {
+   "ko": "블라디미르",
+   "apiName": "DA_Vladimir19",
+   "cost": 5,
+   "traits_ko": [
+    "클래식",
+    "비전 마법사"
+   ],
+   "team_planner_code": "43a",
+   "shop_unit": true,
+   "zh": "弗拉基米尔",
+   "in_official_ko_patch_notes": true
+  },
+  "Wukong": {
+   "ko": "오공",
+   "apiName": "DA_Wukong19",
+   "cost": 4,
+   "traits_ko": [
+    "고풍"
+   ],
+   "team_planner_code": "43b",
+   "shop_unit": true,
+   "zh": "孙悟空",
+   "in_official_ko_patch_notes": false
+  },
+  "Xayah": {
+   "ko": "자야",
+   "apiName": "DA_Xayah19",
+   "cost": 4,
+   "traits_ko": [
+    "고풍",
+    "스타 제조기"
+   ],
+   "team_planner_code": "43c",
+   "shop_unit": true,
+   "zh": "霞",
+   "in_official_ko_patch_notes": false
+  },
+  "Yasuo": {
+   "ko": "야스오",
+   "apiName": "DA_Yasuo19",
+   "cost": 4,
+   "traits_ko": [
+    "True Damage",
+    "학살자"
+   ],
+   "team_planner_code": "43d",
+   "shop_unit": true,
+   "zh": "亚索",
+   "in_official_ko_patch_notes": false
+  },
+  "Yone": {
+   "ko": "요네",
+   "apiName": "DA_Yone19",
+   "cost": 4,
+   "traits_ko": [
+    "HEARTSTEEL",
+    "학살자"
+   ],
+   "team_planner_code": "43e",
+   "shop_unit": true,
+   "zh": "永恩",
+   "in_official_ko_patch_notes": true
+  },
+  "Yorick": {
+   "ko": "요릭",
+   "apiName": "DA_Yorick19",
+   "cost": 4,
+   "traits_ko": [
+    "펜타킬",
+    "전쟁기계"
+   ],
+   "team_planner_code": "43f",
+   "shop_unit": true,
+   "zh": "约里克",
+   "in_official_ko_patch_notes": true
+  },
+  "Yunara": {
+   "ko": "유나라",
+   "apiName": "DA_Yunara19",
+   "cost": 1,
+   "traits_ko": [
+    "Ionic Spark",
+    "신속타격대"
+   ],
+   "team_planner_code": "440",
+   "shop_unit": true,
+   "zh": "芸阿娜",
+   "in_official_ko_patch_notes": true
+  },
+  "Yuumi": {
+   "ko": "유미",
+   "apiName": "DA_Yuumi19",
+   "cost": 4,
+   "traits_ko": [
+    "일류 비트",
+    "앙코르"
+   ],
+   "team_planner_code": "441",
+   "shop_unit": true,
+   "zh": "悠米",
+   "in_official_ko_patch_notes": true
+  },
+  "Zac": {
+   "ko": "자크",
+   "apiName": "DA_Zac19",
+   "cost": 4,
+   "traits_ko": [
+    "비치 팝",
+    "전쟁기계"
+   ],
+   "team_planner_code": "442",
+   "shop_unit": true,
+   "zh": "扎克",
+   "in_official_ko_patch_notes": true
+  },
+  "Zeri": {
+   "ko": "제리",
+   "apiName": "DA_Zeri19",
+   "cost": 5,
+   "traits_ko": [
+    "고스족",
+    "신속타격대"
+   ],
+   "team_planner_code": "443",
+   "shop_unit": true,
+   "zh": "泽丽",
+   "in_official_ko_patch_notes": true
+  },
+  "Ziggs": {
+   "ko": "직스",
+   "apiName": "DA_Ziggs19",
+   "cost": 1,
+   "traits_ko": [
+    "하이퍼팝",
+    "비전 마법사",
+    "신속타격대"
+   ],
+   "team_planner_code": "444",
+   "shop_unit": true,
+   "zh": "吉格斯",
+   "in_official_ko_patch_notes": true
+  },
+  "Zoe": {
+   "ko": "조이",
+   "apiName": "DA_Zoe19",
+   "cost": 1,
+   "traits_ko": [
+    "비치 팝",
+    "비전 마법사"
+   ],
+   "team_planner_code": "445",
+   "shop_unit": true,
+   "zh": "佐伊",
+   "in_official_ko_patch_notes": false
+  },
+  "Ionic Spark Fan": {
+   "ko": "Ionic Spark 팬",
+   "apiName": "DA_19_IonicSparkFan",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "离子火花粉丝",
+   "in_official_ko_patch_notes": false
+  },
+  "Bongos": {
+   "ko": "봉고",
+   "apiName": "TFT19_Bongos",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "邦戈鼓",
+   "in_official_ko_patch_notes": false
+  },
+  "Maracas": {
+   "ko": "마라카스",
+   "apiName": "TFT19_Maracas",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "砂槌",
+   "in_official_ko_patch_notes": false
+  },
+  "Pan Flute": {
+   "ko": "팬플루트",
+   "apiName": "TFT19_Panflute",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "排箫",
+   "in_official_ko_patch_notes": false
+  },
+  "Rainstick": {
+   "ko": "레인스틱",
+   "apiName": "TFT19_Rainstick",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "雨棍",
+   "in_official_ko_patch_notes": false
+  },
+  "Steel Drums": {
+   "ko": "강철 드럼",
+   "apiName": "TFT19_Steeldrum",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "钢鼓",
+   "in_official_ko_patch_notes": false
+  },
+  "Ukelele": {
+   "ko": "우쿨렐레",
+   "apiName": "TFT19_Ukelele",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "尤克里里",
+   "in_official_ko_patch_notes": false
+  },
+  "Pentakill Ghoul": {
+   "ko": "펜타킬 구울",
+   "apiName": "DA_19_Pentakill_Ghoul",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "五杀乐队恶鬼",
+   "in_official_ko_patch_notes": false
+  },
+  "The Iron Maiden": {
+   "ko": "강철의 여인",
+   "apiName": "DA_19_Pentakill_Maiden",
+   "cost": 0,
+   "traits_ko": [],
+   "shop_unit": false,
+   "zh": "铁娘子",
+   "in_official_ko_patch_notes": false
+  }
+ },
+ "traits": {
+  "Freestyle": {
+   "ko": "프리스타일",
+   "apiName": "DA_Akali_TrueDamage19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "说唱女王",
+   "in_official_ko_patch_notes": true
+  },
+  "Country": {
+   "ko": "컨트리",
+   "apiName": "DA_Alistar19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "乡村音乐",
+   "in_official_ko_patch_notes": false
+  },
+  "Emo": {
+   "ko": "이모코어",
+   "apiName": "DA_Amumu19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "EMO",
+   "in_official_ko_patch_notes": false
+  },
+  "One Monster Band": {
+   "ko": "원 몬스터 밴드",
+   "apiName": "DA_BaronNashor19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "一只怪乐团",
+   "in_official_ko_patch_notes": false
+  },
+  "Record Mogul": {
+   "ko": "음반계 거물",
+   "apiName": "DA_DrMundo19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "唱片大亨",
+   "in_official_ko_patch_notes": false
+  },
+  "Synthwave": {
+   "ko": "신스웨이브",
+   "apiName": "DA_Garen19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "合成器浪潮",
+   "in_official_ko_patch_notes": false
+  },
+  "Melodic Heart": {
+   "ko": "선율의 심장",
+   "apiName": "DA_Gwen19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "灵罗吉他",
+   "in_official_ko_patch_notes": false
+  },
+  "Windblessed": {
+   "ko": "바람의 축복",
+   "apiName": "DA_Janna19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "乐风仙子",
+   "in_official_ko_patch_notes": false
+  },
+  "Composer": {
+   "ko": "작곡가",
+   "apiName": "DA_Malzahar19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "作曲家",
+   "in_official_ko_patch_notes": false
+  },
+  "8-Bit": {
+   "ko": "8비트",
+   "apiName": "DA_MissFortune19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "8比特音乐",
+   "in_official_ko_patch_notes": false
+  },
+  "Mariachi": {
+   "ko": "마리아치",
+   "apiName": "DA_Nidalee19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "马里亚奇",
+   "in_official_ko_patch_notes": false
+  },
+  "Disco": {
+   "ko": "디스코",
+   "apiName": "DA_Nunu19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "迪斯科",
+   "in_official_ko_patch_notes": true
+  },
+  "Boy Band": {
+   "ko": "보이 밴드",
+   "apiName": "DA_Rakan19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "幻翎BOYS",
+   "in_official_ko_patch_notes": false
+  },
+  "Beat Master": {
+   "ko": "비트의 대가",
+   "apiName": "DA_Rell19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "节奏大师",
+   "in_official_ko_patch_notes": false
+  },
+  "Indie": {
+   "ko": "인디",
+   "apiName": "DA_Seraphine19_IndieTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "独立音乐人",
+   "in_official_ko_patch_notes": false
+  },
+  "Rising Star": {
+   "ko": "떠오르는 별",
+   "apiName": "DA_Seraphine19_RisingStarTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "明日新星",
+   "in_official_ko_patch_notes": false
+  },
+  "Superstar": {
+   "ko": "슈퍼스타",
+   "apiName": "DA_Seraphine19_SuperstarTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "超级巨星",
+   "in_official_ko_patch_notes": true
+  },
+  "Producer": {
+   "ko": "프로듀서",
+   "apiName": "DA_Sona19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "音乐总监",
+   "in_official_ko_patch_notes": false
+  },
+  "Hype Man": {
+   "ko": "바람잡이",
+   "apiName": "DA_Teemo19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "气氛大王",
+   "in_official_ko_patch_notes": false
+  },
+  "Tango": {
+   "ko": "탱고",
+   "apiName": "DA_TwistedFate19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "探戈",
+   "in_official_ko_patch_notes": false
+  },
+  "Goth": {
+   "ko": "고스족",
+   "apiName": "DA_Zeri19_UniqueTrait",
+   "type": "unique",
+   "breakpoints": [
+    1
+   ],
+   "zh": "哥特",
+   "in_official_ko_patch_notes": false
+  },
+  "Arcanist": {
+   "ko": "비전 마법사",
+   "apiName": "DA_Arcanist19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "zh": "法师",
+   "in_official_ko_patch_notes": false
+  },
+  "Bodyguard": {
+   "ko": "경호대",
+   "apiName": "DA_Bodyguard19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "zh": "护卫",
+   "in_official_ko_patch_notes": true
+  },
+  "Choreographer": {
+   "ko": "안무가",
+   "apiName": "DA_Choreographer19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "zh": "编舞师",
+   "in_official_ko_patch_notes": false
+  },
+  "Collab": {
+   "ko": "콜라보",
+   "apiName": "DA_Collab19",
+   "type": "class",
+   "breakpoints": [
+    3,
+    5
+   ],
+   "zh": "合奏",
+   "in_official_ko_patch_notes": true
+  },
+  "Rock": {
+   "ko": "락",
+   "apiName": "DA_DemonVision19",
+   "type": null,
+   "breakpoints": [
+    3,
+    4,
+    5,
+    7
+   ],
+   "zh": "摇滚恶魔",
+   "in_official_ko_patch_notes": true
+  },
+  "EDM": {
+   "ko": "EDM",
+   "apiName": "DA_EDM19",
+   "type": null,
+   "breakpoints": [
+    2
+   ],
+   "zh": "电子舞曲",
+   "in_official_ko_patch_notes": true
+  },
+  "Encore": {
+   "ko": "앙코르",
+   "apiName": "DA_Encore19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    4
+   ],
+   "zh": "安可",
+   "in_official_ko_patch_notes": true
+  },
+  "Frontman": {
+   "ko": "프론트맨",
+   "apiName": "DA_Frontman19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "zh": "主唱",
+   "in_official_ko_patch_notes": false
+  },
+  "Hyperpop": {
+   "ko": "하이퍼팝",
+   "apiName": "DA_GlitterBomb19",
+   "type": null,
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "zh": "高能流行",
+   "in_official_ko_patch_notes": true
+  },
+  "Heartsteel": {
+   "ko": "HEARTSTEEL",
+   "apiName": "DA_Heartsteel19",
+   "type": null,
+   "breakpoints": [
+    1,
+    3,
+    5,
+    7,
+    7
+   ],
+   "zh": "心之钢",
+   "in_official_ko_patch_notes": true
+  },
+  "Gu Feng": {
+   "ko": "고풍",
+   "apiName": "DA_Heavenscale19",
+   "type": null,
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "zh": "国风",
+   "in_official_ko_patch_notes": false
+  },
+  "Hitmaker": {
+   "ko": "스타 제조기",
+   "apiName": "DA_Hitmaker19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    4
+   ],
+   "zh": "音乐制作人",
+   "in_official_ko_patch_notes": false
+  },
+  "Illbeats": {
+   "ko": "일류 비트",
+   "apiName": "DA_Illbeats19",
+   "type": null,
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "zh": "大触打击乐",
+   "in_official_ko_patch_notes": false
+  },
+  "Ionic Spark": {
+   "ko": "Ionic Spark",
+   "apiName": "DA_IonicSpark19",
+   "type": "origin",
+   "breakpoints": [
+    3,
+    5,
+    7,
+    10
+   ],
+   "zh": "离子火花",
+   "in_official_ko_patch_notes": true
+  },
+  "Jazz": {
+   "ko": "재즈",
+   "apiName": "DA_Jazz19",
+   "type": null,
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "zh": "爵士乐",
+   "in_official_ko_patch_notes": true
+  },
+  "Juggernaut": {
+   "ko": "전쟁기계",
+   "apiName": "DA_Juggernaut19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "zh": "主宰",
+   "in_official_ko_patch_notes": false
+  },
+  "K/DA": {
+   "ko": "K/DA",
+   "apiName": "DA_KDA19",
+   "type": null,
+   "breakpoints": [
+    3,
+    5,
+    7,
+    10,
+    13,
+    15,
+    21
+   ],
+   "zh": "K/DA",
+   "in_official_ko_patch_notes": true
+  },
+  "Manager": {
+   "ko": "매니저",
+   "apiName": "DA_Manager19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "zh": "经纪人",
+   "in_official_ko_patch_notes": false
+  },
+  "Slayer": {
+   "ko": "학살자",
+   "apiName": "DA_Mosher19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "zh": "舞者",
+   "in_official_ko_patch_notes": true
+  },
+  "Mystical Instrument": {
+   "ko": "신비로운 악기",
+   "apiName": "DA_MysticInstrument19",
+   "type": "class",
+   "breakpoints": [
+    0
+   ],
+   "zh": "神秘乐器",
+   "in_official_ko_patch_notes": false
+  },
+  "Beach Pop": {
+   "ko": "비치 팝",
+   "apiName": "DA_OceanSong19",
+   "type": null,
+   "breakpoints": [
+    0
+   ],
+   "zh": "海之歌",
+   "in_official_ko_patch_notes": false
+  },
+  "Pentakill": {
+   "ko": "펜타킬",
+   "apiName": "DA_Pentakill19",
+   "type": null,
+   "breakpoints": [
+    3,
+    5,
+    7,
+    7
+   ],
+   "zh": "五杀乐队",
+   "in_official_ko_patch_notes": true
+  },
+  "Prodigy": {
+   "ko": "신동",
+   "apiName": "DA_Prodigy19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "zh": "天才",
+   "in_official_ko_patch_notes": false
+  },
+  "Renegade": {
+   "ko": "무법자",
+   "apiName": "DA_Renegade19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "zh": "非主流",
+   "in_official_ko_patch_notes": true
+  },
+  "R&B": {
+   "ko": "R&B",
+   "apiName": "DA_RnB19",
+   "type": "unique",
+   "breakpoints": [
+    1,
+    2
+   ],
+   "zh": "R&B",
+   "in_official_ko_patch_notes": false
+  },
+  "Swiftstriker": {
+   "ko": "신속타격대",
+   "apiName": "DA_Swiftstriker19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "zh": "迅击鼓手",
+   "in_official_ko_patch_notes": true
+  },
+  "Trickshot": {
+   "ko": "재주꾼",
+   "apiName": "DA_Trickshot19",
+   "type": "class",
+   "breakpoints": [
+    2,
+    3,
+    4
+   ],
+   "zh": "花式射手",
+   "in_official_ko_patch_notes": false
+  },
+  "True Damage": {
+   "ko": "True Damage",
+   "apiName": "DA_TrueDamage19",
+   "type": null,
+   "breakpoints": [
+    3,
+    3,
+    5,
+    5,
+    5,
+    5
+   ],
+   "zh": "真实伤害",
+   "in_official_ko_patch_notes": true
+  },
+  "Classical": {
+   "ko": "클래식",
+   "apiName": "DA_Virtuosos19",
+   "type": null,
+   "breakpoints": [
+    2,
+    4,
+    6
+   ],
+   "zh": "古典乐",
+   "in_official_ko_patch_notes": true
+  }
+ },
+ "items": {
+  "Chalice of Power": {
+   "ko": "힘의 성배",
+   "apiName": "DA_ChaliceOfPower",
+   "zh": "能量圣杯",
+   "in_official_ko_patch_notes": false
+  },
+  "Randuin's Omen": {
+   "ko": "란두인의 예언",
+   "apiName": "DA_RanduinsOmen",
+   "zh": "兰顿之兆",
+   "in_official_ko_patch_notes": false
+  },
+  "Zeke's Herald": {
+   "ko": "지크의 전령",
+   "apiName": "DA_ZekesHerald",
+   "zh": "基克的先驱",
+   "in_official_ko_patch_notes": false
+  },
+  "Zz'Rot Portal": {
+   "ko": "즈롯 차원문",
+   "apiName": "DA_ZZRotPortal",
+   "zh": "兹若特传送门",
+   "in_official_ko_patch_notes": false
+  },
+  "Adaptive Helm": {
+   "ko": "적응형 투구",
+   "apiName": "DA_AdaptiveHelm",
+   "zh": "适应性头盔",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Adaptive Helm": {
+   "ko": "찬란한 적응형 투구",
+   "apiName": "DA_AdaptiveHelm_Radiant",
+   "zh": "光明版适应性头盔",
+   "in_official_ko_patch_notes": false
+  },
+  "Archangel's Staff": {
+   "ko": "대천사의 지팡이",
+   "apiName": "DA_ArchangelsStaff",
+   "zh": "大天使之杖",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Archangel's Staff": {
+   "ko": "찬란한 대천사의 지팡이",
+   "apiName": "DA_ArchangelsStaffRadiant",
+   "zh": "光明版大天使之杖",
+   "in_official_ko_patch_notes": true
+  },
+  "Aegis of Dawn": {
+   "ko": "새벽의 방패",
+   "apiName": "DA_Artifact_AegisOfDawn",
+   "zh": "黎明圣盾",
+   "in_official_ko_patch_notes": false
+  },
+  "Aegis of Dusk": {
+   "ko": "황혼의 방패",
+   "apiName": "DA_Artifact_AegisOfDusk",
+   "zh": "黄昏圣盾",
+   "in_official_ko_patch_notes": false
+  },
+  "Blighting Jewel": {
+   "ko": "역병의 보석",
+   "apiName": "DA_Artifact_BlightingJewel",
+   "zh": "枯萎珠宝",
+   "in_official_ko_patch_notes": true
+  },
+  "Cappa Juice": {
+   "ko": "카파 주스",
+   "apiName": "DA_Artifact_CappaJuice",
+   "zh": "帽子饮品",
+   "in_official_ko_patch_notes": true
+  },
+  "Dawncore": {
+   "ko": "새벽심장",
+   "apiName": "DA_Artifact_Dawncore",
+   "zh": "黎明核心",
+   "in_official_ko_patch_notes": false
+  },
+  "Death's Defiance": {
+   "ko": "죽음의 저항",
+   "apiName": "DA_Artifact_DeathsDefiance",
+   "zh": "死亡蔑视",
+   "in_official_ko_patch_notes": true
+  },
+  "Eternal Pact": {
+   "ko": "영원한 서약",
+   "apiName": "DA_Artifact_EternalPact",
+   "zh": "永恒契约",
+   "in_official_ko_patch_notes": true
+  },
+  "Fishbones": {
+   "ko": "생선대가리",
+   "apiName": "DA_Artifact_Fishbones",
+   "zh": "鱼骨头",
+   "in_official_ko_patch_notes": false
+  },
+  "Forbidden Idol": {
+   "ko": "금지된 우상",
+   "apiName": "DA_Artifact_ForbiddenIdol",
+   "zh": "禁忌雕像",
+   "in_official_ko_patch_notes": true
+  },
+  "Gambler's Blade": {
+   "ko": "도박꾼의 칼날",
+   "apiName": "DA_Artifact_GamblersBlade",
+   "zh": "投机者之刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Gold Collector": {
+   "ko": "황금 징수의 총",
+   "apiName": "DA_Artifact_GoldCollector",
+   "zh": "金币收集者",
+   "in_official_ko_patch_notes": false
+  },
+  "Hellfire Hatchet": {
+   "ko": "지옥불 손도끼",
+   "apiName": "DA_Artifact_HellfireHatchet",
+   "zh": "恶火小斧",
+   "in_official_ko_patch_notes": false
+  },
+  "Horizon Focus": {
+   "ko": "지평선의 초점",
+   "apiName": "DA_Artifact_HorizonFocus",
+   "zh": "视界专注",
+   "in_official_ko_patch_notes": false
+  },
+  "Hullcrusher": {
+   "ko": "선체분쇄자",
+   "apiName": "DA_Artifact_Hullcrusher",
+   "zh": "碎舰者",
+   "in_official_ko_patch_notes": false
+  },
+  "Infinity Force": {
+   "ko": "무한한 삼위일체",
+   "apiName": "DA_Artifact_InfinityForce",
+   "zh": "三相之力",
+   "in_official_ko_patch_notes": false
+  },
+  "Lich Bane": {
+   "ko": "리치베인",
+   "apiName": "DA_Artifact_LichBane",
+   "zh": "巫妖之祸",
+   "in_official_ko_patch_notes": true
+  },
+  "Lightshield Crest": {
+   "ko": "라이트실드 문장",
+   "apiName": "DA_Artifact_LightshieldCrest",
+   "zh": "光盾徽章",
+   "in_official_ko_patch_notes": true
+  },
+  "Luden's Tempest": {
+   "ko": "루덴의 폭풍",
+   "apiName": "DA_Artifact_LudensTempest",
+   "zh": "卢登的激荡",
+   "in_official_ko_patch_notes": false
+  },
+  "Manazane": {
+   "ko": "마나자네",
+   "apiName": "DA_Artifact_Manazane",
+   "zh": "魔蕴",
+   "in_official_ko_patch_notes": false
+  },
+  "Mittens": {
+   "ko": "방한 장갑",
+   "apiName": "DA_Artifact_Mittens",
+   "zh": "连指手套",
+   "in_official_ko_patch_notes": false
+  },
+  "Mogul's Mail": {
+   "ko": "거물의 갑옷",
+   "apiName": "DA_Artifact_MogulsMail",
+   "zh": "大亨之铠",
+   "in_official_ko_patch_notes": false
+  },
+  "Flickerblades": {
+   "ko": "명멸검",
+   "apiName": "DA_Artifact_NavoriFlickerblade",
+   "zh": "纳沃利烁刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Rapid Firecannon": {
+   "ko": "고속 연사포",
+   "apiName": "DA_Artifact_RapidFireCannon",
+   "zh": "疾射火炮",
+   "in_official_ko_patch_notes": false
+  },
+  "Seeker's Armguard": {
+   "ko": "추적자의 팔목 보호대",
+   "apiName": "DA_Artifact_SeekersArmguard",
+   "zh": "探索者的护臂",
+   "in_official_ko_patch_notes": true
+  },
+  "Silvermere Dawn": {
+   "ko": "은빛 여명",
+   "apiName": "DA_Artifact_SilvermereDawn",
+   "zh": "密银黎明",
+   "in_official_ko_patch_notes": false
+  },
+  "Sniper's Focus": {
+   "ko": "저격수의 집중",
+   "apiName": "DA_Artifact_SnipersFocus",
+   "zh": "狙击手的专注",
+   "in_official_ko_patch_notes": false
+  },
+  "Statikk Shiv": {
+   "ko": "스태틱의 단검",
+   "apiName": "DA_Artifact_StatikkShiv",
+   "zh": "斯塔缇克电刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Talisman of Ascension": {
+   "ko": "승천의 부적",
+   "apiName": "DA_Item_Artifact_TalismanOfAscension",
+   "zh": "飞升护符",
+   "in_official_ko_patch_notes": true
+  },
+  "The Indomitable": {
+   "ko": "불굴",
+   "apiName": "DA_Artifact_TheIndomitable",
+   "zh": "顽强不屈",
+   "in_official_ko_patch_notes": true
+  },
+  "Titanic Hydra": {
+   "ko": "거대한 히드라",
+   "apiName": "DA_Artifact_TitanicHydra",
+   "zh": "巨型九头蛇",
+   "in_official_ko_patch_notes": false
+  },
+  "Void Gauntlet": {
+   "ko": "공허 건틀릿",
+   "apiName": "DA_Artifact_VoidGauntlet",
+   "zh": "虚空护手",
+   "in_official_ko_patch_notes": true
+  },
+  "Wit's End": {
+   "ko": "마법사의 최후",
+   "apiName": "DA_Artifact_WitsEnd",
+   "zh": "智慧末刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Zhonya's Paradox": {
+   "ko": "존야의 역설",
+   "apiName": "DA_Artifact_ZhonyasParadox",
+   "zh": "中娅悖论",
+   "in_official_ko_patch_notes": true
+  },
+  "Bloodthirster": {
+   "ko": "피바라기",
+   "apiName": "DA_Bloodthirster",
+   "zh": "饮血剑",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Bloodthirster": {
+   "ko": "찬란한 피바라기",
+   "apiName": "DA_BloodthirsterRadiant",
+   "zh": "光明版饮血剑",
+   "in_official_ko_patch_notes": true
+  },
+  "Blue Buff": {
+   "ko": "푸른 파수꾼",
+   "apiName": "DA_BlueBuff",
+   "zh": "蓝霸符",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Blue Buff": {
+   "ko": "찬란한 푸른 파수꾼",
+   "apiName": "DA_BlueBuffRadiant",
+   "zh": "光明版蓝霸符",
+   "in_official_ko_patch_notes": true
+  },
+  "Bramble Vest": {
+   "ko": "덤불 조끼",
+   "apiName": "DA_BrambleVest",
+   "zh": "棘刺背心",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Bramble Vest": {
+   "ko": "찬란한 덤불 조끼",
+   "apiName": "DA_BrambleVestRadiant",
+   "zh": "光明版棘刺背心",
+   "in_official_ko_patch_notes": true
+  },
+  "B.F. Sword": {
+   "ko": "B.F. 대검",
+   "apiName": "DA_Component_BFSword",
+   "zh": "暴风大剑",
+   "in_official_ko_patch_notes": false
+  },
+  "Chain Vest": {
+   "ko": "쇠사슬 조끼",
+   "apiName": "DA_Component_ChainVest",
+   "zh": "锁子甲",
+   "in_official_ko_patch_notes": false
+  },
+  "Frying Pan": {
+   "ko": "프라이팬",
+   "apiName": "DA_Component_FryingPan",
+   "zh": "金锅锅",
+   "in_official_ko_patch_notes": false
+  },
+  "Giant's Belt": {
+   "ko": "거인의 허리띠",
+   "apiName": "DA_Component_GiantsBelt",
+   "zh": "巨人腰带",
+   "in_official_ko_patch_notes": false
+  },
+  "Needlessly Large Rod": {
+   "ko": "쓸데없이 큰 지팡이",
+   "apiName": "DA_Component_NeedlesslyLargeRod",
+   "zh": "无用大棒",
+   "in_official_ko_patch_notes": false
+  },
+  "Negatron Cloak": {
+   "ko": "음전자 망토",
+   "apiName": "DA_Component_NegatronCloak",
+   "zh": "负极斗篷",
+   "in_official_ko_patch_notes": false
+  },
+  "Recurve Bow": {
+   "ko": "곡궁",
+   "apiName": "DA_Component_RecurveBow",
+   "zh": "反曲之弓",
+   "in_official_ko_patch_notes": true
+  },
+  "Sparring Gloves": {
+   "ko": "연습용 장갑",
+   "apiName": "DA_Component_SparringGloves",
+   "zh": "拳套",
+   "in_official_ko_patch_notes": false
+  },
+  "Spatula": {
+   "ko": "뒤집개",
+   "apiName": "DA_Component_Spatula",
+   "zh": "金铲铲",
+   "in_official_ko_patch_notes": false
+  },
+  "Tear Of The Goddess": {
+   "ko": "여신의 눈물",
+   "apiName": "DA_Component_TearOfTheGoddess",
+   "zh": "女神之泪",
+   "in_official_ko_patch_notes": false
+  },
+  "Crownguard": {
+   "ko": "크라운가드",
+   "apiName": "DA_Crownguard",
+   "zh": "冕卫",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Crownguard": {
+   "ko": "찬란한 크라운가드",
+   "apiName": "DA_CrownguardRadiant",
+   "zh": "光明版冕卫",
+   "in_official_ko_patch_notes": true
+  },
+  "Deathblade": {
+   "ko": "죽음의 검",
+   "apiName": "DA_Deathblade",
+   "zh": "死亡之刃",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Deathblade": {
+   "ko": "찬란한 죽음의 검",
+   "apiName": "DA_DeathbladeRadiant",
+   "zh": "光明版死亡之刃",
+   "in_official_ko_patch_notes": true
+  },
+  "Dragon's Claw": {
+   "ko": "용의 발톱",
+   "apiName": "DA_DragonsClaw",
+   "zh": "巨龙之爪",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Dragon's Claw": {
+   "ko": "찬란한 용의 발톱",
+   "apiName": "DA_DragonsClawRadiant",
+   "zh": "光明版巨龙之爪",
+   "in_official_ko_patch_notes": false
+  },
+  "Edge of Night": {
+   "ko": "밤의 끝자락",
+   "apiName": "DA_EdgeOfNight",
+   "zh": "夜之锋刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Edge of Night": {
+   "ko": "찬란한 밤의 끝자락",
+   "apiName": "DA_EdgeOfNightRadiant",
+   "zh": "光明版夜之锋刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Evenshroud": {
+   "ko": "저녁갑주",
+   "apiName": "DA_Evenshroud",
+   "zh": "薄暮法袍",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Evenshroud": {
+   "ko": "찬란한 저녁갑주",
+   "apiName": "DA_EvenshroudRadiant",
+   "zh": "光明版薄暮法袍",
+   "in_official_ko_patch_notes": true
+  },
+  "Gargoyle Stoneplate": {
+   "ko": "가고일 돌갑옷",
+   "apiName": "DA_GargoyleStoneplate",
+   "zh": "石像鬼石板甲",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Gargoyle Stoneplate": {
+   "ko": "찬란한 가고일 돌갑옷",
+   "apiName": "DA_GargoyleStoneplate_Radiant",
+   "zh": "光明版石像鬼石板甲",
+   "in_official_ko_patch_notes": false
+  },
+  "Giant Slayer": {
+   "ko": "거인 학살자",
+   "apiName": "DA_GiantSlayer",
+   "zh": "巨人杀手",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Giant Slayer": {
+   "ko": "찬란한 거인 학살자",
+   "apiName": "DA_GiantSlayer_Radiant",
+   "zh": "光明版巨人杀手",
+   "in_official_ko_patch_notes": false
+  },
+  "Guinsoo's Rageblade": {
+   "ko": "구인수의 격노검",
+   "apiName": "DA_GuinsoosRageblade",
+   "zh": "鬼索的狂暴之刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Guinsoo's Rageblade": {
+   "ko": "찬란한 구인수의 격노검",
+   "apiName": "DA_GuinsoosRagebladeRadiant",
+   "zh": "光明版鬼索的狂暴之刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Hand Of Justice": {
+   "ko": "정의의 손길",
+   "apiName": "DA_HandOfJustice",
+   "zh": "正义之手",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Hand of Justice": {
+   "ko": "찬란한 정의의 손길",
+   "apiName": "DA_HandOfJusticeRadiant",
+   "zh": "光明版正义之手",
+   "in_official_ko_patch_notes": false
+  },
+  "Hextech Gunblade": {
+   "ko": "마법공학 총검",
+   "apiName": "DA_HextechGunblade",
+   "zh": "海克斯科技枪刃",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Hextech Gunblade": {
+   "ko": "찬란한 마법공학 총검",
+   "apiName": "DA_HextechGunbladeRadiant",
+   "zh": "光明版海克斯科技枪刃",
+   "in_official_ko_patch_notes": true
+  },
+  "Infinity Edge": {
+   "ko": "무한의 대검",
+   "apiName": "DA_InfinityEdge",
+   "zh": "无尽之刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Infinity Edge": {
+   "ko": "찬란한 무한의 대검",
+   "apiName": "DA_InfinityEdgeRadiant",
+   "zh": "光明版无尽之刃",
+   "in_official_ko_patch_notes": false
+  },
+  "Ionic Spark": {
+   "ko": "이온 충격기",
+   "apiName": "DA_IonicSpark",
+   "zh": "离子火花",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Ionic Spark": {
+   "ko": "찬란한 이온 충격기",
+   "apiName": "DA_IonicSparkRadiant",
+   "zh": "光明版离子火花",
+   "in_official_ko_patch_notes": true
+  },
+  "Jeweled Gauntlet": {
+   "ko": "보석 건틀릿",
+   "apiName": "DA_JeweledGauntlet",
+   "zh": "珠光护手",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Jeweled Gauntlet": {
+   "ko": "찬란한 보석 건틀릿",
+   "apiName": "DA_JeweledGauntletRadiant",
+   "zh": "光明版珠光护手",
+   "in_official_ko_patch_notes": false
+  },
+  "Kraken's Fury": {
+   "ko": "크라켄의 분노",
+   "apiName": "DA_KrakensFury",
+   "zh": "海妖之怒",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Kraken's Fury": {
+   "ko": "찬란한 크라켄의 분노",
+   "apiName": "DA_KrakensFury_Radiant",
+   "zh": "光明版海妖之怒",
+   "in_official_ko_patch_notes": false
+  },
+  "Last Whisper": {
+   "ko": "최후의 속삭임",
+   "apiName": "DA_LastWhisper",
+   "zh": "最后的轻语",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Last Whisper": {
+   "ko": "찬란한 최후의 속삭임",
+   "apiName": "DA_LastWhisperRadiant",
+   "zh": "光明版最后的轻语",
+   "in_official_ko_patch_notes": false
+  },
+  "Lucky Item Chest": {
+   "ko": "행운의 아이템 상자",
+   "apiName": "DA_LuckyItemChest",
+   "zh": "幸运装备宝箱",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Lucky Item Chest": {
+   "ko": "찬란한 행운의 아이템 상자",
+   "apiName": "DA_RadiantLuckyItemChest",
+   "zh": "光明版幸运装备宝箱",
+   "in_official_ko_patch_notes": true
+  },
+  "Masterwork Upgrade": {
+   "ko": "걸작 업그레이드",
+   "apiName": "DA_MasterworkUpgrade",
+   "zh": "杰作升级",
+   "in_official_ko_patch_notes": true
+  },
+  "Morellonomicon": {
+   "ko": "모렐로노미콘",
+   "apiName": "DA_Morellonomicon",
+   "zh": "莫雷洛秘典",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Morellonomicon": {
+   "ko": "찬란한 모렐로노미콘",
+   "apiName": "DA_MorellonomiconRadiant",
+   "zh": "光明版莫雷洛秘典",
+   "in_official_ko_patch_notes": false
+  },
+  "Nashor's Tooth": {
+   "ko": "내셔의 이빨",
+   "apiName": "DA_NashorsTooth",
+   "zh": "纳什之牙",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Nashor's Tooth": {
+   "ko": "찬란한 내셔의 이빨",
+   "apiName": "DA_NashorsToothRadiant",
+   "zh": "光明版纳什之牙",
+   "in_official_ko_patch_notes": false
+  },
+  "Protector's Vow": {
+   "ko": "수호자의 맹세",
+   "apiName": "DA_ProtectorsVow",
+   "zh": "圣盾使的誓约",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Protector's Vow": {
+   "ko": "찬란한 수호자의 맹세",
+   "apiName": "DA_ProtectorsVowRadiant",
+   "zh": "光明版圣盾使的誓约",
+   "in_official_ko_patch_notes": true
+  },
+  "Quicksilver": {
+   "ko": "수은",
+   "apiName": "DA_Quicksilver",
+   "zh": "水银",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Quicksilver": {
+   "ko": "찬란한 수은",
+   "apiName": "DA_QuicksilverRadiant",
+   "zh": "光明版水银",
+   "in_official_ko_patch_notes": true
+  },
+  "Rabadon's Deathcap": {
+   "ko": "라바돈의 죽음모자",
+   "apiName": "DA_RabadonsDeathcap",
+   "zh": "灭世者的死亡之帽",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Rabadon's Deathcap": {
+   "ko": "찬란한 라바돈의 죽음모자",
+   "apiName": "DA_RabadonsDeathcap_Radiant",
+   "zh": "光明版灭世者的死亡之帽",
+   "in_official_ko_patch_notes": true
+  },
+  "Red Buff": {
+   "ko": "붉은 덩굴정령",
+   "apiName": "DA_RedBuff",
+   "zh": "红霸符",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Red Buff": {
+   "ko": "찬란한 붉은 덩굴정령",
+   "apiName": "DA_RedBuffRadiant",
+   "zh": "光明版红霸符",
+   "in_official_ko_patch_notes": false
+  },
+  "Salvager": {
+   "ko": "재활용 전문가",
+   "apiName": "DA_ScissorSalvager",
+   "zh": "打捞术",
+   "in_official_ko_patch_notes": false
+  },
+  "Spear of Shojin": {
+   "ko": "쇼진의 창",
+   "apiName": "DA_SpearOfShojin",
+   "zh": "朔极之矛",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Spear of Shojin": {
+   "ko": "찬란한 쇼진의 창",
+   "apiName": "DA_SpearOfShojinRadiant",
+   "zh": "光明版朔极之矛",
+   "in_official_ko_patch_notes": true
+  },
+  "Spirit Visage": {
+   "ko": "정령의 형상",
+   "apiName": "DA_SpiritVisage",
+   "zh": "振奋盔甲",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Spirit Visage": {
+   "ko": "찬란한 정령의 형상",
+   "apiName": "DA_SpiritVisage_Radiant",
+   "zh": "光明版振奋盔甲",
+   "in_official_ko_patch_notes": false
+  },
+  "Steadfast Heart": {
+   "ko": "굳건한 심장",
+   "apiName": "DA_SteadfastHeart",
+   "zh": "坚定之心",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Steadfast Heart": {
+   "ko": "찬란한 굳건한 심장",
+   "apiName": "DA_SteadfastHeartRadiant",
+   "zh": "光明版坚定之心",
+   "in_official_ko_patch_notes": false
+  },
+  "Sterak's Gage": {
+   "ko": "스테락의 도전",
+   "apiName": "DA_SteraksGage",
+   "zh": "斯特拉克的挑战护手",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Sterak's Gage": {
+   "ko": "찬란한 스테락의 도전",
+   "apiName": "DA_SteraksGageRadiant",
+   "zh": "光明版斯特拉克的挑战护手",
+   "in_official_ko_patch_notes": false
+  },
+  "Striker's Flail": {
+   "ko": "타격대의 철퇴",
+   "apiName": "DA_StrikersFlail",
+   "zh": "强袭者的链枷",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Striker's Flail": {
+   "ko": "찬란한 타격대의 철퇴",
+   "apiName": "DA_StrikersFlailRadiant",
+   "zh": "光明版强袭者的链枷",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Sunfire Cape": {
+   "ko": "찬란한 태양불꽃 망토",
+   "apiName": "DA_SunfireCape_Radiant",
+   "zh": "光明版日炎斗篷",
+   "in_official_ko_patch_notes": false
+  },
+  "Sunfire Cape": {
+   "ko": "태양불꽃 망토",
+   "apiName": "DA_SunfireCape",
+   "zh": "日炎斗篷",
+   "in_official_ko_patch_notes": false
+  },
+  "Tactician's Cape": {
+   "ko": "전략가의 망토",
+   "apiName": "DA_TacticiansCape",
+   "zh": "金锅铲冠冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Tacticians Crown": {
+   "ko": "전략가의 왕관",
+   "apiName": "DA_TacticiansCrown",
+   "zh": "金铲铲冠冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Tacticians Shield": {
+   "ko": "전략가의 방패",
+   "apiName": "DA_TacticiansShield",
+   "zh": "金锅锅冠冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Thief's Gloves": {
+   "ko": "도적의 장갑",
+   "apiName": "DA_ThiefsGloves",
+   "zh": "窃贼手套",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Thief's Gloves": {
+   "ko": "찬란한 도적의 장갑",
+   "apiName": "DA_ThiefsGlovesRadiant",
+   "zh": "光明版窃贼手套",
+   "in_official_ko_patch_notes": true
+  },
+  "Titan's Resolve": {
+   "ko": "거인의 결의",
+   "apiName": "DA_TitansResolve",
+   "zh": "泰坦的坚决",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Titan's Resolve": {
+   "ko": "찬란한 거인의 결의",
+   "apiName": "DA_TitansResolve_Radiant",
+   "zh": "光明版泰坦的坚决",
+   "in_official_ko_patch_notes": true
+  },
+  "Void Staff": {
+   "ko": "공허의 지팡이",
+   "apiName": "DA_VoidStaff",
+   "zh": "虚空之杖",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Void Staff": {
+   "ko": "찬란한 공허의 지팡이",
+   "apiName": "DA_VoidStaffRadiant",
+   "zh": "光明版虚空之杖",
+   "in_official_ko_patch_notes": false
+  },
+  "Warmog's Armor": {
+   "ko": "워모그의 갑옷",
+   "apiName": "DA_WarmogsArmor",
+   "zh": "狂徒铠甲",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Warmog's Armor": {
+   "ko": "찬란한 워모그의 갑옷",
+   "apiName": "DA_WarmogsArmorRadiant",
+   "zh": "光明版狂徒铠甲",
+   "in_official_ko_patch_notes": false
+  },
+  "Bard's Horn of the Traveler": {
+   "ko": "바드의 여행자 나팔",
+   "apiName": "DA_Bard19_UniqueItem",
+   "zh": "巴德的旅者号角",
+   "in_official_ko_patch_notes": false
+  },
+  "Dr. Mundo's Record Contract": {
+   "ko": "문도 박사의 음반 계약",
+   "apiName": "TFT19_MundoUnique_Contract",
+   "zh": "蒙多医生的唱片合约",
+   "in_official_ko_patch_notes": false
+  },
+  "Arcanist Emblem": {
+   "ko": "비전 마법사 상징",
+   "apiName": "DA_Arcanist19_Emblem",
+   "zh": "法师纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Bodyguard Emblem": {
+   "ko": "경호대 상징",
+   "apiName": "DA_Bodyguard19_Emblem",
+   "zh": "护卫纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Choreographer Emblem": {
+   "ko": "안무가 상징",
+   "apiName": "DA_Choreographer19_Emblem",
+   "zh": "编舞师纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Rock Emblem": {
+   "ko": "락 상징",
+   "apiName": "DA_DemonVision19_Emblem",
+   "zh": "摇滚恶魔纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Frontman Emblem": {
+   "ko": "프론트맨 상징",
+   "apiName": "DA_Frontman19_Emblem",
+   "zh": "主唱纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Hyperpop Emblem": {
+   "ko": "하이퍼팝 상징",
+   "apiName": "DA_GlitterBomb19_Emblem",
+   "zh": "高能流行纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Heartsteel Emblem": {
+   "ko": "HEARTSTEEL 상징",
+   "apiName": "DA_Heartsteel19_Emblem",
+   "zh": "心之钢纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Heartsteel Prismatic Quest": {
+   "ko": "HEARTSTEEL 프리즘 퀘스트",
+   "apiName": "DA_Heartsteel19_PrismaticQuestItem",
+   "zh": "【心之钢】棱彩任务",
+   "in_official_ko_patch_notes": false
+  },
+  "Bias Selector #1": {
+   "ko": "최애 선택기 #1",
+   "apiName": "TFT19_Heartsteel19_Selector1",
+   "zh": "本命选择器#1",
+   "in_official_ko_patch_notes": false
+  },
+  "Bias Selector #2": {
+   "ko": "최애 선택기 #2",
+   "apiName": "TFT19_Heartsteel19_Selector2",
+   "zh": "本命选择器#2",
+   "in_official_ko_patch_notes": false
+  },
+  "Scroll of The Beast": {
+   "ko": "야수의 두루마리",
+   "apiName": "DA_Heavenscale19_DangerousItem",
+   "zh": "异兽绘卷",
+   "in_official_ko_patch_notes": false
+  },
+  "Scroll of Heavenly Prayer": {
+   "ko": "천상의 기도 두루마리",
+   "apiName": "DA_Heavenscale19_HeavenlyPrayer",
+   "zh": "天祈绘卷",
+   "in_official_ko_patch_notes": false
+  },
+  "Hitmaker Emblem": {
+   "ko": "스타 제조기 상징",
+   "apiName": "DA_Hitmaker19_Emblem",
+   "zh": "音乐制作人纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "IllBeats Emblem": {
+   "ko": "일류 비트 상징",
+   "apiName": "DA_IllBeats19_Emblem",
+   "zh": "大触打击乐纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Ionic Spark Emblem": {
+   "ko": "Ionic Spark 상징",
+   "apiName": "DA_IonicSpark19_Emblem",
+   "zh": "离子火花纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Ionic Spark Prismatic Quest": {
+   "ko": "Ionic Spark 프리즘 퀘스트",
+   "apiName": "DA_IonicSpark19_PrismaticQuestItem",
+   "zh": "【离子火花】棱彩任务",
+   "in_official_ko_patch_notes": false
+  },
+  "Jazz Emblem": {
+   "ko": "재즈 상징",
+   "apiName": "DA_Jazz19_Emblem",
+   "zh": "爵士乐纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Juggernaut Emblem": {
+   "ko": "전쟁기계 상징",
+   "apiName": "DA_Juggernaut19_Emblem",
+   "zh": "主宰纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "K/DA Emblem": {
+   "ko": "K/DA 상징",
+   "apiName": "DA_KDA19_Emblem",
+   "zh": "K/DA纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "KDA Prismatic Quest": {
+   "ko": "KDA 프리즘 퀘스트",
+   "apiName": "DA_KDA19_PrismaticQuestItem",
+   "zh": "【KDA】棱彩任务",
+   "in_official_ko_patch_notes": false
+  },
+  "Manager Emblem": {
+   "ko": "매니저 상징",
+   "apiName": "DA_Manager19_Emblem",
+   "zh": "经纪人纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Slayer Emblem": {
+   "ko": "학살자 상징",
+   "apiName": "DA_Mosher19_Emblem",
+   "zh": "舞者纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Beach Pop Emblem": {
+   "ko": "비치 팝 상징",
+   "apiName": "DA_Oceansong19_Emblem",
+   "zh": "海之歌纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Pentakill Emblem": {
+   "ko": "펜타킬 상징",
+   "apiName": "DA_Pentakill19_Emblem",
+   "zh": "五杀乐队纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Pentakill Prismatic Quest": {
+   "ko": "펜타킬 프리즘 퀘스트",
+   "apiName": "DA_Pentakill19_PrismaticQuestItem",
+   "zh": "【五杀乐队】棱彩任务",
+   "in_official_ko_patch_notes": false
+  },
+  "Prodigy Emblem": {
+   "ko": "신동 상징",
+   "apiName": "TFT_Emblem_CHANGEME",
+   "zh": "天才纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Renegade Emblem": {
+   "ko": "무법자 상징",
+   "apiName": "DA_Renegade19_Emblem",
+   "zh": "非主流纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "Swiftstriker Emblem": {
+   "ko": "신속타격대 상징",
+   "apiName": "DA_Swiftstriker19_Emblem",
+   "zh": "迅击鼓手纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "True Damage Emblem": {
+   "ko": "True Damage 상징",
+   "apiName": "DA_TrueDamage19_Emblem",
+   "zh": "真实伤害纹章",
+   "in_official_ko_patch_notes": false
+  },
+  "True Damage Prismatic Quest": {
+   "ko": "True Damage 프리즘 퀘스트",
+   "apiName": "DA_TrueDamage19_PrismaticQuestItem",
+   "zh": "【真实伤害】棱彩任务",
+   "in_official_ko_patch_notes": false
+  },
+  "Classical Emblem": {
+   "ko": "클래식 상징",
+   "apiName": "DA_Virtuosos19_Emblem",
+   "zh": "古典乐纹章",
+   "in_official_ko_patch_notes": false
+  }
+ },
+ "augments": {
+  "Advanced Loan": {
+   "ko": "대출 선지급",
+   "apiName": "DA_AdvancedLoan",
+   "rarity": "Gold",
+   "zh": "高级贷款",
+   "in_official_ko_patch_notes": true
+  },
+  "Advanced Loan+": {
+   "ko": "대출 선지급+",
+   "apiName": "DA_AdvancedLoanPlus",
+   "rarity": "Gold",
+   "zh": "高级贷款+",
+   "in_official_ko_patch_notes": false
+  },
+  "Aim High": {
+   "ko": "높은 곳을 향해",
+   "apiName": "DA_19_AimHigh",
+   "rarity": "Gold",
+   "zh": "志存高远",
+   "in_official_ko_patch_notes": false
+  },
+  "All That Shimmers": {
+   "ko": "반짝이는 것들",
+   "apiName": "DA_AllThatShimmers",
+   "rarity": "Gold",
+   "zh": "闪若金鳞",
+   "in_official_ko_patch_notes": false
+  },
+  "All That Shimmers+": {
+   "ko": "반짝이는 것들+",
+   "apiName": "DA_AllThatShimmers+",
+   "rarity": "Gold",
+   "zh": "闪若金鳞+",
+   "in_official_ko_patch_notes": false
+  },
+  "Arcane Viktor-y": {
+   "ko": "아케인 빅토르이!",
+   "apiName": "DA_ArcaneViktory",
+   "rarity": "Gold",
+   "zh": "双城赢家",
+   "in_official_ko_patch_notes": false
+  },
+  "Armed and Generous": {
+   "ko": "무장한 관대함",
+   "apiName": "DA_ArmedAndGenerous",
+   "rarity": "Gold",
+   "zh": "悬枪济世",
+   "in_official_ko_patch_notes": false
+  },
+  "Armor Stand": {
+   "ko": "갑옷 받침대",
+   "apiName": "DA_ArmorStand",
+   "rarity": "Gold",
+   "zh": "盔甲架",
+   "in_official_ko_patch_notes": false
+  },
+  "Ascension": {
+   "ko": "초월",
+   "apiName": "DA_Ascension",
+   "rarity": "Gold",
+   "zh": "飞升",
+   "in_official_ko_patch_notes": true
+  },
+  "Partial Ascension": {
+   "ko": "불완전한 초월",
+   "apiName": "DA_PartialAscension",
+   "rarity": "Silver",
+   "zh": "部分飞升",
+   "in_official_ko_patch_notes": false
+  },
+  "Augmented Power": {
+   "ko": "증강된 힘",
+   "apiName": "DA_AugmentedPower",
+   "rarity": "Silver",
+   "zh": "强化之能量",
+   "in_official_ko_patch_notes": false
+  },
+  "Backline Blueprint": {
+   "ko": "후방 설계도",
+   "apiName": "DA_BacklineBlueprint",
+   "rarity": "Gold",
+   "zh": "后排蓝图",
+   "in_official_ko_patch_notes": false
+  },
+  "Battle of the Bands": {
+   "ko": "밴드 배틀",
+   "apiName": "DA_BattleOfTheBands",
+   "rarity": "Gold",
+   "zh": "乐队之战",
+   "in_official_ko_patch_notes": false
+  },
+  "Big Grab Bag": {
+   "ko": "큰 꾸러미",
+   "apiName": "DA_BigGrabBag",
+   "rarity": "Gold",
+   "zh": "大百宝袋",
+   "in_official_ko_patch_notes": false
+  },
+  "Birthday Present": {
+   "ko": "생일 선물",
+   "apiName": "DA_BirthdayPresent",
+   "rarity": "Prismatic",
+   "zh": "生日礼物",
+   "in_official_ko_patch_notes": false
+  },
+  "Blind Box": {
+   "ko": "무작위 상자",
+   "apiName": "DA_VIPAccess",
+   "rarity": "Silver",
+   "zh": "盲盒",
+   "in_official_ko_patch_notes": false
+  },
+  "Blind Box II": {
+   "ko": "무작위 상자 II",
+   "apiName": "DA_VIPAccessII",
+   "rarity": "Gold",
+   "zh": "盲盒 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Bodyguard Training": {
+   "ko": "경호대 훈련",
+   "apiName": "DA_BodyguardTraining",
+   "rarity": "Gold",
+   "zh": "利落保镖",
+   "in_official_ko_patch_notes": false
+  },
+  "Bonus Gifts": {
+   "ko": "추가 선물",
+   "apiName": "DA_BonusGift",
+   "rarity": "Gold",
+   "zh": "意外之礼",
+   "in_official_ko_patch_notes": true
+  },
+  "Bonus Gifts+": {
+   "ko": "추가 선물+",
+   "apiName": "DA_BonusGiftPlus",
+   "rarity": "Gold",
+   "zh": "意外之礼+",
+   "in_official_ko_patch_notes": false
+  },
+  "Booster Box": {
+   "ko": "부스터 박스",
+   "apiName": "DA_BoosterBox",
+   "rarity": "Prismatic",
+   "zh": "强化宝盒",
+   "in_official_ko_patch_notes": false
+  },
+  "Booster Pack": {
+   "ko": "부스터 팩",
+   "apiName": "DA_BoosterPack",
+   "rarity": "Gold",
+   "zh": "扩展包",
+   "in_official_ko_patch_notes": false
+  },
+  "Booster Pack+": {
+   "ko": "부스터 팩+",
+   "apiName": "DA_BoosterPackPlus",
+   "rarity": "Gold",
+   "zh": "扩展包+",
+   "in_official_ko_patch_notes": false
+  },
+  "Booster Pack++": {
+   "ko": "부스터 팩++",
+   "apiName": "DA_BoosterPackPlusPlus",
+   "rarity": "Gold",
+   "zh": "扩展包++",
+   "in_official_ko_patch_notes": false
+  },
+  "Boxing Lessons": {
+   "ko": "권투 교습",
+   "apiName": "DA_BoxingLessons",
+   "rarity": "Silver",
+   "zh": "拳击课程",
+   "in_official_ko_patch_notes": true
+  },
+  "Branching Out": {
+   "ko": "가지 뻗기",
+   "apiName": "DA_BranchingOut",
+   "rarity": "Silver",
+   "zh": "节外生枝",
+   "in_official_ko_patch_notes": false
+  },
+  "Branching Out+": {
+   "ko": "가지 뻗기+",
+   "apiName": "DA_BranchingOutPlus",
+   "rarity": "Silver",
+   "zh": "节外生枝+",
+   "in_official_ko_patch_notes": false
+  },
+  "Bronze For Life": {
+   "ko": "영원한 브론즈",
+   "apiName": "DA_BronzeForLifeI",
+   "rarity": "Gold",
+   "zh": "终身黄铜",
+   "in_official_ko_patch_notes": true
+  },
+  "Bronze For Life II": {
+   "ko": "영원한 브론즈 II",
+   "apiName": "DA_BronzeForLifeII",
+   "rarity": "Prismatic",
+   "zh": "终身黄铜 II",
+   "in_official_ko_patch_notes": true
+  },
+  "Build A Bud": {
+   "ko": "친구 만들기",
+   "apiName": "DA_BuildABud",
+   "rarity": "Prismatic",
+   "zh": "来个好伙计！",
+   "in_official_ko_patch_notes": false
+  },
+  "Bundle o' Shrooms": {
+   "ko": "버섯 한 다발 II",
+   "apiName": "DA_BundleOShrooms",
+   "rarity": "Gold",
+   "zh": "蘑菇大礼包",
+   "variants": [
+    {
+     "ko": "버섯 한 다발 II",
+     "apiName": "DA_BundleOShrooms"
+    },
+    {
+     "ko": "버섯 한 다발",
+     "apiName": "DA_BundleOShrooms"
+    }
+   ],
+   "in_official_ko_patch_notes": false
+  },
+  "Calculated Loss": {
+   "ko": "계산된 패배",
+   "apiName": "DA_CalculatedLoss",
+   "rarity": "Gold",
+   "zh": "存心失利",
+   "in_official_ko_patch_notes": false
+  },
+  "Called Shot": {
+   "ko": "결과 예측",
+   "apiName": "DA_CalledShot",
+   "rarity": "Silver",
+   "zh": "进攻宣告",
+   "in_official_ko_patch_notes": false
+  },
+  "Capital Gains": {
+   "ko": "자본 이익",
+   "apiName": "DA_CapitalGainsI",
+   "rarity": "Silver",
+   "zh": "资本利得",
+   "in_official_ko_patch_notes": false
+  },
+  "Capital Gains II": {
+   "ko": "자본 이익 II",
+   "apiName": "DA_CapitalGainsII",
+   "rarity": "Gold",
+   "zh": "资本利得 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Caretaker's Ally": {
+   "ko": "수호자의 친구",
+   "apiName": "DA_CaretakersAlly",
+   "rarity": "Silver",
+   "zh": "游神的盟友",
+   "in_official_ko_patch_notes": true
+  },
+  "Caster Apprentice": {
+   "ko": "마법사 수습생",
+   "apiName": "DA_CasterApprentice",
+   "rarity": "Silver",
+   "zh": "法师学徒",
+   "in_official_ko_patch_notes": false
+  },
+  "Beltsmith": {
+   "ko": "허리띠 제작자",
+   "apiName": "DA_BeltSmith1",
+   "rarity": "Silver",
+   "zh": "带之工匠",
+   "in_official_ko_patch_notes": false
+  },
+  "Beltsmith II": {
+   "ko": "허리띠 제작자 II",
+   "apiName": "DA_BeltSmith2",
+   "rarity": "Gold",
+   "zh": "带之工匠 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Staffsmith": {
+   "ko": "지팡이 제작자",
+   "apiName": "DA_StaffSmith1",
+   "rarity": "Silver",
+   "zh": "杖之工匠",
+   "in_official_ko_patch_notes": true
+  },
+  "Swordsmith": {
+   "ko": "검 제작자",
+   "apiName": "DA_SwordSmith1",
+   "rarity": "Silver",
+   "zh": "剑之工匠",
+   "in_official_ko_patch_notes": true
+  },
+  "Celestial Blessing": {
+   "ko": "천상의 축복",
+   "apiName": "DA_CelestialBlessingI",
+   "rarity": "Silver",
+   "zh": "星界赐福",
+   "in_official_ko_patch_notes": false
+  },
+  "Celestial Blessing II": {
+   "ko": "천상의 축복 II",
+   "apiName": "DA_CelestialBlessingII",
+   "rarity": "Gold",
+   "zh": "星界赐福 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Celestial Blessing III": {
+   "ko": "천상의 축복 III",
+   "apiName": "DA_CelestialBlessingIII",
+   "rarity": "Prismatic",
+   "zh": "星界赐福 III",
+   "in_official_ko_patch_notes": false
+  },
+  "Challenger's Grace": {
+   "ko": "도전자의 은총",
+   "apiName": "DA_ChallengersGrace",
+   "rarity": "Gold",
+   "zh": "挑战者的优雅",
+   "in_official_ko_patch_notes": false
+  },
+  "Champ Delivery": {
+   "ko": "챔피언 배달",
+   "apiName": "DA_ChampDelivery",
+   "rarity": "Silver",
+   "zh": "弈子配送",
+   "in_official_ko_patch_notes": true
+  },
+  "Champ Delivery+": {
+   "ko": "챔피언 배달+",
+   "apiName": "DA_ChampDeliveryPlus",
+   "rarity": "Silver",
+   "zh": "弈子配送+",
+   "in_official_ko_patch_notes": false
+  },
+  "Champ Delivery++": {
+   "ko": "챔피언 배달++",
+   "apiName": "DA_ChampDeliveryPlusPlus",
+   "rarity": "Silver",
+   "zh": "弈子配送++",
+   "in_official_ko_patch_notes": false
+  },
+  "Champion Airdrop": {
+   "ko": "챔피언 공중 보급",
+   "apiName": "DA_ChampionAirdrop",
+   "rarity": "Gold",
+   "zh": "弈子空投",
+   "in_official_ko_patch_notes": false
+  },
+  "Cheat Code": {
+   "ko": "치트 코드",
+   "apiName": "DA_CheatCode",
+   "rarity": "Silver",
+   "zh": "作弊码",
+   "in_official_ko_patch_notes": false
+  },
+  "Cheat Code II": {
+   "ko": "치트 코드 II",
+   "apiName": "DA_CheatCodeGold",
+   "rarity": "Gold",
+   "zh": "作弊码 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Cheat Code III": {
+   "ko": "치트 코드 III",
+   "apiName": "DA_CheatCodePrismatic",
+   "rarity": "Prismatic",
+   "zh": "作弊码 III",
+   "in_official_ko_patch_notes": false
+  },
+  "Clear Mind": {
+   "ko": "맑은 정신",
+   "apiName": "DA_ClearMind",
+   "rarity": "Gold",
+   "zh": "清晰头脑",
+   "in_official_ko_patch_notes": false
+  },
+  "Clockwork Accelerator": {
+   "ko": "시계태엽 윤활유",
+   "apiName": "DA_ClockworkAccelerator",
+   "rarity": "Gold",
+   "zh": "发条增速器",
+   "in_official_ko_patch_notes": false
+  },
+  "Cloning": {
+   "ko": "복제 생성",
+   "apiName": "DA_Cloning",
+   "rarity": "Prismatic",
+   "zh": "克隆",
+   "in_official_ko_patch_notes": false
+  },
+  "Cluttered Mind": {
+   "ko": "어수선한 마음",
+   "apiName": "DA_ClutteredMind",
+   "rarity": "Gold",
+   "zh": "纷乱头脑",
+   "in_official_ko_patch_notes": false
+  },
+  "Cognitive Tax": {
+   "ko": "인지세",
+   "apiName": "DA_CognitiveTax",
+   "rarity": "Silver",
+   "zh": "认知税",
+   "in_official_ko_patch_notes": false
+  },
+  "Cognitive Tax+": {
+   "ko": "인지세+",
+   "apiName": "DA_CognitiveTaxPlus",
+   "rarity": "Silver",
+   "zh": "认知税+",
+   "in_official_ko_patch_notes": false
+  },
+  "Comeback Story": {
+   "ko": "역전의 서막",
+   "apiName": "DA_ComebackStory",
+   "rarity": "Prismatic",
+   "zh": "绝境反击",
+   "in_official_ko_patch_notes": true
+  },
+  "Commerce Core": {
+   "ko": "거래 중심지",
+   "apiName": "DA_CommerceCore",
+   "rarity": "Prismatic",
+   "zh": "贸易中心",
+   "in_official_ko_patch_notes": false
+  },
+  "Construct a Companion": {
+   "ko": "동료 제작",
+   "apiName": "DA_ConstructACompanion",
+   "rarity": "Gold",
+   "zh": "挑个好伙计！",
+   "in_official_ko_patch_notes": true
+  },
+  "Forge A Friend": {
+   "ko": "친구 사귀기",
+   "apiName": "DA_ForgeAFriend",
+   "rarity": "Silver",
+   "zh": "锻造挚友",
+   "in_official_ko_patch_notes": false
+  },
+  "Corrosion": {
+   "ko": "부식",
+   "apiName": "DA_Corrosion",
+   "rarity": "Silver",
+   "zh": "腐蚀",
+   "in_official_ko_patch_notes": false
+  },
+  "Crit Rune+": {
+   "ko": "치명타 룬",
+   "apiName": "DA_CritQuintessence",
+   "rarity": "Silver",
+   "zh": "暴击符文+",
+   "variants": [
+    {
+     "ko": "치명타 룬",
+     "apiName": "DA_CritQuintessence"
+    },
+    {
+     "ko": "치명타 룬+",
+     "apiName": "DA_CritQuintessence"
+    }
+   ],
+   "in_official_ko_patch_notes": false
+  },
+  "Cursed Crown": {
+   "ko": "저주받은 왕관",
+   "apiName": "DA_CursedCrown",
+   "rarity": "Prismatic",
+   "zh": "诅咒冠冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Gold Destiny": {
+   "ko": "금빛 운명",
+   "apiName": "DA_GoldDestiny",
+   "rarity": "Gold",
+   "zh": "黄金命运",
+   "in_official_ko_patch_notes": true
+  },
+  "Gold Destiny+": {
+   "ko": "금빛 운명+",
+   "apiName": "DA_GoldDestinyPlus",
+   "rarity": "Gold",
+   "zh": "黄金命运+",
+   "in_official_ko_patch_notes": false
+  },
+  "Prismatic Destiny": {
+   "ko": "프리즘 운명",
+   "apiName": "DA_PrismaticDestiny",
+   "rarity": "Prismatic",
+   "zh": "棱彩命运",
+   "in_official_ko_patch_notes": false
+  },
+  "Prismatic Destiny+": {
+   "ko": "프리즘 운명+",
+   "apiName": "DA_PrismaticDestinyPlus",
+   "rarity": "Prismatic",
+   "zh": "棱彩命运+",
+   "in_official_ko_patch_notes": false
+  },
+  "Silver Destiny": {
+   "ko": "은빛 운명",
+   "apiName": "DA_SilverDestiny",
+   "rarity": "Silver",
+   "zh": "白银命运",
+   "in_official_ko_patch_notes": true
+  },
+  "Silver Destiny+": {
+   "ko": "은빛 운명+",
+   "apiName": "DA_SilverDestinyPlus",
+   "rarity": "Silver",
+   "zh": "白银命运+",
+   "in_official_ko_patch_notes": true
+  },
+  "Silver Destiny++": {
+   "ko": "은빛 운명++",
+   "apiName": "DA_SilverDestinyPlusPlus",
+   "rarity": "Silver",
+   "zh": "白银命运++",
+   "in_official_ko_patch_notes": true
+  },
+  "Double Trouble": {
+   "ko": "문제가 두 배",
+   "apiName": "DA_DoubleTrouble",
+   "rarity": "Gold",
+   "zh": "好事成双",
+   "in_official_ko_patch_notes": true
+  },
+  "Duo Queue": {
+   "ko": "2인조",
+   "apiName": "DA_DuoQueue",
+   "rarity": "Gold",
+   "zh": "双排",
+   "in_official_ko_patch_notes": true
+  },
+  "Duplicator Deal": {
+   "ko": "복제기 거래",
+   "apiName": "DA_DuplicatorDeal",
+   "rarity": "Prismatic",
+   "zh": "盗宗逆徒",
+   "in_official_ko_patch_notes": false
+  },
+  "Early Learnings": {
+   "ko": "조기 교육",
+   "apiName": "DA_EarlyLearnings",
+   "rarity": "Gold",
+   "zh": "宝宝学院",
+   "in_official_ko_patch_notes": true
+  },
+  "Electrocharge": {
+   "ko": "전기 충전",
+   "apiName": "DA_ElectrochargeI",
+   "rarity": "Silver",
+   "zh": "电火花",
+   "in_official_ko_patch_notes": false
+  },
+  "Electrocharge II": {
+   "ko": "전기 충전 II",
+   "apiName": "DA_ElectrochargeII",
+   "rarity": "Gold",
+   "zh": "电火花 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Epic Rolldown": {
+   "ko": "서사적 새로고침",
+   "apiName": "DA_EpicRolldown",
+   "rarity": "Gold",
+   "zh": "8级D干的传说",
+   "in_official_ko_patch_notes": false
+  },
+  "Epoch": {
+   "ko": "새로운 시대",
+   "apiName": "DA_Epoch",
+   "rarity": "Gold",
+   "zh": "新纪元",
+   "in_official_ko_patch_notes": false
+  },
+  "Epoch+": {
+   "ko": "새로운 시대+",
+   "apiName": "DA_EpochPlus",
+   "rarity": "Gold",
+   "zh": "新纪元+",
+   "in_official_ko_patch_notes": false
+  },
+  "Explosive Growth": {
+   "ko": "폭발적인 성장",
+   "apiName": "DA_ExplosiveGrowth",
+   "rarity": "Gold",
+   "zh": "爆炸式增长",
+   "in_official_ko_patch_notes": false
+  },
+  "Explosive Growth+": {
+   "ko": "폭발적인 성장+",
+   "apiName": "DA_ExplosiveGrowthPlus",
+   "rarity": "Gold",
+   "zh": "爆炸式增长+",
+   "in_official_ko_patch_notes": false
+  },
+  "Feeling Lucky+": {
+   "ko": "행운의 기운",
+   "apiName": "DA_FeelingLucky",
+   "rarity": "Silver",
+   "zh": "手气不错+",
+   "variants": [
+    {
+     "ko": "행운의 기운",
+     "apiName": "DA_FeelingLucky"
+    },
+    {
+     "ko": "행운의 기운+",
+     "apiName": "DA_FeelingLucky"
+    }
+   ],
+   "in_official_ko_patch_notes": true
+  },
+  "Fighter Apprentice": {
+   "ko": "전사 수습생",
+   "apiName": "DA_FighterApprentice",
+   "rarity": "Silver",
+   "zh": "战士学徒",
+   "in_official_ko_patch_notes": false
+  },
+  "Fighter Flight II": {
+   "ko": "전사 출격 II",
+   "apiName": "DA_FighterFlightII",
+   "rarity": "Gold",
+   "zh": "战斗机编队 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Fighter Flight": {
+   "ko": "전사 출격",
+   "apiName": "DA_FighterFlight",
+   "rarity": "Silver",
+   "zh": "战斗机编队",
+   "in_official_ko_patch_notes": false
+  },
+  "Find Your Center": {
+   "ko": "중심 잡기",
+   "apiName": "DA_FindYourCenter",
+   "rarity": "Silver",
+   "zh": "C位的觉悟",
+   "in_official_ko_patch_notes": true
+  },
+  "Focused Fire": {
+   "ko": "화력 집중",
+   "apiName": "DA_FocusedFire",
+   "rarity": "Silver",
+   "zh": "集中火力",
+   "in_official_ko_patch_notes": false
+  },
+  "FOURcing": {
+   "ko": "4단계 집중",
+   "apiName": "DA_18_FOURcing",
+   "rarity": "Gold",
+   "zh": "四之力",
+   "in_official_ko_patch_notes": true
+  },
+  "4/4 Time": {
+   "ko": "4/4박자",
+   "apiName": "DA_FourFourTime",
+   "rarity": "Silver",
+   "zh": "四分之四拍",
+   "in_official_ko_patch_notes": false
+  },
+  "3/4 Time": {
+   "ko": "3/4박자",
+   "apiName": "DA_ThreeFourTime",
+   "rarity": "Silver",
+   "zh": "四分之三拍",
+   "in_official_ko_patch_notes": false
+  },
+  "Frontline Foundation": {
+   "ko": "전방의 토대",
+   "apiName": "DA_FrontlineFoundation",
+   "rarity": "Gold",
+   "zh": "前线地基",
+   "in_official_ko_patch_notes": false
+  },
+  "Future Focused": {
+   "ko": "미래 집중",
+   "apiName": "DA_FutureFocused",
+   "rarity": "Silver",
+   "zh": "高瞻远瞩",
+   "in_official_ko_patch_notes": false
+  },
+  "Knowledge Download II": {
+   "ko": "21골드 획득",
+   "apiName": "DA_GainGold",
+   "rarity": "Gold",
+   "zh": "知识下载 II",
+   "variants": [
+    {
+     "ko": "21골드 획득",
+     "apiName": "DA_GainGold"
+    },
+    {
+     "ko": "28골드 획득",
+     "apiName": "DA_GainGold"
+    },
+    {
+     "ko": "지식 다운로드 II",
+     "apiName": "DA_GainGold"
+    }
+   ],
+   "in_official_ko_patch_notes": false
+  },
+  "Giant and Mighty": {
+   "ko": "거대하고 강력한",
+   "apiName": "DA_GiantAndMighty",
+   "rarity": "Prismatic",
+   "zh": "大而有力",
+   "in_official_ko_patch_notes": false
+  },
+  "Gilded Steel": {
+   "ko": "도금 강철",
+   "apiName": "DA_GildedSteel",
+   "rarity": "Gold",
+   "zh": "镀金钢铁",
+   "in_official_ko_patch_notes": true
+  },
+  "Glass Cannon": {
+   "ko": "유리 대포",
+   "apiName": "DA_GlassCannon_Silver",
+   "rarity": "Silver",
+   "zh": "玻璃大炮",
+   "in_official_ko_patch_notes": false
+  },
+  "Glass Cannon II": {
+   "ko": "유리 대포 II",
+   "apiName": "DA_GlassCannon_Gold",
+   "rarity": "Gold",
+   "zh": "玻璃大炮 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Going Long": {
+   "ko": "장기 투자",
+   "apiName": "DA_GoingLong",
+   "rarity": "Prismatic",
+   "zh": "遥遥领先",
+   "in_official_ko_patch_notes": false
+  },
+  "Good For Something": {
+   "ko": "다 쓸 데가 있다니까",
+   "apiName": "DA_GoodForSomethingI",
+   "rarity": "Silver",
+   "zh": "有用之材",
+   "in_official_ko_patch_notes": true
+  },
+  "Good FOURtune": {
+   "ko": "행운의 4단계",
+   "apiName": "DA_GoodFOURtune",
+   "rarity": "Gold",
+   "zh": "四喜临门",
+   "in_official_ko_patch_notes": true
+  },
+  "Group Hug": {
+   "ko": "단체 포옹",
+   "apiName": "DA_GroupHugI",
+   "rarity": "Silver",
+   "zh": "拥抱",
+   "in_official_ko_patch_notes": true
+  },
+  "Group Hug II": {
+   "ko": "단체 포옹 II",
+   "apiName": "DA_GroupHugII",
+   "rarity": "Gold",
+   "zh": "拥抱 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Hard Bargain": {
+   "ko": "유리한 조건",
+   "apiName": "DA_HardBargain",
+   "rarity": "Gold",
+   "zh": "砍价高手",
+   "in_official_ko_patch_notes": false
+  },
+  "Healing Orbs": {
+   "ko": "회복의 구",
+   "apiName": "DA_HealingOrbsI",
+   "rarity": "Silver",
+   "zh": "治疗法球",
+   "in_official_ko_patch_notes": false
+  },
+  "Healing Orbs II": {
+   "ko": "회복의 구 II",
+   "apiName": "DA_HealingOrbsII",
+   "rarity": "Gold",
+   "zh": "治疗法球 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Hedge Fund": {
+   "ko": "헤지 펀드",
+   "apiName": "DA_HedgeFund",
+   "rarity": "Prismatic",
+   "zh": "对冲基金",
+   "in_official_ko_patch_notes": false
+  },
+  "Hold the Line": {
+   "ko": "진형 유지",
+   "apiName": "DA_HoldTheLine",
+   "rarity": "Prismatic",
+   "zh": "坚守防线",
+   "in_official_ko_patch_notes": true
+  },
+  "Hustler": {
+   "ko": "수완가",
+   "apiName": "DA_Hustler",
+   "rarity": "Gold",
+   "zh": "花到上头",
+   "in_official_ko_patch_notes": false
+  },
+  "Investment Strategy": {
+   "ko": "투자 전략",
+   "apiName": "DA_InvestmentStrategyI",
+   "rarity": "Gold",
+   "zh": "投资策略",
+   "in_official_ko_patch_notes": true
+  },
+  "Investment Strategy II": {
+   "ko": "투자 전략 II",
+   "apiName": "DA_InvestmentStrategy",
+   "rarity": "Prismatic",
+   "zh": "投资策略 II",
+   "in_official_ko_patch_notes": false
+  },
+  "It's Me, Baby": {
+   "ko": "이 몸 등장",
+   "apiName": "DA_ItsMeBaby",
+   "rarity": "Gold",
+   "zh": "是我，宝贝！",
+   "in_official_ko_patch_notes": false
+  },
+  "Jeweled Lotus": {
+   "ko": "보석 연꽃",
+   "apiName": "DA_JeweledLotus_I",
+   "rarity": "Gold",
+   "zh": "珠光莲花",
+   "in_official_ko_patch_notes": false
+  },
+  "Jeweled Lotus II": {
+   "ko": "보석 연꽃 II",
+   "apiName": "DA_JeweledLotus_II",
+   "rarity": "Prismatic",
+   "zh": "珠光莲花 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Keeping Tempo": {
+   "ko": "템포 유지",
+   "apiName": "DA_Steamroll",
+   "rarity": "Silver",
+   "zh": "跟上节奏",
+   "in_official_ko_patch_notes": false
+  },
+  "Kick Start": {
+   "ko": "시동 걸기",
+   "apiName": "DA_KickStart",
+   "rarity": "Silver",
+   "zh": "博弈开启",
+   "in_official_ko_patch_notes": false
+  },
+  "Kingslayer": {
+   "ko": "국왕시해자",
+   "apiName": "DA_Kingslayer",
+   "rarity": "Silver",
+   "zh": "弑君突刺",
+   "in_official_ko_patch_notes": false
+  },
+  "Knowledge Download": {
+   "ko": "지식 다운로드",
+   "apiName": "DA_KnowledgeDownload",
+   "rarity": "Silver",
+   "zh": "知识下载",
+   "in_official_ko_patch_notes": false
+  },
+  "Know Your Enemy": {
+   "ko": "적을 알라",
+   "apiName": "DA_KnowYourEnemy",
+   "rarity": "Gold",
+   "zh": "了解你的敌人",
+   "in_official_ko_patch_notes": false
+  },
+  "Late Game Scaling": {
+   "ko": "후반 성장",
+   "apiName": "DA_LateGameScaling",
+   "rarity": "Gold",
+   "zh": "后期收益",
+   "in_official_ko_patch_notes": false
+  },
+  "Late Game Specialist": {
+   "ko": "후반 전문가",
+   "apiName": "DA_LateGameSpecialist",
+   "rarity": "Silver",
+   "zh": "后期专家",
+   "in_official_ko_patch_notes": false
+  },
+  "Level Up!": {
+   "ko": "레벨 업!",
+   "apiName": "DA_LevelUp",
+   "rarity": "Prismatic",
+   "zh": "升级咯！",
+   "in_official_ko_patch_notes": false
+  },
+  "Loaded Dice": {
+   "ko": "사기 주사위",
+   "apiName": "DA_LoadedDice",
+   "rarity": "Silver",
+   "zh": "灌铅骰子",
+   "in_official_ko_patch_notes": false
+  },
+  "Mad Science": {
+   "ko": "미친 과학",
+   "apiName": "DA_MadScience",
+   "rarity": "Prismatic",
+   "zh": "科学狂人",
+   "in_official_ko_patch_notes": false
+  },
+  "Makeshift Armor": {
+   "ko": "임시변통 방어구",
+   "apiName": "DA_MakeshiftArmorI",
+   "rarity": "Silver",
+   "zh": "应急护甲",
+   "in_official_ko_patch_notes": false
+  },
+  "Makeshift Armor II": {
+   "ko": "임시변통 방어구 II",
+   "apiName": "DA_MakeshiftArmorII",
+   "rarity": "Gold",
+   "zh": "应急护甲 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Malicious Monetization": {
+   "ko": "악의적 수익 창출",
+   "apiName": "DA_MaliciousMonetization",
+   "rarity": "Gold",
+   "zh": "恶意货币化",
+   "in_official_ko_patch_notes": false
+  },
+  "Marksman Apprentice": {
+   "ko": "원거리 딜러 수습생",
+   "apiName": "DA_MarksmanApprentice",
+   "rarity": "Silver",
+   "zh": "射手学徒",
+   "in_official_ko_patch_notes": false
+  },
+  "Missed Connections": {
+   "ko": "연결 불가",
+   "apiName": "DA_MissedConnections",
+   "rarity": "Silver",
+   "zh": "别再错过",
+   "in_official_ko_patch_notes": false
+  },
+  "Money Hungry": {
+   "ko": "돈독",
+   "apiName": "DA_MoneyHungry_NotBroken",
+   "rarity": "Gold",
+   "zh": "贪财",
+   "in_official_ko_patch_notes": true
+  },
+  "Money Hungry+": {
+   "ko": "돈독+",
+   "apiName": "DA_MoneyHungryPlus",
+   "rarity": "Gold",
+   "zh": "贪财+",
+   "in_official_ko_patch_notes": false
+  },
+  "Money Monsoon": {
+   "ko": "돈 폭풍",
+   "apiName": "DA_MoneyMonsoon",
+   "rarity": "Prismatic",
+   "zh": "摇钱树",
+   "in_official_ko_patch_notes": false
+  },
+  "NO SCOUT NO PIVOT": {
+   "ko": "단일 조합 사수",
+   "apiName": "DA_NoScoutNoPivot",
+   "rarity": "Gold",
+   "zh": "不侦察，不变阵",
+   "in_official_ko_patch_notes": false
+  },
+  "One, Two, Five!": {
+   "ko": "하나, 둘, 다섯!",
+   "apiName": "DA_OneTwoFive",
+   "rarity": "Silver",
+   "zh": "一，二，五！",
+   "in_official_ko_patch_notes": true
+  },
+  "One Twos Three": {
+   "ko": "하나, 둘, 셋",
+   "apiName": "DA_OneTwosThree",
+   "rarity": "Silver",
+   "zh": "一二二三",
+   "in_official_ko_patch_notes": false
+  },
+  "Pandora's Bench": {
+   "ko": "판도라의 대기석",
+   "apiName": "DA_PandorasBench",
+   "rarity": "Silver",
+   "zh": "潘朵拉的备战席",
+   "in_official_ko_patch_notes": true
+  },
+  "Supercombobulator": {
+   "ko": "초대격변",
+   "apiName": "DA_PandorasBox",
+   "rarity": "Prismatic",
+   "zh": "超级变形重组器",
+   "in_official_ko_patch_notes": true
+  },
+  "Patience Is A Virtue": {
+   "ko": "참는 자에게 복을",
+   "apiName": "DA_PatienceIsAVirtue",
+   "rarity": "Silver",
+   "zh": "耐心是一种美德",
+   "in_official_ko_patch_notes": false
+  },
+  "Patient Study": {
+   "ko": "끈질긴 연구",
+   "apiName": "DA_PatientStudy",
+   "rarity": "Gold",
+   "zh": "耐心学习",
+   "in_official_ko_patch_notes": false
+  },
+  "Piñata": {
+   "ko": "피냐타",
+   "apiName": "DA_Pinata",
+   "rarity": "Gold",
+   "zh": "皮纳塔",
+   "in_official_ko_patch_notes": false
+  },
+  "Plot Armor": {
+   "ko": "주인공 버프",
+   "apiName": "DA_PlotArmor",
+   "rarity": "Gold",
+   "zh": "应急护盾",
+   "in_official_ko_patch_notes": false
+  },
+  "Prismatic Ticket": {
+   "ko": "프리즘 티켓",
+   "apiName": "DA_PrismaticTicket",
+   "rarity": "Prismatic",
+   "zh": "棱彩门票",
+   "in_official_ko_patch_notes": false
+  },
+  "Pyramid Scheme": {
+   "ko": "피라미드 사기",
+   "apiName": "DA_19_PyramidScheme",
+   "rarity": "Prismatic",
+   "zh": "金字塔骗局",
+   "in_official_ko_patch_notes": false
+  },
+  "Pyramid Scheme, Level 2": {
+   "ko": "피라미드 사기, 2레벨",
+   "apiName": "DA_19_PyramidScheme_Level2",
+   "rarity": "Silver",
+   "zh": "金字塔骗局，等级2",
+   "in_official_ko_patch_notes": false
+  },
+  "Pyramid Scheme, Level 3": {
+   "ko": "피라미드 사기, 3레벨",
+   "apiName": "DA_19_PyramidScheme_Level3",
+   "rarity": "Silver",
+   "zh": "金字塔骗局，等级3",
+   "in_official_ko_patch_notes": false
+  },
+  "Pyramid Scheme, Level 4": {
+   "ko": "피라미드 사기, 4레벨",
+   "apiName": "DA_19_PyramidScheme_Level4",
+   "rarity": "Silver",
+   "zh": "金字塔骗局，等级4",
+   "in_official_ko_patch_notes": false
+  },
+  "Pyramid Scheme, Level 5": {
+   "ko": "피라미드 사기, 5레벨",
+   "apiName": "DA_19_PyramidScheme_Level5",
+   "rarity": "Silver",
+   "zh": "金字塔骗局，等级5",
+   "in_official_ko_patch_notes": false
+  },
+  "Pyramid Scheme, Level 6": {
+   "ko": "피라미드 사기, 6레벨",
+   "apiName": "DA_19_PyramidScheme_Level6",
+   "rarity": "Silver",
+   "zh": "金字塔骗局，等级6",
+   "in_official_ko_patch_notes": false
+  },
+  "Pyramid Scheme, Level 7": {
+   "ko": "피라미드 사기, 7레벨",
+   "apiName": "DA_19_PyramidScheme_Level7",
+   "rarity": "Silver",
+   "zh": "金字塔骗局，等级7",
+   "in_official_ko_patch_notes": false
+  },
+  "Pyramid Scheme, Level 8": {
+   "ko": "피라미드 사기, 8레벨",
+   "apiName": "DA_19_PyramidScheme_Level8",
+   "rarity": "Silver",
+   "zh": "金字塔骗局，等级8",
+   "in_official_ko_patch_notes": false
+  },
+  "Quick Streaks": {
+   "ko": "빠른 연승 및 연패",
+   "apiName": "DA_QuickStreaks",
+   "rarity": "Silver",
+   "zh": "连败连胜才能连鸡",
+   "in_official_ko_patch_notes": false
+  },
+  "Rare Collection": {
+   "ko": "희귀 컬렉션",
+   "apiName": "DA_19_RareCollection",
+   "rarity": "Gold",
+   "zh": "稀有珍藏",
+   "in_official_ko_patch_notes": false
+  },
+  "Reunion Show": {
+   "ko": "재결합 공연",
+   "apiName": "DA_ReunionShowI",
+   "rarity": "Silver",
+   "zh": "重聚演出",
+   "in_official_ko_patch_notes": false
+  },
+  "Reunion Show II": {
+   "ko": "재결합 공연 II",
+   "apiName": "DA_ReunionShowII",
+   "rarity": "Gold",
+   "zh": "重聚演出 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Rolling For Days": {
+   "ko": "새로고침의 날",
+   "apiName": "DA_RollingForDays",
+   "rarity": "Silver",
+   "zh": "D个痛快！",
+   "in_official_ko_patch_notes": false
+  },
+  "Royalties": {
+   "ko": "저작권료",
+   "apiName": "DA_Royalties",
+   "rarity": "Prismatic",
+   "zh": "版税",
+   "in_official_ko_patch_notes": false
+  },
+  "Sacrificial Dummy": {
+   "ko": "제물 봇",
+   "apiName": "DA_Omelas",
+   "rarity": "Gold",
+   "zh": "假人祭品",
+   "in_official_ko_patch_notes": false
+  },
+  "Shopping Spree": {
+   "ko": "흥청망청",
+   "apiName": "DA_ShoppingSpree",
+   "rarity": "Prismatic",
+   "zh": "大买特买",
+   "in_official_ko_patch_notes": false
+  },
+  "Silver Spoon": {
+   "ko": "은수저",
+   "apiName": "DA_SilverSpoon",
+   "rarity": "Silver",
+   "zh": "银汤匙",
+   "in_official_ko_patch_notes": false
+  },
+  "Slice of Life": {
+   "ko": "일상물",
+   "apiName": "DA_SliceOfLife",
+   "rarity": "Silver",
+   "zh": "人生切片",
+   "in_official_ko_patch_notes": false
+  },
+  "Soul Awakening": {
+   "ko": "영혼 각성",
+   "apiName": "DA_SoulAwakening",
+   "rarity": "Prismatic",
+   "zh": "灵魂唤醒",
+   "in_official_ko_patch_notes": true
+  },
+  "Spreading Roots": {
+   "ko": "뻗어가는 뿌리",
+   "apiName": "DA_SpreadingRoots",
+   "rarity": "Gold",
+   "zh": "蔓延之根",
+   "in_official_ko_patch_notes": false
+  },
+  "Spreading Roots+": {
+   "ko": "뻗어가는 뿌리+",
+   "apiName": "DA_SpreadingRootsPlus",
+   "rarity": "Gold",
+   "zh": "蔓延之根+",
+   "in_official_ko_patch_notes": false
+  },
+  "Stand United": {
+   "ko": "단결된 의지",
+   "apiName": "DA_StandUnited",
+   "rarity": "Silver",
+   "zh": "联合作战",
+   "in_official_ko_patch_notes": true
+  },
+  "Star of the Show": {
+   "ko": "쇼의 주인공",
+   "apiName": "DA_StarOfTheShow",
+   "rarity": "Prismatic",
+   "zh": "大明星",
+   "in_official_ko_patch_notes": false
+  },
+  "Stats On Stats": {
+   "ko": "능력치 더하기 능력치",
+   "apiName": "DA_StatsOnStats",
+   "rarity": "Silver",
+   "zh": "属性叠属性",
+   "in_official_ko_patch_notes": false
+  },
+  "Stats On Stats II": {
+   "ko": "능력치 더하기 능력치 II",
+   "apiName": "DA_StatsOnStatsII",
+   "rarity": "Gold",
+   "zh": "属性叠属性 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Strange Duet II": {
+   "ko": "기묘한 이중주 II",
+   "apiName": "DA_DangerousDuetII",
+   "rarity": "Gold",
+   "zh": "奇异二重奏 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Strange Duet III": {
+   "ko": "기묘한 이중주 III",
+   "apiName": "DA_DangerousDuetIII",
+   "rarity": "Prismatic",
+   "zh": "奇异二重奏 III",
+   "in_official_ko_patch_notes": false
+  },
+  "Strange Duet": {
+   "ko": "기묘한 이중주",
+   "apiName": "DA_DangerousDuet",
+   "rarity": "Silver",
+   "zh": "奇异二重奏",
+   "in_official_ko_patch_notes": false
+  },
+  "Submit to the Pit": {
+   "ko": "구덩이에 굴복하라",
+   "apiName": "DA_SubmitToThePit",
+   "rarity": "Gold",
+   "zh": "冲进舞池",
+   "in_official_ko_patch_notes": false
+  },
+  "Chalice of Power": {
+   "ko": "힘의 성배",
+   "apiName": "DA_ChaliceOfPowerAugment",
+   "rarity": "Gold",
+   "zh": "能量圣杯",
+   "in_official_ko_patch_notes": false
+  },
+  "Randuin's Omen": {
+   "ko": "란두인의 예언",
+   "apiName": "DA_RanduinsOmenAugment",
+   "rarity": "Gold",
+   "zh": "兰顿之兆",
+   "in_official_ko_patch_notes": false
+  },
+  "Zeke's Herald": {
+   "ko": "지크의 전령",
+   "apiName": "DA_ZekesHeraldAugment",
+   "rarity": "Gold",
+   "zh": "基克的先驱",
+   "in_official_ko_patch_notes": false
+  },
+  "Zz'Rot Portal": {
+   "ko": "즈롯 차원문",
+   "apiName": "DA_ZZRotAugment",
+   "rarity": "Gold",
+   "zh": "兹若特传送门",
+   "in_official_ko_patch_notes": false
+  },
+  "Tank Apprentice": {
+   "ko": "탱커 수습생",
+   "apiName": "DA_TankApprentice",
+   "rarity": "Silver",
+   "zh": "坦克学徒",
+   "in_official_ko_patch_notes": false
+  },
+  "Espresso": {
+   "ko": "에스프레소",
+   "apiName": "DA_ThatsThatEspresso",
+   "rarity": "Gold",
+   "zh": "浓缩咖啡",
+   "in_official_ko_patch_notes": false
+  },
+  "The Drop II": {
+   "ko": "절정 II",
+   "apiName": "DA_TheDropGold",
+   "rarity": "Gold",
+   "zh": "Drop II",
+   "in_official_ko_patch_notes": false
+  },
+  "The Drop": {
+   "ko": "절정",
+   "apiName": "DA_TheDrop",
+   "rarity": "Silver",
+   "zh": "Drop",
+   "in_official_ko_patch_notes": false
+  },
+  "The Trait Tree": {
+   "ko": "특성 나무",
+   "apiName": "DA_TheTraitTree",
+   "rarity": "Prismatic",
+   "zh": "羁绊树",
+   "in_official_ko_patch_notes": false
+  },
+  "The Trait Tree+": {
+   "ko": "특성 나무+",
+   "apiName": "DA_TheTraitTreePlus",
+   "rarity": "Prismatic",
+   "zh": "羁绊树+",
+   "in_official_ko_patch_notes": false
+  },
+  "Three Steps Ahead": {
+   "ko": "세 발짝 더 빠르게",
+   "apiName": "DA_ThreeStepsAhead",
+   "rarity": "Prismatic",
+   "zh": "武者之心，灭而后生",
+   "in_official_ko_patch_notes": false
+  },
+  "Time Skip": {
+   "ko": "시간 건너뛰기",
+   "apiName": "DA_TimeSkip",
+   "rarity": "Gold",
+   "zh": "时间跳跃",
+   "in_official_ko_patch_notes": false
+  },
+  "Tons of Stats!": {
+   "ko": "엄청나게 이로운 효과!",
+   "apiName": "DA_TonsOfStatsI",
+   "rarity": "Gold",
+   "zh": "成吨的属性",
+   "in_official_ko_patch_notes": true
+  },
+  "TONS of Stats!": {
+   "ko": "엄청나게! 이로운! 효과!",
+   "apiName": "DA_TonsOfStatsII",
+   "rarity": "Prismatic",
+   "zh": "成吨的属性！",
+   "in_official_ko_patch_notes": true
+  },
+  "Trade Sector": {
+   "ko": "교환의 장",
+   "apiName": "DA_TradeSector",
+   "rarity": "Gold",
+   "zh": "DD街区",
+   "in_official_ko_patch_notes": false
+  },
+  "Trade Sector+": {
+   "ko": "교환의 장+",
+   "apiName": "DA_TradeSectorPlus",
+   "rarity": "Gold",
+   "zh": "DD街区+",
+   "in_official_ko_patch_notes": false
+  },
+  "Trait Ladder": {
+   "ko": "특성 사다리",
+   "apiName": "DA_TraitLadder",
+   "rarity": "Prismatic",
+   "zh": "羁绊天梯",
+   "in_official_ko_patch_notes": true
+  },
+  "Twin Guardians": {
+   "ko": "쌍둥이 수호자",
+   "apiName": "DA_TwinGuardians",
+   "rarity": "Silver",
+   "zh": "双子守护神",
+   "in_official_ko_patch_notes": false
+  },
+  "Upward Mobility": {
+   "ko": "출세가도",
+   "apiName": "DA_UpwardMobility",
+   "rarity": "Prismatic",
+   "zh": "上进心",
+   "in_official_ko_patch_notes": true
+  },
+  "Verticality": {
+   "ko": "고단수",
+   "apiName": "DA_VerticalityI",
+   "rarity": "Silver",
+   "zh": "纵深",
+   "in_official_ko_patch_notes": true
+  },
+  "Verticality II": {
+   "ko": "고단수 II",
+   "apiName": "DA_VerticalityII",
+   "rarity": "Gold",
+   "zh": "纵深 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Verticality III": {
+   "ko": "고단수 III",
+   "apiName": "DA_VerticalityIII",
+   "rarity": "Prismatic",
+   "zh": "纵深 III",
+   "in_official_ko_patch_notes": false
+  },
+  "Weight The Worth": {
+   "ko": "미학의 기다림",
+   "apiName": "DA_18_WeightTheWorth",
+   "rarity": "Gold",
+   "zh": "等待得值",
+   "in_official_ko_patch_notes": false
+  },
+  "World Tour": {
+   "ko": "월드 투어",
+   "apiName": "DA_WorldTour",
+   "rarity": "Silver",
+   "zh": "世界巡演",
+   "in_official_ko_patch_notes": false
+  },
+  "Worth the Wait": {
+   "ko": "기다림의 미학",
+   "apiName": "DA_WorththeWait",
+   "rarity": "Gold",
+   "zh": "值得等待",
+   "in_official_ko_patch_notes": true
+  },
+  "Worth the Wait II": {
+   "ko": "기다림의 미학 II",
+   "apiName": "DA_WorththeWaitII",
+   "rarity": "Prismatic",
+   "zh": "值得等待 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Young and Wild and Free": {
+   "ko": "젊음, 광란, 자유",
+   "apiName": "DA_YoungAndWildAndFree",
+   "rarity": "Silver",
+   "zh": "不拘一格",
+   "in_official_ko_patch_notes": false
+  },
+  "Backup Bows": {
+   "ko": "예비 활",
+   "apiName": "DA_BackupBows",
+   "rarity": "Silver",
+   "zh": "战时补给：反曲之弓",
+   "in_official_ko_patch_notes": false
+  },
+  "Band of Thieves": {
+   "ko": "도둑 무리",
+   "apiName": "DA_BandOfThieves",
+   "rarity": "Silver",
+   "zh": "窃贼帮派",
+   "in_official_ko_patch_notes": false
+  },
+  "Band of Thieves II": {
+   "ko": "도둑 무리 II",
+   "apiName": "DA_BandOfThievesII",
+   "rarity": "Prismatic",
+   "zh": "窃贼帮派 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Band of Thieves II+": {
+   "ko": "도둑 무리 II+",
+   "apiName": "DA_BandOfThievesIIPlus",
+   "rarity": "Prismatic",
+   "zh": "窃贼帮派 II+",
+   "in_official_ko_patch_notes": false
+  },
+  "Band of Thieves II++": {
+   "ko": "도둑 무리 II++",
+   "apiName": "DA_BandOfThievesIIPlusPlus",
+   "rarity": "Prismatic",
+   "zh": "窃贼帮派 II++",
+   "in_official_ko_patch_notes": false
+  },
+  "Baron's Lair": {
+   "ko": "남작의 소굴",
+   "apiName": "DA_BaronsLair",
+   "rarity": "Prismatic",
+   "zh": "男爵幻域",
+   "in_official_ko_patch_notes": true
+  },
+  "Belt Overflow": {
+   "ko": "넘치는 허리띠",
+   "apiName": "DA_BeltOverflow",
+   "rarity": "Prismatic",
+   "zh": "腰带溢流",
+   "in_official_ko_patch_notes": false
+  },
+  "Birthday Reunion": {
+   "ko": "생일 모임",
+   "apiName": "DA_BirthdayReunion",
+   "rarity": "Gold",
+   "zh": "生日聚会",
+   "in_official_ko_patch_notes": false
+  },
+  "Buried Treasures III": {
+   "ko": "파묻힌 보물 III",
+   "apiName": "DA_BuriedTreasuresIII",
+   "rarity": "Prismatic",
+   "zh": "珍藏财宝 III",
+   "in_official_ko_patch_notes": false
+  },
+  "Call To Chaos": {
+   "ko": "혼돈의 부름",
+   "apiName": "DA_CallToChaos",
+   "rarity": "Prismatic",
+   "zh": "混沌召唤",
+   "in_official_ko_patch_notes": false
+  },
+  "Caretaker's Favor": {
+   "ko": "수호자의 호의",
+   "apiName": "DA_CaretakersFavor",
+   "rarity": "Gold",
+   "zh": "游神的眷顾",
+   "in_official_ko_patch_notes": false
+  },
+  "Carve a Path": {
+   "ko": "길을 내라",
+   "apiName": "DA_CarveAPath",
+   "rarity": "Silver",
+   "zh": "战时补给：暴风大剑",
+   "in_official_ko_patch_notes": false
+  },
+  "Staffsmith II": {
+   "ko": "지팡이 제작자 II",
+   "apiName": "DA_Staffsmith",
+   "rarity": "Gold",
+   "zh": "杖之工匠 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Swordsmith II": {
+   "ko": "검 제작자 II",
+   "apiName": "DA_Swordsmith",
+   "rarity": "Gold",
+   "zh": "剑之工匠 II",
+   "in_official_ko_patch_notes": false
+  },
+  "Cognitive Overload": {
+   "ko": "인지 과부하",
+   "apiName": "DA_CognitiveOverload",
+   "rarity": "Gold",
+   "zh": "认知过载",
+   "in_official_ko_patch_notes": false
+  },
+  "Component Buffet": {
+   "ko": "입맛대로 고르는 부품",
+   "apiName": "DA_ComponentBuffet",
+   "rarity": "Silver",
+   "zh": "基础装备自助餐",
+   "in_official_ko_patch_notes": true
+  },
+  "Component Quest": {
+   "ko": "조합 아이템 퀘스트",
+   "apiName": "DA_ComponentQuest",
+   "rarity": "Prismatic",
+   "zh": "基础装备大冒险",
+   "in_official_ko_patch_notes": false
+  },
+  "Cooking Pot": {
+   "ko": "요리용 냄비",
+   "apiName": "DA_CookingPot",
+   "rarity": "Gold",
+   "zh": "金色炊具",
+   "in_official_ko_patch_notes": false
+  },
+  "Crafted Crafting": {
+   "ko": "정교한 공예",
+   "apiName": "DA_CraftedCrafting",
+   "rarity": "Silver",
+   "zh": "精心打造",
+   "in_official_ko_patch_notes": false
+  },
+  "Cry Me A River": {
+   "ko": "실컷 울어봐라",
+   "apiName": "DA_CryMeARiver",
+   "rarity": "Gold",
+   "zh": "泪流成河",
+   "in_official_ko_patch_notes": false
+  },
+  "Cybernetic Implants": {
+   "ko": "사이버네틱 이식술",
+   "apiName": "DA_CyberneticImplants_Gold",
+   "rarity": "Gold",
+   "zh": "源计划植入",
+   "in_official_ko_patch_notes": false
+  },
+  "Cybernetic Uplink": {
+   "ko": "사이버네틱 통신",
+   "apiName": "DA_CyberneticUplink_Gold",
+   "rarity": "Gold",
+   "zh": "源计划上行链路",
+   "in_official_ko_patch_notes": false
+  },
+  "Deadlier Blades": {
+   "ko": "치명적인 칼날",
+   "apiName": "DA_DeadlierBlades",
+   "rarity": "Prismatic",
+   "zh": "更要命的战刃",
+   "in_official_ko_patch_notes": true
+  },
+  "Deadlier Caps": {
+   "ko": "더욱 치명적인 모자",
+   "apiName": "DA_DeadlierCaps",
+   "rarity": "Prismatic",
+   "zh": "更要命的帽子",
+   "in_official_ko_patch_notes": true
+  },
+  "Dummify": {
+   "ko": "훈련 봇 변환",
+   "apiName": "DA_Dummify",
+   "rarity": "Silver",
+   "zh": "假人化",
+   "in_official_ko_patch_notes": false
+  },
+  "Exclusive Customization": {
+   "ko": "특별 맞춤 설정",
+   "apiName": "DA_ExclusiveCustomization",
+   "rarity": "Gold",
+   "zh": "专属定制",
+   "in_official_ko_patch_notes": false
+  },
+  "Expedition": {
+   "ko": "탐사",
+   "apiName": "DA_Expedition",
+   "rarity": "Silver",
+   "zh": "远征",
+   "in_official_ko_patch_notes": true
+  },
+  "Extra Buckles": {
+   "ko": "추가 버클",
+   "apiName": "DA_ExtraBuckles",
+   "rarity": "Silver",
+   "zh": "战时补给：巨人腰带",
+   "in_official_ko_patch_notes": false
+  },
+  "Flexible": {
+   "ko": "유연함",
+   "apiName": "DA_Flexible",
+   "rarity": "Prismatic",
+   "zh": "灵活摇摆",
+   "in_official_ko_patch_notes": true
+  },
+  "Flowing Tears": {
+   "ko": "흐르는 눈물",
+   "apiName": "DA_FlowingTears",
+   "rarity": "Silver",
+   "zh": "战时补给：女神之泪",
+   "in_official_ko_patch_notes": false
+  },
+  "Forged In Strength": {
+   "ko": "힘을 실은 제련",
+   "apiName": "DA_ForgedInStrength",
+   "rarity": "Prismatic",
+   "zh": "神力天铸",
+   "in_official_ko_patch_notes": false
+  },
+  "The Golden Egg": {
+   "ko": "황금 알",
+   "apiName": "DA_GoldenEgg",
+   "rarity": "Prismatic",
+   "zh": "金蛋",
+   "in_official_ko_patch_notes": true
+  },
+  "Golden Gamble": {
+   "ko": "경품 추첨",
+   "apiName": "DA_GoldenGamble",
+   "rarity": "Prismatic",
+   "zh": "黄金赌约",
+   "in_official_ko_patch_notes": false
+  },
+  "Golden Gamble+": {
+   "ko": "경품 추첨+",
+   "apiName": "DA_GoldenGamblePlus",
+   "rarity": "Prismatic",
+   "zh": "黄金赌约+",
+   "in_official_ko_patch_notes": false
+  },
+  "Golden Gamble++": {
+   "ko": "경품 추첨++",
+   "apiName": "DA_GoldenGamblePlusPlus",
+   "rarity": "Prismatic",
+   "zh": "黄金赌约++",
+   "in_official_ko_patch_notes": false
+  },
+  "Heart of Steel": {
+   "ko": "강철의 심장",
+   "apiName": "DA_HeartOfSteel",
+   "rarity": "Gold",
+   "zh": "心之钢",
+   "in_official_ko_patch_notes": true
+  },
+  "Heroic Grab Bag": {
+   "ko": "영웅 꾸러미",
+   "apiName": "DA_HeroicGrabBag",
+   "rarity": "Gold",
+   "zh": "英勇福袋",
+   "in_official_ko_patch_notes": false
+  },
+  "Heroic Grab Bag+": {
+   "ko": "영웅 꾸러미+",
+   "apiName": "DA_HeroicGrabBagPlus",
+   "rarity": "Gold",
+   "zh": "英勇福袋+",
+   "in_official_ko_patch_notes": false
+  },
+  "Heroic Grab Bag++": {
+   "ko": "영웅 꾸러미++",
+   "apiName": "DA_HeroicGrabBagPlusPlus",
+   "rarity": "Gold",
+   "zh": "英勇福袋++",
+   "in_official_ko_patch_notes": false
+  },
+  "Infinity Protection": {
+   "ko": "무한한 보호",
+   "apiName": "DA_InfinityProtection",
+   "rarity": "Gold",
+   "zh": "三相庇护",
+   "in_official_ko_patch_notes": false
+  },
+  "Invested+": {
+   "ko": "투자+",
+   "apiName": "DA_InvestedPlus",
+   "rarity": "Prismatic",
+   "zh": "投资+",
+   "in_official_ko_patch_notes": false
+  },
+  "Invested++": {
+   "ko": "투자++",
+   "apiName": "DA_InvestedPlusPlus",
+   "rarity": "Prismatic",
+   "zh": "投资++",
+   "in_official_ko_patch_notes": false
+  },
+  "Iron Assets": {
+   "ko": "유용한 금속",
+   "apiName": "DA_IronAssets",
+   "rarity": "Silver",
+   "zh": "黑铁资产",
+   "in_official_ko_patch_notes": false
+  },
+  "Item Grab Bag": {
+   "ko": "아이템 꾸러미",
+   "apiName": "DA_ItemGrabBag",
+   "rarity": "Silver",
+   "zh": "装备百宝袋",
+   "in_official_ko_patch_notes": false
+  },
+  "Latent Forge": {
+   "ko": "신중한 제작",
+   "apiName": "DA_LatentForge",
+   "rarity": "Silver",
+   "zh": "休眠锻炉",
+   "in_official_ko_patch_notes": true
+  },
+  "Legion Of Threes": {
+   "ko": "3단계 군단",
+   "apiName": "DA_LegionOfThrees",
+   "rarity": "Gold",
+   "zh": "三幻神",
+   "in_official_ko_patch_notes": false
+  },
+  "Living Forge": {
+   "ko": "간이 대장간",
+   "apiName": "DA_LivingForge",
+   "rarity": "Prismatic",
+   "zh": "活体锻炉",
+   "in_official_ko_patch_notes": false
+  },
+  "Lucky Gloves": {
+   "ko": "행운의 장갑",
+   "apiName": "DA_LuckyGloves",
+   "rarity": "Prismatic",
+   "zh": "幸运手套",
+   "in_official_ko_patch_notes": false
+  },
+  "Lucky Gloves+": {
+   "ko": "행운의 장갑+",
+   "apiName": "DA_LuckyGlovesPlus",
+   "rarity": "Prismatic",
+   "zh": "幸运手套+",
+   "in_official_ko_patch_notes": false
+  },
+  "Luxury Subscription": {
+   "ko": "호화로운 정기 구독",
+   "apiName": "DA_LuxurySubscription",
+   "rarity": "Prismatic",
+   "zh": "奢侈品订购",
+   "in_official_ko_patch_notes": false
+  },
+  "Expected Unexpectedness": {
+   "ko": "예상된 예상 밖의 결과",
+   "apiName": "DA_ExpectedUnexpectedness",
+   "rarity": "Prismatic",
+   "zh": "意料之中的意外",
+   "in_official_ko_patch_notes": false
+  },
+  "Magic Roll": {
+   "ko": "마법 주사위",
+   "apiName": "DA_MagicRoll",
+   "rarity": "Gold",
+   "zh": "魔法投掷",
+   "in_official_ko_patch_notes": true
+  },
+  "Slightly Magic Roll": {
+   "ko": "약간 신비한 주사위",
+   "apiName": "DA_SlightlyMagicRoll",
+   "rarity": "Silver",
+   "zh": "轻量魔法投掷",
+   "in_official_ko_patch_notes": true
+  },
+  "Max Build": {
+   "ko": "극대화 빌드",
+   "apiName": "DA_MaxBuild",
+   "rarity": "Gold",
+   "zh": "顶尖构筑",
+   "in_official_ko_patch_notes": false
+  },
+  "Min-Max": {
+   "ko": "최적화",
+   "apiName": "DA_Min_Max",
+   "rarity": "Prismatic",
+   "zh": "可大可小",
+   "in_official_ko_patch_notes": false
+  },
+  "Nesting Anvils": {
+   "ko": "마트료시카 모루",
+   "apiName": "DA_NestingAnvils",
+   "rarity": "Prismatic",
+   "zh": "锻造器套娃",
+   "in_official_ko_patch_notes": true
+  },
+  "Nesting Anvils+": {
+   "ko": "마트료시카 모루+",
+   "apiName": "DA_NestingAnvilsPlus",
+   "rarity": "Prismatic",
+   "zh": "锻造器套娃+",
+   "in_official_ko_patch_notes": false
+  },
+  "One Buff Two Buff": {
+   "ko": "붉고 푸른 효과",
+   "apiName": "DA_OneBuffTwoBuff",
+   "rarity": "Prismatic",
+   "zh": "1个霸符，2个霸符",
+   "in_official_ko_patch_notes": false
+  },
+  "Pandora's Items": {
+   "ko": "판도라의 아이템",
+   "apiName": "DA_PandorasItemsI",
+   "rarity": "Silver",
+   "zh": "潘朵拉的装备",
+   "in_official_ko_patch_notes": true
+  },
+  "Pandora's Items II": {
+   "ko": "판도라의 아이템 II",
+   "apiName": "DA_PandorasItemsIIMinus",
+   "rarity": "Gold",
+   "zh": "潘朵拉的装备 II",
+   "in_official_ko_patch_notes": true
+  },
+  "Pandora's Items II+": {
+   "ko": "판도라의 아이템 II+",
+   "apiName": "DA_PandorasItemsIIPlus",
+   "rarity": "Gold",
+   "zh": "潘朵拉的装备 II+",
+   "in_official_ko_patch_notes": true
+  },
+  "Pandora's Items II++": {
+   "ko": "판도라의 아이템 II++",
+   "apiName": "DA_PandorasItemsIIPlusPlus",
+   "rarity": "Gold",
+   "zh": "潘朵拉的装备 II++",
+   "in_official_ko_patch_notes": true
+  },
+  "Pandora's Items III": {
+   "ko": "판도라의 아이템 III",
+   "apiName": "DA_PandorasItemsIII",
+   "rarity": "Prismatic",
+   "zh": "潘朵拉的装备 III",
+   "in_official_ko_patch_notes": true
+  },
+  "Pilfer": {
+   "ko": "슬쩍하기",
+   "apiName": "DA_Pilfer",
+   "rarity": "Gold",
+   "zh": "挖角",
+   "in_official_ko_patch_notes": true
+  },
+  "Portable Forge": {
+   "ko": "휴대용 대장간",
+   "apiName": "DA_PortableForge",
+   "rarity": "Gold",
+   "zh": "便携锻炉",
+   "in_official_ko_patch_notes": false
+  },
+  "Promised Protection": {
+   "ko": "약속된 보호",
+   "apiName": "DA_PromisedProtection",
+   "rarity": "Gold",
+   "zh": "承诺之护",
+   "in_official_ko_patch_notes": true
+  },
+  "Radiant Rascal": {
+   "ko": "찬란한 장난꾸러기",
+   "apiName": "DA_RadiantRascal",
+   "rarity": "Prismatic",
+   "zh": "光明无赖",
+   "in_official_ko_patch_notes": false
+  },
+  "Radiant Relics": {
+   "ko": "찬란한 유물",
+   "apiName": "DA_RadiantRelic",
+   "rarity": "Prismatic",
+   "zh": "光明圣物",
+   "in_official_ko_patch_notes": false
+  },
+  "Recombobulator": {
+   "ko": "대격변 생성기",
+   "apiName": "DA_Recombobulator",
+   "rarity": "Silver",
+   "zh": "变形重组器",
+   "in_official_ko_patch_notes": true
+  },
+  "Replication": {
+   "ko": "복제",
+   "apiName": "DA_Replication",
+   "rarity": "Gold",
+   "zh": "反响",
+   "in_official_ko_patch_notes": true
+  },
+  "Retribution": {
+   "ko": "응징",
+   "apiName": "DA_Retribution",
+   "rarity": "Prismatic",
+   "zh": "正义报复",
+   "in_official_ko_patch_notes": false
+  },
+  "Salvage Bin": {
+   "ko": "재활용 쓰레기통",
+   "apiName": "DA_SalvageBin",
+   "rarity": "Gold",
+   "zh": "打捞桶",
+   "in_official_ko_patch_notes": false
+  },
+  "Salvage Bin+": {
+   "ko": "재활용 쓰레기통+",
+   "apiName": "DA_SalvageBinPlus",
+   "rarity": "Gold",
+   "zh": "打捞桶+",
+   "in_official_ko_patch_notes": false
+  },
+  "Seraphim's Staff": {
+   "ko": "고위천사의 지팡이",
+   "apiName": "DA_SeraphimsStaff",
+   "rarity": "Gold",
+   "zh": "炽天使之拥",
+   "in_official_ko_patch_notes": false
+  },
+  "Shimmerscale Essence": {
+   "ko": "빛비늘 정수",
+   "apiName": "DA_ShimmerscaleEssence",
+   "rarity": "Prismatic",
+   "zh": "金鳞精萃",
+   "in_official_ko_patch_notes": false
+  },
+  "Slammin'": {
+   "ko": "재빠른 무장",
+   "apiName": "DA_Slammin",
+   "rarity": "Gold",
+   "zh": "物尽其用",
+   "in_official_ko_patch_notes": false
+  },
+  "Slammin'+": {
+   "ko": "재빠른 무장+",
+   "apiName": "DA_SlamminPlus",
+   "rarity": "Gold",
+   "zh": "物尽其用+",
+   "in_official_ko_patch_notes": false
+  },
+  "Small Grab Bag": {
+   "ko": "작은 꾸러미",
+   "apiName": "DA_SmallGrabBag",
+   "rarity": "Silver",
+   "zh": "小小福袋",
+   "in_official_ko_patch_notes": false
+  },
+  "Solo Leveling": {
+   "ko": "나 혼자 레벨업",
+   "apiName": "DA_SoloLeveling",
+   "rarity": "Gold",
+   "zh": "独自升级",
+   "in_official_ko_patch_notes": true
+  },
+  "Solo Plate": {
+   "ko": "고독한 방패",
+   "apiName": "DA_SoloPlate",
+   "rarity": "Gold",
+   "zh": "单身板甲",
+   "in_official_ko_patch_notes": false
+  },
+  "Speedy Double Kill": {
+   "ko": "재빠른 더블 킬",
+   "apiName": "DA_SpeedyDoubleKill",
+   "rarity": "Gold",
+   "zh": "一波带走俩",
+   "in_official_ko_patch_notes": false
+  },
+  "Spirit Of Redemption": {
+   "ko": "구원의 영혼",
+   "apiName": "DA_SpiritOfRedemption",
+   "rarity": "Gold",
+   "zh": "救赎盔甲",
+   "in_official_ko_patch_notes": true
+  },
+  "Sweet Treats": {
+   "ko": "달콤한 간식",
+   "apiName": "DA_SweetTreats",
+   "rarity": "Prismatic",
+   "zh": "甜点",
+   "in_official_ko_patch_notes": true
+  },
+  "Sword Overflow": {
+   "ko": "넘치는 대검",
+   "apiName": "DA_SwordOverflow",
+   "rarity": "Prismatic",
+   "zh": "大剑溢流",
+   "in_official_ko_patch_notes": false
+  },
+  "Tactician's Kitchen": {
+   "ko": "전략가의 주방",
+   "apiName": "DA_TacticiansKitchen",
+   "rarity": "Prismatic",
+   "zh": "锅铲厨房",
+   "in_official_ko_patch_notes": false
+  },
+  "Team Building": {
+   "ko": "끈끈한 우정",
+   "apiName": "DA_TeamBuilding",
+   "rarity": "Silver",
+   "zh": "团队建设",
+   "in_official_ko_patch_notes": false
+  },
+  "The Golden Dragon": {
+   "ko": "황금 드래곤",
+   "apiName": "DA_TheGoldenDragon",
+   "rarity": "Gold",
+   "zh": "金霖龙",
+   "in_official_ko_patch_notes": false
+  },
+  "The Tower": {
+   "ko": "탑",
+   "apiName": "DA_TheTower",
+   "rarity": "Silver",
+   "zh": "高塔",
+   "in_official_ko_patch_notes": false
+  },
+  "U.R.F": {
+   "ko": "U.R.F",
+   "apiName": "DA_URF",
+   "rarity": "Gold",
+   "zh": "厨神阿福",
+   "in_official_ko_patch_notes": true
+  },
+  "Urf's Grab Bag": {
+   "ko": "우르프의 꾸러미",
+   "apiName": "DA_UrfsGrabBag",
+   "rarity": "Prismatic",
+   "zh": "阿福的百宝袋",
+   "in_official_ko_patch_notes": false
+  },
+  "Wand Overflow": {
+   "ko": "넘치는 지팡이",
+   "apiName": "DA_WandOverflow",
+   "rarity": "Prismatic",
+   "zh": "法杖溢流",
+   "in_official_ko_patch_notes": false
+  },
+  "Warpath": {
+   "ko": "출정",
+   "apiName": "DA_Warpath",
+   "rarity": "Gold",
+   "zh": "征战之路",
+   "in_official_ko_patch_notes": false
+  },
+  "We Stick Together": {
+   "ko": "하나로 뭉치는 거지",
+   "apiName": "DA_WeStickTogether",
+   "rarity": "Prismatic",
+   "zh": "水乳交融",
+   "in_official_ko_patch_notes": false
+  },
+  "Woven Magic": {
+   "ko": "얽힌 마법",
+   "apiName": "DA_WovenMagic",
+   "rarity": "Gold",
+   "zh": "纺织魔法",
+   "in_official_ko_patch_notes": false
+  },
+  "Tibbers! I Can't See the Stage": {
+   "ko": "티버! 무대가 안 보여",
+   "apiName": "DA_Annie19_HeroAugment",
+   "rarity": "Gold",
+   "zh": "举高点，提伯斯！我看不到舞台",
+   "in_official_ko_patch_notes": false
+  },
+  "Bite Marks": {
+   "ko": "물린 자국",
+   "apiName": "DA_Elise19_HeroAugment",
+   "rarity": "Silver",
+   "zh": "齿痕",
+   "in_official_ko_patch_notes": false
+  },
+  "100% Chance of Slay": {
+   "ko": "무대를 장악할 확률 100%",
+   "apiName": "DA_19_HundredPercentChanceOfSlay",
+   "rarity": "Gold",
+   "zh": "100%的风头归我",
+   "in_official_ko_patch_notes": false
+  },
+  "He's Electric": {
+   "ko": "짜릿한 사나이",
+   "apiName": "DA_Kennen19_HeroAugment",
+   "rarity": "Silver",
+   "zh": "他是电 他是光",
+   "in_official_ko_patch_notes": false
+  },
+  "Dancin' n' Prancin'": {
+   "ko": "춤추고 뛰놀기",
+   "apiName": "DA_Lillia19_HeroAugment",
+   "rarity": "Silver",
+   "zh": "我又蹦又唱",
+   "in_official_ko_patch_notes": false
+  },
+  "Axe Crescendo": {
+   "ko": "도끼 크레센도",
+   "apiName": "DA_Olaf19_HeroAugment",
+   "rarity": "Silver",
+   "zh": "狂斧渐强音",
+   "in_official_ko_patch_notes": false
+  },
+  "Lifeguard on Duty": {
+   "ko": "안전 요원 근무 중",
+   "apiName": "DA_Renekton19_HeroAugment",
+   "rarity": "Gold",
+   "zh": "救生员值班中",
+   "in_official_ko_patch_notes": false
+  },
+  "Punch Line": {
+   "ko": "펀치라인",
+   "apiName": "DA_Sett19_HeroAugment",
+   "rarity": "Silver",
+   "zh": "爆梗重拳",
+   "in_official_ko_patch_notes": false
+  },
+  "Arcanist Circlet": {
+   "ko": "비전 마법사 머리띠",
+   "apiName": "DA_19_ArcanistCirclet",
+   "rarity": "Prismatic",
+   "zh": "法师之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Arcanist Crown": {
+   "ko": "비전 마법사 왕관",
+   "apiName": "DA_19_ArcanistCrown",
+   "rarity": "Prismatic",
+   "zh": "法师之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Choreographer Circlet": {
+   "ko": "안무가 머리띠",
+   "apiName": "DA_19_ChoreographerCirclet",
+   "rarity": "Prismatic",
+   "zh": "编舞师之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Choreographer Crown": {
+   "ko": "안무가 왕관",
+   "apiName": "DA_19_ChoreographerCrown",
+   "rarity": "Prismatic",
+   "zh": "编舞师之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Dance Party": {
+   "ko": "댄스 파티",
+   "apiName": "DA_Choreographer19_DanceParty",
+   "rarity": "Gold",
+   "zh": "舞蹈派对",
+   "in_official_ko_patch_notes": false
+  },
+  "Rock Circlet": {
+   "ko": "락 머리띠",
+   "apiName": "DA_19_DemonVisionCirclet",
+   "rarity": "Prismatic",
+   "zh": "摇滚恶魔之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Rock Crown": {
+   "ko": "락 왕관",
+   "apiName": "DA_19_DemonVisionCrown",
+   "rarity": "Prismatic",
+   "zh": "摇滚恶魔之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Deathbringer": {
+   "ko": "사신",
+   "apiName": "DA_DemonVision19_Deathbringer",
+   "rarity": "Gold",
+   "zh": "寄灭绝于偶像",
+   "in_official_ko_patch_notes": true
+  },
+  "Rock All Nite": {
+   "ko": "밤새도록 락",
+   "apiName": "DA_DemonVision19_RockAllNite",
+   "rarity": "Gold",
+   "zh": "彻夜摇滚",
+   "in_official_ko_patch_notes": false
+  },
+  "reroll.exe": {
+   "ko": "새로고침.exe",
+   "apiName": "DA_Glitterbomb19_RerollExe",
+   "rarity": "Gold",
+   "zh": "刷新.exe",
+   "in_official_ko_patch_notes": false
+  },
+  "Big Solo": {
+   "ko": "위대한 솔로",
+   "apiName": "DA_Augment19_Heartsteel_BigSolo",
+   "rarity": "Gold",
+   "zh": "一枝独秀",
+   "in_official_ko_patch_notes": false
+  },
+  "Heartsteel Circlet": {
+   "ko": "HEARTSTEEL 머리띠",
+   "apiName": "DA_19_HeartsteelCirclet",
+   "rarity": "Prismatic",
+   "zh": "心之钢之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Heartsteel Crown": {
+   "ko": "HEARTSTEEL 왕관",
+   "apiName": "DA_19_HeartsteelCrown",
+   "rarity": "Prismatic",
+   "zh": "心之钢之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Heartsteel Prismatic Tour": {
+   "ko": "HEARTSTEEL 프리즘 투어",
+   "apiName": "DA_19_HeartsteelPrismaticTour",
+   "rarity": "Prismatic",
+   "zh": "棱彩巡演：心之钢",
+   "in_official_ko_patch_notes": false
+  },
+  "Heartsteel Prismatic Tour+": {
+   "ko": "HEARTSTEEL 프리즘 투어+",
+   "apiName": "DA_19_HeartsteelPrismaticTourPlus",
+   "rarity": "Prismatic",
+   "zh": "棱彩巡演：心之钢+",
+   "in_official_ko_patch_notes": false
+  },
+  "Small Squad": {
+   "ko": "소규모 팀",
+   "apiName": "DA_Augment19_Heartsteel_SmallSquad",
+   "rarity": "Gold",
+   "zh": "小分队",
+   "in_official_ko_patch_notes": false
+  },
+  "The Immortal Journey": {
+   "ko": "불멸의 영웅",
+   "apiName": "DA_Heavenscale19_TheImmortalJourney",
+   "rarity": "Prismatic",
+   "zh": "我欲成仙",
+   "in_official_ko_patch_notes": true
+  },
+  "Hitmaker Circlet": {
+   "ko": "스타 제조기 머리띠",
+   "apiName": "DA_19_HitmakerCirclet",
+   "rarity": "Prismatic",
+   "zh": "音乐制作人之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Hitmaker Crown": {
+   "ko": "스타 제조기 왕관",
+   "apiName": "DA_19_HitmakerCrown",
+   "rarity": "Prismatic",
+   "zh": "音乐制作人之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Illbeats Circlet": {
+   "ko": "일류 비트 머리띠",
+   "apiName": "DA_19_IllBeatsCirclet",
+   "rarity": "Prismatic",
+   "zh": "大触打击乐之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Illbeats Crown": {
+   "ko": "일류 비트 왕관",
+   "apiName": "DA_19_IllBeatsCrown",
+   "rarity": "Prismatic",
+   "zh": "大触打击乐之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Ionic Spark Circlet": {
+   "ko": "Ionic Spark 머리띠",
+   "apiName": "DA_19_IonicSparkCirclet",
+   "rarity": "Prismatic",
+   "zh": "离子火花之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Ionic Spark Crown": {
+   "ko": "Ionic Spark 왕관",
+   "apiName": "DA_19_IonicSparkCrown",
+   "rarity": "Prismatic",
+   "zh": "离子火花之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Forever Burning Brighter": {
+   "ko": "영원히 불타는 빛",
+   "apiName": "DA_IonicSpark19_ForeverBurningBrighter",
+   "rarity": "Gold",
+   "zh": "各绽异彩，光芒万丈",
+   "in_official_ko_patch_notes": false
+  },
+  "Ionic Spark Prismatic Tour": {
+   "ko": "Ionic Spark 프리즘 투어",
+   "apiName": "DA_19_IonicSparkPrismaticTour",
+   "rarity": "Prismatic",
+   "zh": "棱彩巡演：离子火花",
+   "in_official_ko_patch_notes": false
+  },
+  "Ionic Spark Prismatic Tour+": {
+   "ko": "Ionic Spark 프리즘 투어+",
+   "apiName": "DA_19_IonicSparkPrismaticTourPlus",
+   "rarity": "Prismatic",
+   "zh": "棱彩巡演：离子火花+",
+   "in_official_ko_patch_notes": false
+  },
+  "Light up the Sky": {
+   "ko": "하늘을 수놓는 불꽃",
+   "apiName": "DA_IonicSpark19_LightUpTheSky",
+   "rarity": "Gold",
+   "zh": "夜空正被点亮",
+   "in_official_ko_patch_notes": false
+  },
+  "Our Hearts Aligned": {
+   "ko": "하나된 마음으로",
+   "apiName": "DA_IonicSpark19_OurHeartsAligned",
+   "rarity": "Gold",
+   "zh": "声浪高涨，心跳合拍",
+   "in_official_ko_patch_notes": false
+  },
+  "Jazz Circlet": {
+   "ko": "재즈 머리띠",
+   "apiName": "DA_19_JazzCirclet",
+   "rarity": "Prismatic",
+   "zh": "爵士乐之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Jazz Crown": {
+   "ko": "재즈 왕관",
+   "apiName": "DA_19_JazzCrown",
+   "rarity": "Prismatic",
+   "zh": "爵士乐之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Dig on This": {
+   "ko": "이거나 들어봐",
+   "apiName": "DA_Jazz19_DigOnThis",
+   "rarity": "Gold",
+   "zh": "洗耳恭听",
+   "in_official_ko_patch_notes": false
+  },
+  "K/DA Circlet": {
+   "ko": "K/DA 머리띠",
+   "apiName": "DA_19_KDACirclet",
+   "rarity": "Prismatic",
+   "zh": "K/DA之环",
+   "in_official_ko_patch_notes": false
+  },
+  "K/DA Crown": {
+   "ko": "K/DA 왕관",
+   "apiName": "DA_19_KDACrown",
+   "rarity": "Prismatic",
+   "zh": "K/DA之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "K/DA Prismatic Tour": {
+   "ko": "K/DA 프리즘 투어",
+   "apiName": "DA_19_KDAPrismaticTour",
+   "rarity": "Prismatic",
+   "zh": "棱彩巡演：K/DA",
+   "in_official_ko_patch_notes": false
+  },
+  "K/DA Prismatic Tour+": {
+   "ko": "K/DA 프리즘 투어+",
+   "apiName": "DA_19_KDAPrismaticTourPlus",
+   "rarity": "Prismatic",
+   "zh": "棱彩巡演：K/DA+",
+   "in_official_ko_patch_notes": false
+  },
+  "Running Wild": {
+   "ko": "거친 질주",
+   "apiName": "DA_KDA19_RunningWild",
+   "rarity": "Gold",
+   "zh": "叫嚣着狂乱的极致",
+   "in_official_ko_patch_notes": false
+  },
+  "Star Power": {
+   "ko": "별의 힘",
+   "apiName": "DA_KDA19_StarPower",
+   "rarity": "Gold",
+   "zh": "巨星能量",
+   "in_official_ko_patch_notes": false
+  },
+  "Management Track": {
+   "ko": "매니지먼트의 길",
+   "apiName": "DA_Augment19_Manager_ManagementTrack",
+   "rarity": "Prismatic",
+   "zh": "生涯规划",
+   "in_official_ko_patch_notes": false
+  },
+  "Management Track+": {
+   "ko": "매니지먼트의 길+",
+   "apiName": "DA_Augment19_Manager_ManagementTrackPlus",
+   "rarity": "Prismatic",
+   "zh": "生涯规划+",
+   "in_official_ko_patch_notes": false
+  },
+  "Stakeholder Management": {
+   "ko": "투자자 관리",
+   "apiName": "DA_Augment19_Manager_StakeholderMeeting",
+   "rarity": "Gold",
+   "zh": "股东大会",
+   "in_official_ko_patch_notes": false
+  },
+  "Stakeholder Management+": {
+   "ko": "투자자 관리+",
+   "apiName": "DA_Augment19_Manager_StakeholderMeetingLate",
+   "rarity": "Gold",
+   "zh": "股东大会+",
+   "in_official_ko_patch_notes": false
+  },
+  "Slayer Circlet": {
+   "ko": "학살자 머리띠",
+   "apiName": "DA_19_MosherCirclet",
+   "rarity": "Prismatic",
+   "zh": "舞者之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Slayer Crown": {
+   "ko": "학살자 왕관",
+   "apiName": "DA_19_MosherCrown",
+   "rarity": "Prismatic",
+   "zh": "舞者之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Beach Pop Circlet": {
+   "ko": "비치 팝 머리띠",
+   "apiName": "DA_19_OceanSongCirclet",
+   "rarity": "Prismatic",
+   "zh": "海之歌之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Beach Pop Crown": {
+   "ko": "비치 팝 왕관",
+   "apiName": "DA_19_OceanSongCrown",
+   "rarity": "Prismatic",
+   "zh": "海之歌之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Unearthed Treasure": {
+   "ko": "발굴된 보물",
+   "apiName": "DA_Oceansong19_EconAugment",
+   "rarity": "Prismatic",
+   "zh": "赶海",
+   "in_official_ko_patch_notes": false
+  },
+  "Pentakill Circlet": {
+   "ko": "펜타킬 머리띠",
+   "apiName": "DA_19_PentakillCirclet",
+   "rarity": "Prismatic",
+   "zh": "五杀乐队之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Pentakill Crown": {
+   "ko": "펜타킬 왕관",
+   "apiName": "DA_19_PentakillCrown",
+   "rarity": "Prismatic",
+   "zh": "五杀乐队之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Gathering Storm": {
+   "ko": "폭풍의 결집",
+   "apiName": "DA_Pentakill19_GatheringStorm",
+   "rarity": "Gold",
+   "zh": "风暴聚集",
+   "in_official_ko_patch_notes": false
+  },
+  "Pentakill Prismatic Tour": {
+   "ko": "펜타킬 프리즘 투어",
+   "apiName": "DA_19_PentakillPrismaticTour",
+   "rarity": "Prismatic",
+   "zh": "棱彩巡演：五杀乐队",
+   "in_official_ko_patch_notes": false
+  },
+  "Pentakill Prismatic Tour+": {
+   "ko": "펜타킬 프리즘 투어+",
+   "apiName": "DA_19_PentakillPrismaticTourPlus",
+   "rarity": "Prismatic",
+   "zh": "棱彩巡演：五杀乐队+",
+   "in_official_ko_patch_notes": false
+  },
+  "Renegade Circlet": {
+   "ko": "무법자 머리띠",
+   "apiName": "DA_19_RenegadeCirclet",
+   "rarity": "Prismatic",
+   "zh": "非主流之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Renegade Crown": {
+   "ko": "무법자 왕관",
+   "apiName": "DA_19_RenegadeCrown",
+   "rarity": "Prismatic",
+   "zh": "非主流之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "High Rolling": {
+   "ko": "간 큰 도박",
+   "apiName": "DA_Renegade19_HighRolling",
+   "rarity": "Gold",
+   "zh": "丶掷骰犭王人灬",
+   "in_official_ko_patch_notes": false
+  },
+  "Swiftstriker Circlet": {
+   "ko": "신속타격대 머리띠",
+   "apiName": "DA_19_SwiftstrikerCirclet",
+   "rarity": "Prismatic",
+   "zh": "迅击鼓手之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Swiftstriker Crown": {
+   "ko": "신속타격대 왕관",
+   "apiName": "DA_19_SwiftstrikerCrown",
+   "rarity": "Prismatic",
+   "zh": "迅击鼓手之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Death by a Thousand Cuts": {
+   "ko": "난도질",
+   "apiName": "DA_Swiftstriker19_DeathByAThousandCuts",
+   "rarity": "Gold",
+   "zh": "千刀万剐",
+   "in_official_ko_patch_notes": true
+  },
+  "True Damage Circlet": {
+   "ko": "True Damage 머리띠",
+   "apiName": "DA_19_TrueDamageCirclet",
+   "rarity": "Prismatic",
+   "zh": "真实伤害之环",
+   "in_official_ko_patch_notes": false
+  },
+  "True Damage Crown": {
+   "ko": "True Damage 왕관",
+   "apiName": "DA_19_TrueDamageCrown",
+   "rarity": "Prismatic",
+   "zh": "真实伤害之冕",
+   "in_official_ko_patch_notes": false
+  },
+  "Pain into Passion": {
+   "ko": "고통을 열정으로",
+   "apiName": "DA_TrueDamage19_PainIntoPassion",
+   "rarity": "Prismatic",
+   "zh": "化痛苦为激情",
+   "in_official_ko_patch_notes": false
+  },
+  "True Damage Prismatic Tour": {
+   "ko": "True Damage 프리즘 투어",
+   "apiName": "DA_19_TrueDamagePrismaticTour",
+   "rarity": "Prismatic",
+   "zh": "棱彩巡演：真实伤害",
+   "in_official_ko_patch_notes": false
+  },
+  "Immortalized in Theater": {
+   "ko": "불멸로 남을 무대",
+   "apiName": "DA_Classical19_CombatAugment",
+   "rarity": "Gold",
+   "zh": "在剧院中永生",
+   "in_official_ko_patch_notes": false
+  },
+  "Classical Circlet": {
+   "ko": "클래식 머리띠",
+   "apiName": "DA_19_VirtuososCirclet",
+   "rarity": "Prismatic",
+   "zh": "古典乐之环",
+   "in_official_ko_patch_notes": false
+  },
+  "Classical Crown": {
+   "ko": "클래식 왕관",
+   "apiName": "DA_19_VirtuososCrown",
+   "rarity": "Prismatic",
+   "zh": "古典乐之冕",
+   "in_official_ko_patch_notes": false
+  }
+ },
+ "ja_aliases": {
+  "アフェリオス": {
+   "en": "Aphelios",
+   "ko": "아펠리오스",
+   "category": "champions"
+  },
+  "レオナ": {
+   "en": "Leona",
+   "ko": "레오나",
+   "category": "champions"
+  },
+  "ヌヌ": {
+   "en": "Nunu & Willump",
+   "ko": "누누와 윌럼프",
+   "category": "champions"
+  },
+  "ヌヌ&ウィルンプ": {
+   "en": "Nunu & Willump",
+   "ko": "누누와 윌럼프",
+   "category": "champions"
+  },
+  "ヌヌ＆ウィルンプ": {
+   "en": "Nunu & Willump",
+   "ko": "누누와 윌럼프",
+   "category": "champions"
+  },
+  "カ・サンテ": {
+   "en": "K'Sante",
+   "ko": "크산테",
+   "category": "champions"
+  },
+  "カサンテ": {
+   "en": "K'Sante",
+   "ko": "크산테",
+   "category": "champions"
+  },
+  "ヨネ": {
+   "en": "Yone",
+   "ko": "요네",
+   "category": "champions"
+  },
+  "ケイン": {
+   "en": "Kayn",
+   "ko": "케인",
+   "category": "champions"
+  },
+  "アルーン": {
+   "en": "Alune",
+   "ko": "알룬",
+   "category": "champions"
+  },
+  "ドクター・ムンド": {
+   "en": "Dr. Mundo",
+   "ko": "문도 박사",
+   "category": "champions"
+  },
+  "ドクタームンド": {
+   "en": "Dr. Mundo",
+   "ko": "문도 박사",
+   "category": "champions"
+  },
+  "エズリアル": {
+   "en": "Ezreal",
+   "ko": "이즈리얼",
+   "category": "champions"
+  },
+  "レル": {
+   "en": "Rell",
+   "ko": "렐",
+   "category": "champions"
+  },
+  "ケネン": {
+   "en": "Kennen",
+   "ko": "케넨",
+   "category": "champions"
+  },
+  "ユーミ": {
+   "en": "Yuumi",
+   "ko": "유미",
+   "category": "champions"
+  },
+  "アーリ": {
+   "en": "Ahri",
+   "ko": "아리",
+   "category": "champions"
+  },
+  "モルデカイザー": {
+   "en": "Mordekaiser",
+   "ko": "모데카이저",
+   "category": "champions"
+  },
+  "アッシュ": {
+   "en": "Ashe",
+   "ko": "애쉬",
+   "category": "champions"
+  },
+  "アリスター": {
+   "en": "Alistar",
+   "ko": "알리스타",
+   "category": "champions"
+  },
+  "オーロラ": {
+   "en": "Aurora",
+   "ko": "오로라",
+   "category": "champions"
+  },
+  "ケイル": {
+   "en": "Kayle",
+   "ko": "케일",
+   "category": "champions"
+  },
+  "マルザハール": {
+   "en": "Malzahar",
+   "ko": "말자하",
+   "category": "champions"
+  },
+  "ジンクス": {
+   "en": "Jinx",
+   "ko": "징크스",
+   "category": "champions"
+  },
+  "キヤナ": {
+   "en": "Qiyana",
+   "ko": "키아나",
+   "category": "champions"
+  },
+  "ヴェイン": {
+   "en": "Vayne",
+   "ko": "베인",
+   "category": "champions"
+  },
+  "ケイトリン": {
+   "en": "Caitlyn",
+   "ko": null,
+   "category": "champions",
+   "note": "English name not found in official Set 19 data"
+  },
+  "ガレン": {
+   "en": "Garen",
+   "ko": "가렌",
+   "category": "champions"
+  },
+  "セト": {
+   "en": "Sett",
+   "ko": "세트",
+   "category": "champions"
+  },
+  "ソナ": {
+   "en": "Sona",
+   "ko": "소나",
+   "category": "champions"
+  },
+  "メル": {
+   "en": "Mel",
+   "ko": "멜",
+   "category": "champions"
+  },
+  "ルル": {
+   "en": "Lulu",
+   "ko": "룰루",
+   "category": "champions"
+  },
+  "ニーダリー": {
+   "en": "Nidalee",
+   "ko": "니달리",
+   "category": "champions"
+  },
+  "ジックス": {
+   "en": "Ziggs",
+   "ko": "직스",
+   "category": "champions"
+  },
+  "グォフォン": {
+   "en": "Gu Feng",
+   "ko": "고풍",
+   "category": "traits"
+  },
+  "ビーチポップ": {
+   "en": "Beach Pop",
+   "ko": "비치 팝",
+   "category": "traits"
+  },
+  "ディスコ": {
+   "en": "Disco",
+   "ko": "디스코",
+   "category": "traits"
+  },
+  "フロントマン": {
+   "en": "Frontman",
+   "ko": "프론트맨",
+   "category": "traits"
+  },
+  "スレイヤー": {
+   "en": "Slayer",
+   "ko": "학살자",
+   "category": "traits"
+  },
+  "ボディーガード": {
+   "en": "Bodyguard",
+   "ko": "경호대",
+   "category": "traits"
+  },
+  "ボディガード": {
+   "en": "Bodyguard",
+   "ko": "경호대",
+   "category": "traits"
+  },
+  "マネージャー": {
+   "en": "Manager",
+   "ko": "매니저",
+   "category": "traits"
+  },
+  "Heartsteel": {
+   "en": "Heartsteel",
+   "ko": "HEARTSTEEL",
+   "category": "traits"
+  },
+  "ハートスチール": {
+   "en": "Heartsteel",
+   "ko": "HEARTSTEEL",
+   "category": "traits"
+  },
+  "ジャズ": {
+   "en": "Jazz",
+   "ko": "재즈",
+   "category": "traits"
+  },
+  "クラシック": {
+   "en": "Classical",
+   "ko": "클래식",
+   "category": "traits"
+  },
+  "エモ": {
+   "en": "Emo",
+   "ko": "이모코어",
+   "category": "traits"
+  },
+  "カントリー": {
+   "en": "Country",
+   "ko": "컨트리",
+   "category": "traits"
+  },
+  "グインソーレイジブレード": {
+   "en": "Guinsoo's Rageblade",
+   "ko": "구인수의 격노검",
+   "category": "items"
+  },
+  "グインソー": {
+   "en": "Guinsoo's Rageblade",
+   "ko": "구인수의 격노검",
+   "category": "items"
+  },
+  "盗賊のグローブ": {
+   "en": "Thief's Gloves",
+   "ko": "도적의 장갑",
+   "category": "items"
+  },
+  "イーブンシュラウド": {
+   "en": "Evenshroud",
+   "ko": "저녁갑주",
+   "category": "items"
+  },
+  "サンファイアケープ": {
+   "en": "Sunfire Cape",
+   "ko": "태양불꽃 망토",
+   "category": "items"
+  },
+  "ガーゴイルストーンプレート": {
+   "en": "Gargoyle Stoneplate",
+   "ko": "가고일 돌갑옷",
+   "category": "items"
+  },
+  "デスブレード": {
+   "en": "Deathblade",
+   "ko": "죽음의 검",
+   "category": "items"
+  },
+  "インフィニティエッジ": {
+   "en": "Infinity Edge",
+   "ko": "무한의 대검",
+   "category": "items"
+  },
+  "ワーモグ": {
+   "en": "Warmog's Armor",
+   "ko": "워모그의 갑옷",
+   "category": "items"
+  },
+  "スピリットビサージュ": {
+   "en": "Spirit Visage",
+   "ko": "정령의 형상",
+   "category": "items"
+  },
+  "チートコード": {
+   "en": "Cheat Code",
+   "ko": "치트 코드",
+   "category": "augments"
+  },
+  "エポック": {
+   "en": "Epoch",
+   "ko": "새로운 시대",
+   "category": "augments"
+  },
+  "紋章": {
+   "en": "Emblem",
+   "ko": "상징",
+   "category": "gameplay",
+   "source": "official KO patch notes / item names"
+  },
+  "オーグメント": {
+   "en": "Augment",
+   "ko": "증강",
+   "category": "gameplay",
+   "source": "official KO patch notes"
+  },
+  "リロール": {
+   "en": "reroll",
+   "ko": "리롤",
+   "category": "gameplay",
+   "source": "official KO patch notes 19.2"
+  },
+  "レディアント": {
+   "en": "Radiant",
+   "ko": "찬란한",
+   "category": "gameplay",
+   "source": "item names e.g. 찬란한 무한의 대검"
+  }
+ },
+ "zh_aliases": {
+  "金蛋": {
+   "en": "The Golden Egg",
+   "ko": "황금 알",
+   "category": "champions"
+  },
+  "高塔": {
+   "en": "The Tower",
+   "ko": "탑",
+   "category": "champions"
+  },
+  "魔像": {
+   "en": "Golem",
+   "ko": "골렘",
+   "category": "champions"
+  },
+  "训练假人": {
+   "en": "Training Dummy",
+   "ko": "훈련 봇",
+   "category": "champions"
+  },
+  "阿狸": {
+   "en": "Ahri",
+   "ko": "아리",
+   "category": "champions"
+  },
+  "阿卡丽": {
+   "en": "Akali",
+   "ko": "아칼리",
+   "category": "champions"
+  },
+  "阿利斯塔": {
+   "en": "Alistar",
+   "ko": "알리스타",
+   "category": "champions"
+  },
+  "拉露恩": {
+   "en": "Alune",
+   "ko": "알룬",
+   "category": "champions"
+  },
+  "阿木木": {
+   "en": "Amumu",
+   "ko": "아무무",
+   "category": "champions"
+  },
+  "安妮": {
+   "en": "Annie",
+   "ko": "애니",
+   "category": "champions"
+  },
+  "厄斐琉斯": {
+   "en": "Aphelios",
+   "ko": "아펠리오스",
+   "category": "champions"
+  },
+  "艾希": {
+   "en": "Ashe",
+   "ko": "애쉬",
+   "category": "champions"
+  },
+  "阿萝拉": {
+   "en": "Aurora",
+   "ko": "오로라",
+   "category": "champions"
+  },
+  "巴德": {
+   "en": "Bard",
+   "ko": "바드",
+   "category": "champions"
+  },
+  "木灵！(卖掉我们换取经验！)": {
+   "en": "MEEP! (Sell us for XP!)",
+   "ko": "정령! (판매하고 경험치를 받으세요!)",
+   "category": "champions"
+  },
+  "手风琴": {
+   "en": "Accordion",
+   "ko": "아코디언",
+   "category": "champions"
+  },
+  "大提琴": {
+   "en": "Cello",
+   "ko": "첼로",
+   "category": "champions"
+  },
+  "纳什男爵": {
+   "en": "Baron Nashor",
+   "ko": "내셔 남작",
+   "category": "champions"
+  },
+  "鼓": {
+   "en": "Drum",
+   "ko": "드럼",
+   "category": "champions"
+  },
+  "即兴先锋": {
+   "en": "Riff Herald",
+   "ko": "협주의 전령",
+   "category": "champions"
+  },
+  "小号": {
+   "en": "Trumpet",
+   "ko": "트럼펫",
+   "category": "champions"
+  },
+  "布隆": {
+   "en": "Braum",
+   "ko": "브라움",
+   "category": "champions"
+  },
+  "贝蕾亚": {
+   "en": "Briar",
+   "ko": "브라이어",
+   "category": "champions"
+  },
+  "卡蜜尔": {
+   "en": "Camille",
+   "ko": "카밀",
+   "category": "champions"
+  },
+  "吞噬万曲之兽": {
+   "en": "The Beast Who Devours All Song",
+   "ko": "모든 노래를 삼키는 야수",
+   "category": "champions"
+  },
+  "德莱文": {
+   "en": "Draven",
+   "ko": "드레이븐",
+   "category": "champions"
+  },
+  "蒙多医生": {
+   "en": "Dr. Mundo",
+   "ko": "문도 박사",
+   "category": "champions"
+  },
+  "艾克": {
+   "en": "Ekko",
+   "ko": "에코",
+   "category": "champions"
+  },
+  "伊莉丝": {
+   "en": "Elise",
+   "ko": "엘리스",
+   "category": "champions"
+  },
+  "伊芙琳": {
+   "en": "Evelynn",
+   "ko": "이블린",
+   "category": "champions"
+  },
+  "伊泽瑞尔": {
+   "en": "Ezreal",
+   "ko": "이즈리얼",
+   "category": "champions"
+  },
+  "加里奥": {
+   "en": "Galio",
+   "ko": "갈리오",
+   "category": "champions"
+  },
+  "盖伦": {
+   "en": "Garen",
+   "ko": "가렌",
+   "category": "champions"
+  },
+  "纳尔": {
+   "en": "Gnar",
+   "ko": "나르",
+   "category": "champions"
+  },
+  "古拉加斯": {
+   "en": "Gragas",
+   "ko": "그라가스",
+   "category": "champions"
+  },
+  "格雷福斯": {
+   "en": "Graves",
+   "ko": "그레이브즈",
+   "category": "champions"
+  },
+  "格温": {
+   "en": "Gwen",
+   "ko": "그웬",
+   "category": "champions"
+  },
+  "俄洛伊": {
+   "en": "Illaoi",
+   "ko": "일라오이",
+   "category": "champions"
+  },
+  "迦娜": {
+   "en": "Janna",
+   "ko": "잔나",
+   "category": "champions"
+  },
+  "贾克斯": {
+   "en": "Jax",
+   "ko": "잭스",
+   "category": "champions"
+  },
+  "烬": {
+   "en": "Jhin",
+   "ko": "진",
+   "category": "champions"
+  },
+  "金克丝": {
+   "en": "Jinx",
+   "ko": "징크스",
+   "category": "champions"
+  },
+  "卡莎": {
+   "en": "Kai'Sa",
+   "ko": "카이사",
+   "category": "champions"
+  },
+  "卡尔萨斯": {
+   "en": "Karthus",
+   "ko": "카서스",
+   "category": "champions"
+  },
+  "卡特琳娜": {
+   "en": "Katarina",
+   "ko": "카타리나",
+   "category": "champions"
+  },
+  "凯尔": {
+   "en": "Kayle",
+   "ko": "케일",
+   "category": "champions"
+  },
+  "凯隐": {
+   "en": "Kayn",
+   "ko": "케인",
+   "category": "champions"
+  },
+  "凯南": {
+   "en": "Kennen",
+   "ko": "케넨",
+   "category": "champions"
+  },
+  "可酷伯": {
+   "en": "Kobuko",
+   "ko": "코부코",
+   "category": "champions"
+  },
+  "奎桑提": {
+   "en": "K'Sante",
+   "ko": "크산테",
+   "category": "champions"
+  },
+  "李青": {
+   "en": "Lee Sin",
+   "ko": "리 신",
+   "category": "champions"
+  },
+  "蕾欧娜": {
+   "en": "Leona",
+   "ko": "레오나",
+   "category": "champions"
+  },
+  "莉莉娅": {
+   "en": "Lillia",
+   "ko": "릴리아",
+   "category": "champions"
+  },
+  "洛克": {
+   "en": "Locke",
+   "ko": "로크",
+   "category": "champions"
+  },
+  "卢锡安": {
+   "en": "Lucian",
+   "ko": "루시안",
+   "category": "champions"
+  },
+  "璐璐": {
+   "en": "Lulu",
+   "ko": "룰루",
+   "category": "champions"
+  },
+  "拉克丝": {
+   "en": "Lux",
+   "ko": "럭스",
+   "category": "champions"
+  },
+  "玛尔扎哈": {
+   "en": "Malzahar",
+   "ko": "말자하",
+   "category": "champions"
+  },
+  "梅尔": {
+   "en": "Mel",
+   "ko": "멜",
+   "category": "champions"
+  },
+  "厄运小姐": {
+   "en": "Miss Fortune",
+   "ko": "미스 포츈",
+   "category": "champions"
+  },
+  "莫德凯撒": {
+   "en": "Mordekaiser",
+   "ko": "모데카이저",
+   "category": "champions"
+  },
+  "内瑟斯": {
+   "en": "Nasus",
+   "ko": "나서스",
+   "category": "champions"
+  },
+  "妮蔻": {
+   "en": "Neeko",
+   "ko": "니코",
+   "category": "champions"
+  },
+  "奈德丽": {
+   "en": "Nidalee",
+   "ko": "니달리",
+   "category": "champions"
+  },
+  "努努和威朗普": {
+   "en": "Nunu & Willump",
+   "ko": "누누와 윌럼프",
+   "category": "champions"
+  },
+  "奥拉夫": {
+   "en": "Olaf",
+   "ko": "올라프",
+   "category": "champions"
+  },
+  "地狱偶像": {
+   "en": "Infernal Idol",
+   "ko": "지옥의 우상",
+   "category": "champions"
+  },
+  "派克": {
+   "en": "Pyke",
+   "ko": "파이크",
+   "category": "champions"
+  },
+  "奇亚娜": {
+   "en": "Qiyana",
+   "ko": "키아나",
+   "category": "champions"
+  },
+  "洛": {
+   "en": "Rakan",
+   "ko": "라칸",
+   "category": "champions"
+  },
+  "芮尔": {
+   "en": "Rell",
+   "ko": "렐",
+   "category": "champions"
+  },
+  "烈娜塔·戈拉斯克": {
+   "en": "Renata Glasc",
+   "ko": "레나타 글라스크",
+   "category": "champions"
+  },
+  "雷克顿": {
+   "en": "Renekton",
+   "ko": "레넥톤",
+   "category": "champions"
+  },
+  "莎弥拉": {
+   "en": "Samira",
+   "ko": "사미라",
+   "category": "champions"
+  },
+  "赛娜": {
+   "en": "Senna",
+   "ko": "세나",
+   "category": "champions"
+  },
+  "萨勒芬妮": {
+   "en": "Seraphine",
+   "ko": "세라핀",
+   "category": "champions"
+  },
+  "瑟提": {
+   "en": "Sett",
+   "ko": "세트",
+   "category": "champions"
+  },
+  "希瓦娜": {
+   "en": "Shyvana",
+   "ko": "쉬바나",
+   "category": "champions"
+  },
+  "史密奇": {
+   "en": "Smeech",
+   "ko": "스미치",
+   "category": "champions"
+  },
+  "娑娜": {
+   "en": "Sona",
+   "ko": "소나",
+   "category": "champions"
+  },
+  "斯维因": {
+   "en": "Swain",
+   "ko": "스웨인",
+   "category": "champions"
+  },
+  "辛德拉": {
+   "en": "Syndra",
+   "ko": "신드라",
+   "category": "champions"
+  },
+  "塔莉垭": {
+   "en": "Taliyah",
+   "ko": "탈리야",
+   "category": "champions"
+  },
+  "塔里克": {
+   "en": "Taric",
+   "ko": "타릭",
+   "category": "champions"
+  },
+  "提莫": {
+   "en": "Teemo",
+   "ko": "티모",
+   "category": "champions"
+  },
+  "锤石": {
+   "en": "Thresh",
+   "ko": "쓰레쉬",
+   "category": "champions"
+  },
+  "提伯斯": {
+   "en": "Tibbers",
+   "ko": "티버",
+   "category": "champions"
+  },
+  "崔丝塔娜": {
+   "en": "Tristana",
+   "ko": "트리스타나",
+   "category": "champions"
+  },
+  "崔斯特": {
+   "en": "Twisted Fate",
+   "ko": "트위스티드 페이트",
+   "category": "champions"
+  },
+  "韦鲁斯": {
+   "en": "Varus",
+   "ko": "바루스",
+   "category": "champions"
+  },
+  "薇恩": {
+   "en": "Vayne",
+   "ko": "베인",
+   "category": "champions"
+  },
+  "蔚": {
+   "en": "Vi",
+   "ko": "바이",
+   "category": "champions"
+  },
+  "佛耶戈": {
+   "en": "Viego",
+   "ko": "비에고",
+   "category": "champions"
+  },
+  "弗拉基米尔": {
+   "en": "Vladimir",
+   "ko": "블라디미르",
+   "category": "champions"
+  },
+  "孙悟空": {
+   "en": "Wukong",
+   "ko": "오공",
+   "category": "champions"
+  },
+  "霞": {
+   "en": "Xayah",
+   "ko": "자야",
+   "category": "champions"
+  },
+  "亚索": {
+   "en": "Yasuo",
+   "ko": "야스오",
+   "category": "champions"
+  },
+  "永恩": {
+   "en": "Yone",
+   "ko": "요네",
+   "category": "champions"
+  },
+  "约里克": {
+   "en": "Yorick",
+   "ko": "요릭",
+   "category": "champions"
+  },
+  "芸阿娜": {
+   "en": "Yunara",
+   "ko": "유나라",
+   "category": "champions"
+  },
+  "悠米": {
+   "en": "Yuumi",
+   "ko": "유미",
+   "category": "champions"
+  },
+  "扎克": {
+   "en": "Zac",
+   "ko": "자크",
+   "category": "champions"
+  },
+  "泽丽": {
+   "en": "Zeri",
+   "ko": "제리",
+   "category": "champions"
+  },
+  "吉格斯": {
+   "en": "Ziggs",
+   "ko": "직스",
+   "category": "champions"
+  },
+  "佐伊": {
+   "en": "Zoe",
+   "ko": "조이",
+   "category": "champions"
+  },
+  "离子火花粉丝": {
+   "en": "Ionic Spark Fan",
+   "ko": "Ionic Spark 팬",
+   "category": "champions"
+  },
+  "邦戈鼓": {
+   "en": "Bongos",
+   "ko": "봉고",
+   "category": "champions"
+  },
+  "砂槌": {
+   "en": "Maracas",
+   "ko": "마라카스",
+   "category": "champions"
+  },
+  "排箫": {
+   "en": "Pan Flute",
+   "ko": "팬플루트",
+   "category": "champions"
+  },
+  "雨棍": {
+   "en": "Rainstick",
+   "ko": "레인스틱",
+   "category": "champions"
+  },
+  "钢鼓": {
+   "en": "Steel Drums",
+   "ko": "강철 드럼",
+   "category": "champions"
+  },
+  "尤克里里": {
+   "en": "Ukelele",
+   "ko": "우쿨렐레",
+   "category": "champions"
+  },
+  "五杀乐队恶鬼": {
+   "en": "Pentakill Ghoul",
+   "ko": "펜타킬 구울",
+   "category": "champions"
+  },
+  "铁娘子": {
+   "en": "The Iron Maiden",
+   "ko": "강철의 여인",
+   "category": "champions"
+  },
+  "说唱女王": {
+   "en": "Freestyle",
+   "ko": "프리스타일",
+   "category": "traits"
+  },
+  "乡村音乐": {
+   "en": "Country",
+   "ko": "컨트리",
+   "category": "traits"
+  },
+  "EMO": {
+   "en": "Emo",
+   "ko": "이모코어",
+   "category": "traits"
+  },
+  "一只怪乐团": {
+   "en": "One Monster Band",
+   "ko": "원 몬스터 밴드",
+   "category": "traits"
+  },
+  "唱片大亨": {
+   "en": "Record Mogul",
+   "ko": "음반계 거물",
+   "category": "traits"
+  },
+  "合成器浪潮": {
+   "en": "Synthwave",
+   "ko": "신스웨이브",
+   "category": "traits"
+  },
+  "灵罗吉他": {
+   "en": "Melodic Heart",
+   "ko": "선율의 심장",
+   "category": "traits"
+  },
+  "乐风仙子": {
+   "en": "Windblessed",
+   "ko": "바람의 축복",
+   "category": "traits"
+  },
+  "作曲家": {
+   "en": "Composer",
+   "ko": "작곡가",
+   "category": "traits"
+  },
+  "8比特音乐": {
+   "en": "8-Bit",
+   "ko": "8비트",
+   "category": "traits"
+  },
+  "马里亚奇": {
+   "en": "Mariachi",
+   "ko": "마리아치",
+   "category": "traits"
+  },
+  "迪斯科": {
+   "en": "Disco",
+   "ko": "디스코",
+   "category": "traits"
+  },
+  "幻翎BOYS": {
+   "en": "Boy Band",
+   "ko": "보이 밴드",
+   "category": "traits"
+  },
+  "节奏大师": {
+   "en": "Beat Master",
+   "ko": "비트의 대가",
+   "category": "traits"
+  },
+  "独立音乐人": {
+   "en": "Indie",
+   "ko": "인디",
+   "category": "traits"
+  },
+  "明日新星": {
+   "en": "Rising Star",
+   "ko": "떠오르는 별",
+   "category": "traits"
+  },
+  "超级巨星": {
+   "en": "Superstar",
+   "ko": "슈퍼스타",
+   "category": "traits"
+  },
+  "音乐总监": {
+   "en": "Producer",
+   "ko": "프로듀서",
+   "category": "traits"
+  },
+  "气氛大王": {
+   "en": "Hype Man",
+   "ko": "바람잡이",
+   "category": "traits"
+  },
+  "探戈": {
+   "en": "Tango",
+   "ko": "탱고",
+   "category": "traits"
+  },
+  "哥特": {
+   "en": "Goth",
+   "ko": "고스족",
+   "category": "traits"
+  },
+  "法师": {
+   "en": "Arcanist",
+   "ko": "비전 마법사",
+   "category": "traits"
+  },
+  "护卫": {
+   "en": "Bodyguard",
+   "ko": "경호대",
+   "category": "traits"
+  },
+  "编舞师": {
+   "en": "Choreographer",
+   "ko": "안무가",
+   "category": "traits"
+  },
+  "合奏": {
+   "en": "Collab",
+   "ko": "콜라보",
+   "category": "traits"
+  },
+  "摇滚恶魔": {
+   "en": "Rock",
+   "ko": "락",
+   "category": "traits"
+  },
+  "电子舞曲": {
+   "en": "EDM",
+   "ko": "EDM",
+   "category": "traits"
+  },
+  "安可": {
+   "en": "Encore",
+   "ko": "앙코르",
+   "category": "traits"
+  },
+  "主唱": {
+   "en": "Frontman",
+   "ko": "프론트맨",
+   "category": "traits"
+  },
+  "高能流行": {
+   "en": "Hyperpop",
+   "ko": "하이퍼팝",
+   "category": "traits"
+  },
+  "心之钢": {
+   "en": "Heartsteel",
+   "ko": "HEARTSTEEL",
+   "category": "traits"
+  },
+  "国风": {
+   "en": "Gu Feng",
+   "ko": "고풍",
+   "category": "traits"
+  },
+  "音乐制作人": {
+   "en": "Hitmaker",
+   "ko": "스타 제조기",
+   "category": "traits"
+  },
+  "大触打击乐": {
+   "en": "Illbeats",
+   "ko": "일류 비트",
+   "category": "traits"
+  },
+  "离子火花": {
+   "en": "Ionic Spark",
+   "ko": "Ionic Spark",
+   "category": "traits"
+  },
+  "爵士乐": {
+   "en": "Jazz",
+   "ko": "재즈",
+   "category": "traits"
+  },
+  "主宰": {
+   "en": "Juggernaut",
+   "ko": "전쟁기계",
+   "category": "traits"
+  },
+  "K/DA": {
+   "en": "K/DA",
+   "ko": "K/DA",
+   "category": "traits"
+  },
+  "经纪人": {
+   "en": "Manager",
+   "ko": "매니저",
+   "category": "traits"
+  },
+  "舞者": {
+   "en": "Slayer",
+   "ko": "학살자",
+   "category": "traits"
+  },
+  "神秘乐器": {
+   "en": "Mystical Instrument",
+   "ko": "신비로운 악기",
+   "category": "traits"
+  },
+  "海之歌": {
+   "en": "Beach Pop",
+   "ko": "비치 팝",
+   "category": "traits"
+  },
+  "五杀乐队": {
+   "en": "Pentakill",
+   "ko": "펜타킬",
+   "category": "traits"
+  },
+  "天才": {
+   "en": "Prodigy",
+   "ko": "신동",
+   "category": "traits"
+  },
+  "非主流": {
+   "en": "Renegade",
+   "ko": "무법자",
+   "category": "traits"
+  },
+  "R&B": {
+   "en": "R&B",
+   "ko": "R&B",
+   "category": "traits"
+  },
+  "迅击鼓手": {
+   "en": "Swiftstriker",
+   "ko": "신속타격대",
+   "category": "traits"
+  },
+  "花式射手": {
+   "en": "Trickshot",
+   "ko": "재주꾼",
+   "category": "traits"
+  },
+  "真实伤害": {
+   "en": "True Damage",
+   "ko": "True Damage",
+   "category": "traits"
+  },
+  "古典乐": {
+   "en": "Classical",
+   "ko": "클래식",
+   "category": "traits"
+  },
+  "能量圣杯": {
+   "en": "Chalice of Power",
+   "ko": "힘의 성배",
+   "category": "items"
+  },
+  "兰顿之兆": {
+   "en": "Randuin's Omen",
+   "ko": "란두인의 예언",
+   "category": "items"
+  },
+  "基克的先驱": {
+   "en": "Zeke's Herald",
+   "ko": "지크의 전령",
+   "category": "items"
+  },
+  "兹若特传送门": {
+   "en": "Zz'Rot Portal",
+   "ko": "즈롯 차원문",
+   "category": "items"
+  },
+  "适应性头盔": {
+   "en": "Adaptive Helm",
+   "ko": "적응형 투구",
+   "category": "items"
+  },
+  "光明版适应性头盔": {
+   "en": "Radiant Adaptive Helm",
+   "ko": "찬란한 적응형 투구",
+   "category": "items"
+  },
+  "大天使之杖": {
+   "en": "Archangel's Staff",
+   "ko": "대천사의 지팡이",
+   "category": "items"
+  },
+  "光明版大天使之杖": {
+   "en": "Radiant Archangel's Staff",
+   "ko": "찬란한 대천사의 지팡이",
+   "category": "items"
+  },
+  "黎明圣盾": {
+   "en": "Aegis of Dawn",
+   "ko": "새벽의 방패",
+   "category": "items"
+  },
+  "黄昏圣盾": {
+   "en": "Aegis of Dusk",
+   "ko": "황혼의 방패",
+   "category": "items"
+  },
+  "枯萎珠宝": {
+   "en": "Blighting Jewel",
+   "ko": "역병의 보석",
+   "category": "items"
+  },
+  "帽子饮品": {
+   "en": "Cappa Juice",
+   "ko": "카파 주스",
+   "category": "items"
+  },
+  "黎明核心": {
+   "en": "Dawncore",
+   "ko": "새벽심장",
+   "category": "items"
+  },
+  "死亡蔑视": {
+   "en": "Death's Defiance",
+   "ko": "죽음의 저항",
+   "category": "items"
+  },
+  "永恒契约": {
+   "en": "Eternal Pact",
+   "ko": "영원한 서약",
+   "category": "items"
+  },
+  "鱼骨头": {
+   "en": "Fishbones",
+   "ko": "생선대가리",
+   "category": "items"
+  },
+  "禁忌雕像": {
+   "en": "Forbidden Idol",
+   "ko": "금지된 우상",
+   "category": "items"
+  },
+  "投机者之刃": {
+   "en": "Gambler's Blade",
+   "ko": "도박꾼의 칼날",
+   "category": "items"
+  },
+  "金币收集者": {
+   "en": "Gold Collector",
+   "ko": "황금 징수의 총",
+   "category": "items"
+  },
+  "恶火小斧": {
+   "en": "Hellfire Hatchet",
+   "ko": "지옥불 손도끼",
+   "category": "items"
+  },
+  "视界专注": {
+   "en": "Horizon Focus",
+   "ko": "지평선의 초점",
+   "category": "items"
+  },
+  "碎舰者": {
+   "en": "Hullcrusher",
+   "ko": "선체분쇄자",
+   "category": "items"
+  },
+  "三相之力": {
+   "en": "Infinity Force",
+   "ko": "무한한 삼위일체",
+   "category": "items"
+  },
+  "巫妖之祸": {
+   "en": "Lich Bane",
+   "ko": "리치베인",
+   "category": "items"
+  },
+  "光盾徽章": {
+   "en": "Lightshield Crest",
+   "ko": "라이트실드 문장",
+   "category": "items"
+  },
+  "卢登的激荡": {
+   "en": "Luden's Tempest",
+   "ko": "루덴의 폭풍",
+   "category": "items"
+  },
+  "魔蕴": {
+   "en": "Manazane",
+   "ko": "마나자네",
+   "category": "items"
+  },
+  "连指手套": {
+   "en": "Mittens",
+   "ko": "방한 장갑",
+   "category": "items"
+  },
+  "大亨之铠": {
+   "en": "Mogul's Mail",
+   "ko": "거물의 갑옷",
+   "category": "items"
+  },
+  "纳沃利烁刃": {
+   "en": "Flickerblades",
+   "ko": "명멸검",
+   "category": "items"
+  },
+  "疾射火炮": {
+   "en": "Rapid Firecannon",
+   "ko": "고속 연사포",
+   "category": "items"
+  },
+  "探索者的护臂": {
+   "en": "Seeker's Armguard",
+   "ko": "추적자의 팔목 보호대",
+   "category": "items"
+  },
+  "密银黎明": {
+   "en": "Silvermere Dawn",
+   "ko": "은빛 여명",
+   "category": "items"
+  },
+  "狙击手的专注": {
+   "en": "Sniper's Focus",
+   "ko": "저격수의 집중",
+   "category": "items"
+  },
+  "斯塔缇克电刃": {
+   "en": "Statikk Shiv",
+   "ko": "스태틱의 단검",
+   "category": "items"
+  },
+  "飞升护符": {
+   "en": "Talisman of Ascension",
+   "ko": "승천의 부적",
+   "category": "items"
+  },
+  "顽强不屈": {
+   "en": "The Indomitable",
+   "ko": "불굴",
+   "category": "items"
+  },
+  "巨型九头蛇": {
+   "en": "Titanic Hydra",
+   "ko": "거대한 히드라",
+   "category": "items"
+  },
+  "虚空护手": {
+   "en": "Void Gauntlet",
+   "ko": "공허 건틀릿",
+   "category": "items"
+  },
+  "智慧末刃": {
+   "en": "Wit's End",
+   "ko": "마법사의 최후",
+   "category": "items"
+  },
+  "中娅悖论": {
+   "en": "Zhonya's Paradox",
+   "ko": "존야의 역설",
+   "category": "items"
+  },
+  "饮血剑": {
+   "en": "Bloodthirster",
+   "ko": "피바라기",
+   "category": "items"
+  },
+  "光明版饮血剑": {
+   "en": "Radiant Bloodthirster",
+   "ko": "찬란한 피바라기",
+   "category": "items"
+  },
+  "蓝霸符": {
+   "en": "Blue Buff",
+   "ko": "푸른 파수꾼",
+   "category": "items"
+  },
+  "光明版蓝霸符": {
+   "en": "Radiant Blue Buff",
+   "ko": "찬란한 푸른 파수꾼",
+   "category": "items"
+  },
+  "棘刺背心": {
+   "en": "Bramble Vest",
+   "ko": "덤불 조끼",
+   "category": "items"
+  },
+  "光明版棘刺背心": {
+   "en": "Radiant Bramble Vest",
+   "ko": "찬란한 덤불 조끼",
+   "category": "items"
+  },
+  "暴风大剑": {
+   "en": "B.F. Sword",
+   "ko": "B.F. 대검",
+   "category": "items"
+  },
+  "锁子甲": {
+   "en": "Chain Vest",
+   "ko": "쇠사슬 조끼",
+   "category": "items"
+  },
+  "金锅锅": {
+   "en": "Frying Pan",
+   "ko": "프라이팬",
+   "category": "items"
+  },
+  "巨人腰带": {
+   "en": "Giant's Belt",
+   "ko": "거인의 허리띠",
+   "category": "items"
+  },
+  "无用大棒": {
+   "en": "Needlessly Large Rod",
+   "ko": "쓸데없이 큰 지팡이",
+   "category": "items"
+  },
+  "负极斗篷": {
+   "en": "Negatron Cloak",
+   "ko": "음전자 망토",
+   "category": "items"
+  },
+  "反曲之弓": {
+   "en": "Recurve Bow",
+   "ko": "곡궁",
+   "category": "items"
+  },
+  "拳套": {
+   "en": "Sparring Gloves",
+   "ko": "연습용 장갑",
+   "category": "items"
+  },
+  "金铲铲": {
+   "en": "Spatula",
+   "ko": "뒤집개",
+   "category": "items"
+  },
+  "女神之泪": {
+   "en": "Tear Of The Goddess",
+   "ko": "여신의 눈물",
+   "category": "items"
+  },
+  "冕卫": {
+   "en": "Crownguard",
+   "ko": "크라운가드",
+   "category": "items"
+  },
+  "光明版冕卫": {
+   "en": "Radiant Crownguard",
+   "ko": "찬란한 크라운가드",
+   "category": "items"
+  },
+  "死亡之刃": {
+   "en": "Deathblade",
+   "ko": "죽음의 검",
+   "category": "items"
+  },
+  "光明版死亡之刃": {
+   "en": "Radiant Deathblade",
+   "ko": "찬란한 죽음의 검",
+   "category": "items"
+  },
+  "巨龙之爪": {
+   "en": "Dragon's Claw",
+   "ko": "용의 발톱",
+   "category": "items"
+  },
+  "光明版巨龙之爪": {
+   "en": "Radiant Dragon's Claw",
+   "ko": "찬란한 용의 발톱",
+   "category": "items"
+  },
+  "夜之锋刃": {
+   "en": "Edge of Night",
+   "ko": "밤의 끝자락",
+   "category": "items"
+  },
+  "光明版夜之锋刃": {
+   "en": "Radiant Edge of Night",
+   "ko": "찬란한 밤의 끝자락",
+   "category": "items"
+  },
+  "薄暮法袍": {
+   "en": "Evenshroud",
+   "ko": "저녁갑주",
+   "category": "items"
+  },
+  "光明版薄暮法袍": {
+   "en": "Radiant Evenshroud",
+   "ko": "찬란한 저녁갑주",
+   "category": "items"
+  },
+  "石像鬼石板甲": {
+   "en": "Gargoyle Stoneplate",
+   "ko": "가고일 돌갑옷",
+   "category": "items"
+  },
+  "光明版石像鬼石板甲": {
+   "en": "Radiant Gargoyle Stoneplate",
+   "ko": "찬란한 가고일 돌갑옷",
+   "category": "items"
+  },
+  "巨人杀手": {
+   "en": "Giant Slayer",
+   "ko": "거인 학살자",
+   "category": "items"
+  },
+  "光明版巨人杀手": {
+   "en": "Radiant Giant Slayer",
+   "ko": "찬란한 거인 학살자",
+   "category": "items"
+  },
+  "鬼索的狂暴之刃": {
+   "en": "Guinsoo's Rageblade",
+   "ko": "구인수의 격노검",
+   "category": "items"
+  },
+  "光明版鬼索的狂暴之刃": {
+   "en": "Radiant Guinsoo's Rageblade",
+   "ko": "찬란한 구인수의 격노검",
+   "category": "items"
+  },
+  "正义之手": {
+   "en": "Hand Of Justice",
+   "ko": "정의의 손길",
+   "category": "items"
+  },
+  "光明版正义之手": {
+   "en": "Radiant Hand of Justice",
+   "ko": "찬란한 정의의 손길",
+   "category": "items"
+  },
+  "海克斯科技枪刃": {
+   "en": "Hextech Gunblade",
+   "ko": "마법공학 총검",
+   "category": "items"
+  },
+  "光明版海克斯科技枪刃": {
+   "en": "Radiant Hextech Gunblade",
+   "ko": "찬란한 마법공학 총검",
+   "category": "items"
+  },
+  "无尽之刃": {
+   "en": "Infinity Edge",
+   "ko": "무한의 대검",
+   "category": "items"
+  },
+  "光明版无尽之刃": {
+   "en": "Radiant Infinity Edge",
+   "ko": "찬란한 무한의 대검",
+   "category": "items"
+  },
+  "光明版离子火花": {
+   "en": "Radiant Ionic Spark",
+   "ko": "찬란한 이온 충격기",
+   "category": "items"
+  },
+  "珠光护手": {
+   "en": "Jeweled Gauntlet",
+   "ko": "보석 건틀릿",
+   "category": "items"
+  },
+  "光明版珠光护手": {
+   "en": "Radiant Jeweled Gauntlet",
+   "ko": "찬란한 보석 건틀릿",
+   "category": "items"
+  },
+  "海妖之怒": {
+   "en": "Kraken's Fury",
+   "ko": "크라켄의 분노",
+   "category": "items"
+  },
+  "光明版海妖之怒": {
+   "en": "Radiant Kraken's Fury",
+   "ko": "찬란한 크라켄의 분노",
+   "category": "items"
+  },
+  "最后的轻语": {
+   "en": "Last Whisper",
+   "ko": "최후의 속삭임",
+   "category": "items"
+  },
+  "光明版最后的轻语": {
+   "en": "Radiant Last Whisper",
+   "ko": "찬란한 최후의 속삭임",
+   "category": "items"
+  },
+  "幸运装备宝箱": {
+   "en": "Lucky Item Chest",
+   "ko": "행운의 아이템 상자",
+   "category": "items"
+  },
+  "光明版幸运装备宝箱": {
+   "en": "Radiant Lucky Item Chest",
+   "ko": "찬란한 행운의 아이템 상자",
+   "category": "items"
+  },
+  "杰作升级": {
+   "en": "Masterwork Upgrade",
+   "ko": "걸작 업그레이드",
+   "category": "items"
+  },
+  "莫雷洛秘典": {
+   "en": "Morellonomicon",
+   "ko": "모렐로노미콘",
+   "category": "items"
+  },
+  "光明版莫雷洛秘典": {
+   "en": "Radiant Morellonomicon",
+   "ko": "찬란한 모렐로노미콘",
+   "category": "items"
+  },
+  "纳什之牙": {
+   "en": "Nashor's Tooth",
+   "ko": "내셔의 이빨",
+   "category": "items"
+  },
+  "光明版纳什之牙": {
+   "en": "Radiant Nashor's Tooth",
+   "ko": "찬란한 내셔의 이빨",
+   "category": "items"
+  },
+  "圣盾使的誓约": {
+   "en": "Protector's Vow",
+   "ko": "수호자의 맹세",
+   "category": "items"
+  },
+  "光明版圣盾使的誓约": {
+   "en": "Radiant Protector's Vow",
+   "ko": "찬란한 수호자의 맹세",
+   "category": "items"
+  },
+  "水银": {
+   "en": "Quicksilver",
+   "ko": "수은",
+   "category": "items"
+  },
+  "光明版水银": {
+   "en": "Radiant Quicksilver",
+   "ko": "찬란한 수은",
+   "category": "items"
+  },
+  "灭世者的死亡之帽": {
+   "en": "Rabadon's Deathcap",
+   "ko": "라바돈의 죽음모자",
+   "category": "items"
+  },
+  "光明版灭世者的死亡之帽": {
+   "en": "Radiant Rabadon's Deathcap",
+   "ko": "찬란한 라바돈의 죽음모자",
+   "category": "items"
+  },
+  "红霸符": {
+   "en": "Red Buff",
+   "ko": "붉은 덩굴정령",
+   "category": "items"
+  },
+  "光明版红霸符": {
+   "en": "Radiant Red Buff",
+   "ko": "찬란한 붉은 덩굴정령",
+   "category": "items"
+  },
+  "打捞术": {
+   "en": "Salvager",
+   "ko": "재활용 전문가",
+   "category": "items"
+  },
+  "朔极之矛": {
+   "en": "Spear of Shojin",
+   "ko": "쇼진의 창",
+   "category": "items"
+  },
+  "光明版朔极之矛": {
+   "en": "Radiant Spear of Shojin",
+   "ko": "찬란한 쇼진의 창",
+   "category": "items"
+  },
+  "振奋盔甲": {
+   "en": "Spirit Visage",
+   "ko": "정령의 형상",
+   "category": "items"
+  },
+  "光明版振奋盔甲": {
+   "en": "Radiant Spirit Visage",
+   "ko": "찬란한 정령의 형상",
+   "category": "items"
+  },
+  "坚定之心": {
+   "en": "Steadfast Heart",
+   "ko": "굳건한 심장",
+   "category": "items"
+  },
+  "光明版坚定之心": {
+   "en": "Radiant Steadfast Heart",
+   "ko": "찬란한 굳건한 심장",
+   "category": "items"
+  },
+  "斯特拉克的挑战护手": {
+   "en": "Sterak's Gage",
+   "ko": "스테락의 도전",
+   "category": "items"
+  },
+  "光明版斯特拉克的挑战护手": {
+   "en": "Radiant Sterak's Gage",
+   "ko": "찬란한 스테락의 도전",
+   "category": "items"
+  },
+  "强袭者的链枷": {
+   "en": "Striker's Flail",
+   "ko": "타격대의 철퇴",
+   "category": "items"
+  },
+  "光明版强袭者的链枷": {
+   "en": "Radiant Striker's Flail",
+   "ko": "찬란한 타격대의 철퇴",
+   "category": "items"
+  },
+  "光明版日炎斗篷": {
+   "en": "Radiant Sunfire Cape",
+   "ko": "찬란한 태양불꽃 망토",
+   "category": "items"
+  },
+  "日炎斗篷": {
+   "en": "Sunfire Cape",
+   "ko": "태양불꽃 망토",
+   "category": "items"
+  },
+  "金锅铲冠冕": {
+   "en": "Tactician's Cape",
+   "ko": "전략가의 망토",
+   "category": "items"
+  },
+  "金铲铲冠冕": {
+   "en": "Tacticians Crown",
+   "ko": "전략가의 왕관",
+   "category": "items"
+  },
+  "金锅锅冠冕": {
+   "en": "Tacticians Shield",
+   "ko": "전략가의 방패",
+   "category": "items"
+  },
+  "窃贼手套": {
+   "en": "Thief's Gloves",
+   "ko": "도적의 장갑",
+   "category": "items"
+  },
+  "光明版窃贼手套": {
+   "en": "Radiant Thief's Gloves",
+   "ko": "찬란한 도적의 장갑",
+   "category": "items"
+  },
+  "泰坦的坚决": {
+   "en": "Titan's Resolve",
+   "ko": "거인의 결의",
+   "category": "items"
+  },
+  "光明版泰坦的坚决": {
+   "en": "Radiant Titan's Resolve",
+   "ko": "찬란한 거인의 결의",
+   "category": "items"
+  },
+  "虚空之杖": {
+   "en": "Void Staff",
+   "ko": "공허의 지팡이",
+   "category": "items"
+  },
+  "光明版虚空之杖": {
+   "en": "Radiant Void Staff",
+   "ko": "찬란한 공허의 지팡이",
+   "category": "items"
+  },
+  "狂徒铠甲": {
+   "en": "Warmog's Armor",
+   "ko": "워모그의 갑옷",
+   "category": "items"
+  },
+  "光明版狂徒铠甲": {
+   "en": "Radiant Warmog's Armor",
+   "ko": "찬란한 워모그의 갑옷",
+   "category": "items"
+  },
+  "巴德的旅者号角": {
+   "en": "Bard's Horn of the Traveler",
+   "ko": "바드의 여행자 나팔",
+   "category": "items"
+  },
+  "蒙多医生的唱片合约": {
+   "en": "Dr. Mundo's Record Contract",
+   "ko": "문도 박사의 음반 계약",
+   "category": "items"
+  },
+  "法师纹章": {
+   "en": "Arcanist Emblem",
+   "ko": "비전 마법사 상징",
+   "category": "items"
+  },
+  "护卫纹章": {
+   "en": "Bodyguard Emblem",
+   "ko": "경호대 상징",
+   "category": "items"
+  },
+  "编舞师纹章": {
+   "en": "Choreographer Emblem",
+   "ko": "안무가 상징",
+   "category": "items"
+  },
+  "摇滚恶魔纹章": {
+   "en": "Rock Emblem",
+   "ko": "락 상징",
+   "category": "items"
+  },
+  "主唱纹章": {
+   "en": "Frontman Emblem",
+   "ko": "프론트맨 상징",
+   "category": "items"
+  },
+  "高能流行纹章": {
+   "en": "Hyperpop Emblem",
+   "ko": "하이퍼팝 상징",
+   "category": "items"
+  },
+  "心之钢纹章": {
+   "en": "Heartsteel Emblem",
+   "ko": "HEARTSTEEL 상징",
+   "category": "items"
+  },
+  "【心之钢】棱彩任务": {
+   "en": "Heartsteel Prismatic Quest",
+   "ko": "HEARTSTEEL 프리즘 퀘스트",
+   "category": "items"
+  },
+  "本命选择器#1": {
+   "en": "Bias Selector #1",
+   "ko": "최애 선택기 #1",
+   "category": "items"
+  },
+  "本命选择器#2": {
+   "en": "Bias Selector #2",
+   "ko": "최애 선택기 #2",
+   "category": "items"
+  },
+  "异兽绘卷": {
+   "en": "Scroll of The Beast",
+   "ko": "야수의 두루마리",
+   "category": "items"
+  },
+  "天祈绘卷": {
+   "en": "Scroll of Heavenly Prayer",
+   "ko": "천상의 기도 두루마리",
+   "category": "items"
+  },
+  "音乐制作人纹章": {
+   "en": "Hitmaker Emblem",
+   "ko": "스타 제조기 상징",
+   "category": "items"
+  },
+  "大触打击乐纹章": {
+   "en": "IllBeats Emblem",
+   "ko": "일류 비트 상징",
+   "category": "items"
+  },
+  "离子火花纹章": {
+   "en": "Ionic Spark Emblem",
+   "ko": "Ionic Spark 상징",
+   "category": "items"
+  },
+  "【离子火花】棱彩任务": {
+   "en": "Ionic Spark Prismatic Quest",
+   "ko": "Ionic Spark 프리즘 퀘스트",
+   "category": "items"
+  },
+  "爵士乐纹章": {
+   "en": "Jazz Emblem",
+   "ko": "재즈 상징",
+   "category": "items"
+  },
+  "主宰纹章": {
+   "en": "Juggernaut Emblem",
+   "ko": "전쟁기계 상징",
+   "category": "items"
+  },
+  "K/DA纹章": {
+   "en": "K/DA Emblem",
+   "ko": "K/DA 상징",
+   "category": "items"
+  },
+  "【KDA】棱彩任务": {
+   "en": "KDA Prismatic Quest",
+   "ko": "KDA 프리즘 퀘스트",
+   "category": "items"
+  },
+  "经纪人纹章": {
+   "en": "Manager Emblem",
+   "ko": "매니저 상징",
+   "category": "items"
+  },
+  "舞者纹章": {
+   "en": "Slayer Emblem",
+   "ko": "학살자 상징",
+   "category": "items"
+  },
+  "海之歌纹章": {
+   "en": "Beach Pop Emblem",
+   "ko": "비치 팝 상징",
+   "category": "items"
+  },
+  "五杀乐队纹章": {
+   "en": "Pentakill Emblem",
+   "ko": "펜타킬 상징",
+   "category": "items"
+  },
+  "【五杀乐队】棱彩任务": {
+   "en": "Pentakill Prismatic Quest",
+   "ko": "펜타킬 프리즘 퀘스트",
+   "category": "items"
+  },
+  "天才纹章": {
+   "en": "Prodigy Emblem",
+   "ko": "신동 상징",
+   "category": "items"
+  },
+  "非主流纹章": {
+   "en": "Renegade Emblem",
+   "ko": "무법자 상징",
+   "category": "items"
+  },
+  "迅击鼓手纹章": {
+   "en": "Swiftstriker Emblem",
+   "ko": "신속타격대 상징",
+   "category": "items"
+  },
+  "真实伤害纹章": {
+   "en": "True Damage Emblem",
+   "ko": "True Damage 상징",
+   "category": "items"
+  },
+  "【真实伤害】棱彩任务": {
+   "en": "True Damage Prismatic Quest",
+   "ko": "True Damage 프리즘 퀘스트",
+   "category": "items"
+  },
+  "古典乐纹章": {
+   "en": "Classical Emblem",
+   "ko": "클래식 상징",
+   "category": "items"
+  },
+  "高级贷款": {
+   "en": "Advanced Loan",
+   "ko": "대출 선지급",
+   "category": "augments"
+  },
+  "高级贷款+": {
+   "en": "Advanced Loan+",
+   "ko": "대출 선지급+",
+   "category": "augments"
+  },
+  "志存高远": {
+   "en": "Aim High",
+   "ko": "높은 곳을 향해",
+   "category": "augments"
+  },
+  "闪若金鳞": {
+   "en": "All That Shimmers",
+   "ko": "반짝이는 것들",
+   "category": "augments"
+  },
+  "闪若金鳞+": {
+   "en": "All That Shimmers+",
+   "ko": "반짝이는 것들+",
+   "category": "augments"
+  },
+  "双城赢家": {
+   "en": "Arcane Viktor-y",
+   "ko": "아케인 빅토르이!",
+   "category": "augments"
+  },
+  "悬枪济世": {
+   "en": "Armed and Generous",
+   "ko": "무장한 관대함",
+   "category": "augments"
+  },
+  "盔甲架": {
+   "en": "Armor Stand",
+   "ko": "갑옷 받침대",
+   "category": "augments"
+  },
+  "飞升": {
+   "en": "Ascension",
+   "ko": "초월",
+   "category": "augments"
+  },
+  "部分飞升": {
+   "en": "Partial Ascension",
+   "ko": "불완전한 초월",
+   "category": "augments"
+  },
+  "强化之能量": {
+   "en": "Augmented Power",
+   "ko": "증강된 힘",
+   "category": "augments"
+  },
+  "后排蓝图": {
+   "en": "Backline Blueprint",
+   "ko": "후방 설계도",
+   "category": "augments"
+  },
+  "乐队之战": {
+   "en": "Battle of the Bands",
+   "ko": "밴드 배틀",
+   "category": "augments"
+  },
+  "大百宝袋": {
+   "en": "Big Grab Bag",
+   "ko": "큰 꾸러미",
+   "category": "augments"
+  },
+  "生日礼物": {
+   "en": "Birthday Present",
+   "ko": "생일 선물",
+   "category": "augments"
+  },
+  "盲盒": {
+   "en": "Blind Box",
+   "ko": "무작위 상자",
+   "category": "augments"
+  },
+  "盲盒 II": {
+   "en": "Blind Box II",
+   "ko": "무작위 상자 II",
+   "category": "augments"
+  },
+  "利落保镖": {
+   "en": "Bodyguard Training",
+   "ko": "경호대 훈련",
+   "category": "augments"
+  },
+  "意外之礼": {
+   "en": "Bonus Gifts",
+   "ko": "추가 선물",
+   "category": "augments"
+  },
+  "意外之礼+": {
+   "en": "Bonus Gifts+",
+   "ko": "추가 선물+",
+   "category": "augments"
+  },
+  "强化宝盒": {
+   "en": "Booster Box",
+   "ko": "부스터 박스",
+   "category": "augments"
+  },
+  "扩展包": {
+   "en": "Booster Pack",
+   "ko": "부스터 팩",
+   "category": "augments"
+  },
+  "扩展包+": {
+   "en": "Booster Pack+",
+   "ko": "부스터 팩+",
+   "category": "augments"
+  },
+  "扩展包++": {
+   "en": "Booster Pack++",
+   "ko": "부스터 팩++",
+   "category": "augments"
+  },
+  "拳击课程": {
+   "en": "Boxing Lessons",
+   "ko": "권투 교습",
+   "category": "augments"
+  },
+  "节外生枝": {
+   "en": "Branching Out",
+   "ko": "가지 뻗기",
+   "category": "augments"
+  },
+  "节外生枝+": {
+   "en": "Branching Out+",
+   "ko": "가지 뻗기+",
+   "category": "augments"
+  },
+  "终身黄铜": {
+   "en": "Bronze For Life",
+   "ko": "영원한 브론즈",
+   "category": "augments"
+  },
+  "终身黄铜 II": {
+   "en": "Bronze For Life II",
+   "ko": "영원한 브론즈 II",
+   "category": "augments"
+  },
+  "来个好伙计！": {
+   "en": "Build A Bud",
+   "ko": "친구 만들기",
+   "category": "augments"
+  },
+  "蘑菇大礼包": {
+   "en": "Bundle o' Shrooms",
+   "ko": "버섯 한 다발 II",
+   "category": "augments"
+  },
+  "存心失利": {
+   "en": "Calculated Loss",
+   "ko": "계산된 패배",
+   "category": "augments"
+  },
+  "进攻宣告": {
+   "en": "Called Shot",
+   "ko": "결과 예측",
+   "category": "augments"
+  },
+  "资本利得": {
+   "en": "Capital Gains",
+   "ko": "자본 이익",
+   "category": "augments"
+  },
+  "资本利得 II": {
+   "en": "Capital Gains II",
+   "ko": "자본 이익 II",
+   "category": "augments"
+  },
+  "游神的盟友": {
+   "en": "Caretaker's Ally",
+   "ko": "수호자의 친구",
+   "category": "augments"
+  },
+  "法师学徒": {
+   "en": "Caster Apprentice",
+   "ko": "마법사 수습생",
+   "category": "augments"
+  },
+  "带之工匠": {
+   "en": "Beltsmith",
+   "ko": "허리띠 제작자",
+   "category": "augments"
+  },
+  "带之工匠 II": {
+   "en": "Beltsmith II",
+   "ko": "허리띠 제작자 II",
+   "category": "augments"
+  },
+  "杖之工匠": {
+   "en": "Staffsmith",
+   "ko": "지팡이 제작자",
+   "category": "augments"
+  },
+  "剑之工匠": {
+   "en": "Swordsmith",
+   "ko": "검 제작자",
+   "category": "augments"
+  },
+  "星界赐福": {
+   "en": "Celestial Blessing",
+   "ko": "천상의 축복",
+   "category": "augments"
+  },
+  "星界赐福 II": {
+   "en": "Celestial Blessing II",
+   "ko": "천상의 축복 II",
+   "category": "augments"
+  },
+  "星界赐福 III": {
+   "en": "Celestial Blessing III",
+   "ko": "천상의 축복 III",
+   "category": "augments"
+  },
+  "挑战者的优雅": {
+   "en": "Challenger's Grace",
+   "ko": "도전자의 은총",
+   "category": "augments"
+  },
+  "弈子配送": {
+   "en": "Champ Delivery",
+   "ko": "챔피언 배달",
+   "category": "augments"
+  },
+  "弈子配送+": {
+   "en": "Champ Delivery+",
+   "ko": "챔피언 배달+",
+   "category": "augments"
+  },
+  "弈子配送++": {
+   "en": "Champ Delivery++",
+   "ko": "챔피언 배달++",
+   "category": "augments"
+  },
+  "弈子空投": {
+   "en": "Champion Airdrop",
+   "ko": "챔피언 공중 보급",
+   "category": "augments"
+  },
+  "作弊码": {
+   "en": "Cheat Code",
+   "ko": "치트 코드",
+   "category": "augments"
+  },
+  "作弊码 II": {
+   "en": "Cheat Code II",
+   "ko": "치트 코드 II",
+   "category": "augments"
+  },
+  "作弊码 III": {
+   "en": "Cheat Code III",
+   "ko": "치트 코드 III",
+   "category": "augments"
+  },
+  "清晰头脑": {
+   "en": "Clear Mind",
+   "ko": "맑은 정신",
+   "category": "augments"
+  },
+  "发条增速器": {
+   "en": "Clockwork Accelerator",
+   "ko": "시계태엽 윤활유",
+   "category": "augments"
+  },
+  "克隆": {
+   "en": "Cloning",
+   "ko": "복제 생성",
+   "category": "augments"
+  },
+  "纷乱头脑": {
+   "en": "Cluttered Mind",
+   "ko": "어수선한 마음",
+   "category": "augments"
+  },
+  "认知税": {
+   "en": "Cognitive Tax",
+   "ko": "인지세",
+   "category": "augments"
+  },
+  "认知税+": {
+   "en": "Cognitive Tax+",
+   "ko": "인지세+",
+   "category": "augments"
+  },
+  "绝境反击": {
+   "en": "Comeback Story",
+   "ko": "역전의 서막",
+   "category": "augments"
+  },
+  "贸易中心": {
+   "en": "Commerce Core",
+   "ko": "거래 중심지",
+   "category": "augments"
+  },
+  "挑个好伙计！": {
+   "en": "Construct a Companion",
+   "ko": "동료 제작",
+   "category": "augments"
+  },
+  "锻造挚友": {
+   "en": "Forge A Friend",
+   "ko": "친구 사귀기",
+   "category": "augments"
+  },
+  "腐蚀": {
+   "en": "Corrosion",
+   "ko": "부식",
+   "category": "augments"
+  },
+  "暴击符文+": {
+   "en": "Crit Rune+",
+   "ko": "치명타 룬",
+   "category": "augments"
+  },
+  "诅咒冠冕": {
+   "en": "Cursed Crown",
+   "ko": "저주받은 왕관",
+   "category": "augments"
+  },
+  "黄金命运": {
+   "en": "Gold Destiny",
+   "ko": "금빛 운명",
+   "category": "augments"
+  },
+  "黄金命运+": {
+   "en": "Gold Destiny+",
+   "ko": "금빛 운명+",
+   "category": "augments"
+  },
+  "棱彩命运": {
+   "en": "Prismatic Destiny",
+   "ko": "프리즘 운명",
+   "category": "augments"
+  },
+  "棱彩命运+": {
+   "en": "Prismatic Destiny+",
+   "ko": "프리즘 운명+",
+   "category": "augments"
+  },
+  "白银命运": {
+   "en": "Silver Destiny",
+   "ko": "은빛 운명",
+   "category": "augments"
+  },
+  "白银命运+": {
+   "en": "Silver Destiny+",
+   "ko": "은빛 운명+",
+   "category": "augments"
+  },
+  "白银命运++": {
+   "en": "Silver Destiny++",
+   "ko": "은빛 운명++",
+   "category": "augments"
+  },
+  "好事成双": {
+   "en": "Double Trouble",
+   "ko": "문제가 두 배",
+   "category": "augments"
+  },
+  "双排": {
+   "en": "Duo Queue",
+   "ko": "2인조",
+   "category": "augments"
+  },
+  "盗宗逆徒": {
+   "en": "Duplicator Deal",
+   "ko": "복제기 거래",
+   "category": "augments"
+  },
+  "宝宝学院": {
+   "en": "Early Learnings",
+   "ko": "조기 교육",
+   "category": "augments"
+  },
+  "电火花": {
+   "en": "Electrocharge",
+   "ko": "전기 충전",
+   "category": "augments"
+  },
+  "电火花 II": {
+   "en": "Electrocharge II",
+   "ko": "전기 충전 II",
+   "category": "augments"
+  },
+  "8级D干的传说": {
+   "en": "Epic Rolldown",
+   "ko": "서사적 새로고침",
+   "category": "augments"
+  },
+  "新纪元": {
+   "en": "Epoch",
+   "ko": "새로운 시대",
+   "category": "augments"
+  },
+  "新纪元+": {
+   "en": "Epoch+",
+   "ko": "새로운 시대+",
+   "category": "augments"
+  },
+  "爆炸式增长": {
+   "en": "Explosive Growth",
+   "ko": "폭발적인 성장",
+   "category": "augments"
+  },
+  "爆炸式增长+": {
+   "en": "Explosive Growth+",
+   "ko": "폭발적인 성장+",
+   "category": "augments"
+  },
+  "手气不错+": {
+   "en": "Feeling Lucky+",
+   "ko": "행운의 기운",
+   "category": "augments"
+  },
+  "战士学徒": {
+   "en": "Fighter Apprentice",
+   "ko": "전사 수습생",
+   "category": "augments"
+  },
+  "战斗机编队 II": {
+   "en": "Fighter Flight II",
+   "ko": "전사 출격 II",
+   "category": "augments"
+  },
+  "战斗机编队": {
+   "en": "Fighter Flight",
+   "ko": "전사 출격",
+   "category": "augments"
+  },
+  "C位的觉悟": {
+   "en": "Find Your Center",
+   "ko": "중심 잡기",
+   "category": "augments"
+  },
+  "集中火力": {
+   "en": "Focused Fire",
+   "ko": "화력 집중",
+   "category": "augments"
+  },
+  "四之力": {
+   "en": "FOURcing",
+   "ko": "4단계 집중",
+   "category": "augments"
+  },
+  "四分之四拍": {
+   "en": "4/4 Time",
+   "ko": "4/4박자",
+   "category": "augments"
+  },
+  "四分之三拍": {
+   "en": "3/4 Time",
+   "ko": "3/4박자",
+   "category": "augments"
+  },
+  "前线地基": {
+   "en": "Frontline Foundation",
+   "ko": "전방의 토대",
+   "category": "augments"
+  },
+  "高瞻远瞩": {
+   "en": "Future Focused",
+   "ko": "미래 집중",
+   "category": "augments"
+  },
+  "知识下载 II": {
+   "en": "Knowledge Download II",
+   "ko": "21골드 획득",
+   "category": "augments"
+  },
+  "大而有力": {
+   "en": "Giant and Mighty",
+   "ko": "거대하고 강력한",
+   "category": "augments"
+  },
+  "镀金钢铁": {
+   "en": "Gilded Steel",
+   "ko": "도금 강철",
+   "category": "augments"
+  },
+  "玻璃大炮": {
+   "en": "Glass Cannon",
+   "ko": "유리 대포",
+   "category": "augments"
+  },
+  "玻璃大炮 II": {
+   "en": "Glass Cannon II",
+   "ko": "유리 대포 II",
+   "category": "augments"
+  },
+  "遥遥领先": {
+   "en": "Going Long",
+   "ko": "장기 투자",
+   "category": "augments"
+  },
+  "有用之材": {
+   "en": "Good For Something",
+   "ko": "다 쓸 데가 있다니까",
+   "category": "augments"
+  },
+  "四喜临门": {
+   "en": "Good FOURtune",
+   "ko": "행운의 4단계",
+   "category": "augments"
+  },
+  "拥抱": {
+   "en": "Group Hug",
+   "ko": "단체 포옹",
+   "category": "augments"
+  },
+  "拥抱 II": {
+   "en": "Group Hug II",
+   "ko": "단체 포옹 II",
+   "category": "augments"
+  },
+  "砍价高手": {
+   "en": "Hard Bargain",
+   "ko": "유리한 조건",
+   "category": "augments"
+  },
+  "治疗法球": {
+   "en": "Healing Orbs",
+   "ko": "회복의 구",
+   "category": "augments"
+  },
+  "治疗法球 II": {
+   "en": "Healing Orbs II",
+   "ko": "회복의 구 II",
+   "category": "augments"
+  },
+  "对冲基金": {
+   "en": "Hedge Fund",
+   "ko": "헤지 펀드",
+   "category": "augments"
+  },
+  "坚守防线": {
+   "en": "Hold the Line",
+   "ko": "진형 유지",
+   "category": "augments"
+  },
+  "花到上头": {
+   "en": "Hustler",
+   "ko": "수완가",
+   "category": "augments"
+  },
+  "投资策略": {
+   "en": "Investment Strategy",
+   "ko": "투자 전략",
+   "category": "augments"
+  },
+  "投资策略 II": {
+   "en": "Investment Strategy II",
+   "ko": "투자 전략 II",
+   "category": "augments"
+  },
+  "是我，宝贝！": {
+   "en": "It's Me, Baby",
+   "ko": "이 몸 등장",
+   "category": "augments"
+  },
+  "珠光莲花": {
+   "en": "Jeweled Lotus",
+   "ko": "보석 연꽃",
+   "category": "augments"
+  },
+  "珠光莲花 II": {
+   "en": "Jeweled Lotus II",
+   "ko": "보석 연꽃 II",
+   "category": "augments"
+  },
+  "跟上节奏": {
+   "en": "Keeping Tempo",
+   "ko": "템포 유지",
+   "category": "augments"
+  },
+  "博弈开启": {
+   "en": "Kick Start",
+   "ko": "시동 걸기",
+   "category": "augments"
+  },
+  "弑君突刺": {
+   "en": "Kingslayer",
+   "ko": "국왕시해자",
+   "category": "augments"
+  },
+  "知识下载": {
+   "en": "Knowledge Download",
+   "ko": "지식 다운로드",
+   "category": "augments"
+  },
+  "了解你的敌人": {
+   "en": "Know Your Enemy",
+   "ko": "적을 알라",
+   "category": "augments"
+  },
+  "后期收益": {
+   "en": "Late Game Scaling",
+   "ko": "후반 성장",
+   "category": "augments"
+  },
+  "后期专家": {
+   "en": "Late Game Specialist",
+   "ko": "후반 전문가",
+   "category": "augments"
+  },
+  "升级咯！": {
+   "en": "Level Up!",
+   "ko": "레벨 업!",
+   "category": "augments"
+  },
+  "灌铅骰子": {
+   "en": "Loaded Dice",
+   "ko": "사기 주사위",
+   "category": "augments"
+  },
+  "科学狂人": {
+   "en": "Mad Science",
+   "ko": "미친 과학",
+   "category": "augments"
+  },
+  "应急护甲": {
+   "en": "Makeshift Armor",
+   "ko": "임시변통 방어구",
+   "category": "augments"
+  },
+  "应急护甲 II": {
+   "en": "Makeshift Armor II",
+   "ko": "임시변통 방어구 II",
+   "category": "augments"
+  },
+  "恶意货币化": {
+   "en": "Malicious Monetization",
+   "ko": "악의적 수익 창출",
+   "category": "augments"
+  },
+  "射手学徒": {
+   "en": "Marksman Apprentice",
+   "ko": "원거리 딜러 수습생",
+   "category": "augments"
+  },
+  "别再错过": {
+   "en": "Missed Connections",
+   "ko": "연결 불가",
+   "category": "augments"
+  },
+  "贪财": {
+   "en": "Money Hungry",
+   "ko": "돈독",
+   "category": "augments"
+  },
+  "贪财+": {
+   "en": "Money Hungry+",
+   "ko": "돈독+",
+   "category": "augments"
+  },
+  "摇钱树": {
+   "en": "Money Monsoon",
+   "ko": "돈 폭풍",
+   "category": "augments"
+  },
+  "不侦察，不变阵": {
+   "en": "NO SCOUT NO PIVOT",
+   "ko": "단일 조합 사수",
+   "category": "augments"
+  },
+  "一，二，五！": {
+   "en": "One, Two, Five!",
+   "ko": "하나, 둘, 다섯!",
+   "category": "augments"
+  },
+  "一二二三": {
+   "en": "One Twos Three",
+   "ko": "하나, 둘, 셋",
+   "category": "augments"
+  },
+  "潘朵拉的备战席": {
+   "en": "Pandora's Bench",
+   "ko": "판도라의 대기석",
+   "category": "augments"
+  },
+  "超级变形重组器": {
+   "en": "Supercombobulator",
+   "ko": "초대격변",
+   "category": "augments"
+  },
+  "耐心是一种美德": {
+   "en": "Patience Is A Virtue",
+   "ko": "참는 자에게 복을",
+   "category": "augments"
+  },
+  "耐心学习": {
+   "en": "Patient Study",
+   "ko": "끈질긴 연구",
+   "category": "augments"
+  },
+  "皮纳塔": {
+   "en": "Piñata",
+   "ko": "피냐타",
+   "category": "augments"
+  },
+  "应急护盾": {
+   "en": "Plot Armor",
+   "ko": "주인공 버프",
+   "category": "augments"
+  },
+  "棱彩门票": {
+   "en": "Prismatic Ticket",
+   "ko": "프리즘 티켓",
+   "category": "augments"
+  },
+  "金字塔骗局": {
+   "en": "Pyramid Scheme",
+   "ko": "피라미드 사기",
+   "category": "augments"
+  },
+  "金字塔骗局，等级2": {
+   "en": "Pyramid Scheme, Level 2",
+   "ko": "피라미드 사기, 2레벨",
+   "category": "augments"
+  },
+  "金字塔骗局，等级3": {
+   "en": "Pyramid Scheme, Level 3",
+   "ko": "피라미드 사기, 3레벨",
+   "category": "augments"
+  },
+  "金字塔骗局，等级4": {
+   "en": "Pyramid Scheme, Level 4",
+   "ko": "피라미드 사기, 4레벨",
+   "category": "augments"
+  },
+  "金字塔骗局，等级5": {
+   "en": "Pyramid Scheme, Level 5",
+   "ko": "피라미드 사기, 5레벨",
+   "category": "augments"
+  },
+  "金字塔骗局，等级6": {
+   "en": "Pyramid Scheme, Level 6",
+   "ko": "피라미드 사기, 6레벨",
+   "category": "augments"
+  },
+  "金字塔骗局，等级7": {
+   "en": "Pyramid Scheme, Level 7",
+   "ko": "피라미드 사기, 7레벨",
+   "category": "augments"
+  },
+  "金字塔骗局，等级8": {
+   "en": "Pyramid Scheme, Level 8",
+   "ko": "피라미드 사기, 8레벨",
+   "category": "augments"
+  },
+  "连败连胜才能连鸡": {
+   "en": "Quick Streaks",
+   "ko": "빠른 연승 및 연패",
+   "category": "augments"
+  },
+  "稀有珍藏": {
+   "en": "Rare Collection",
+   "ko": "희귀 컬렉션",
+   "category": "augments"
+  },
+  "重聚演出": {
+   "en": "Reunion Show",
+   "ko": "재결합 공연",
+   "category": "augments"
+  },
+  "重聚演出 II": {
+   "en": "Reunion Show II",
+   "ko": "재결합 공연 II",
+   "category": "augments"
+  },
+  "D个痛快！": {
+   "en": "Rolling For Days",
+   "ko": "새로고침의 날",
+   "category": "augments"
+  },
+  "版税": {
+   "en": "Royalties",
+   "ko": "저작권료",
+   "category": "augments"
+  },
+  "假人祭品": {
+   "en": "Sacrificial Dummy",
+   "ko": "제물 봇",
+   "category": "augments"
+  },
+  "大买特买": {
+   "en": "Shopping Spree",
+   "ko": "흥청망청",
+   "category": "augments"
+  },
+  "银汤匙": {
+   "en": "Silver Spoon",
+   "ko": "은수저",
+   "category": "augments"
+  },
+  "人生切片": {
+   "en": "Slice of Life",
+   "ko": "일상물",
+   "category": "augments"
+  },
+  "灵魂唤醒": {
+   "en": "Soul Awakening",
+   "ko": "영혼 각성",
+   "category": "augments"
+  },
+  "蔓延之根": {
+   "en": "Spreading Roots",
+   "ko": "뻗어가는 뿌리",
+   "category": "augments"
+  },
+  "蔓延之根+": {
+   "en": "Spreading Roots+",
+   "ko": "뻗어가는 뿌리+",
+   "category": "augments"
+  },
+  "联合作战": {
+   "en": "Stand United",
+   "ko": "단결된 의지",
+   "category": "augments"
+  },
+  "大明星": {
+   "en": "Star of the Show",
+   "ko": "쇼의 주인공",
+   "category": "augments"
+  },
+  "属性叠属性": {
+   "en": "Stats On Stats",
+   "ko": "능력치 더하기 능력치",
+   "category": "augments"
+  },
+  "属性叠属性 II": {
+   "en": "Stats On Stats II",
+   "ko": "능력치 더하기 능력치 II",
+   "category": "augments"
+  },
+  "奇异二重奏 II": {
+   "en": "Strange Duet II",
+   "ko": "기묘한 이중주 II",
+   "category": "augments"
+  },
+  "奇异二重奏 III": {
+   "en": "Strange Duet III",
+   "ko": "기묘한 이중주 III",
+   "category": "augments"
+  },
+  "奇异二重奏": {
+   "en": "Strange Duet",
+   "ko": "기묘한 이중주",
+   "category": "augments"
+  },
+  "冲进舞池": {
+   "en": "Submit to the Pit",
+   "ko": "구덩이에 굴복하라",
+   "category": "augments"
+  },
+  "坦克学徒": {
+   "en": "Tank Apprentice",
+   "ko": "탱커 수습생",
+   "category": "augments"
+  },
+  "浓缩咖啡": {
+   "en": "Espresso",
+   "ko": "에스프레소",
+   "category": "augments"
+  },
+  "Drop II": {
+   "en": "The Drop II",
+   "ko": "절정 II",
+   "category": "augments"
+  },
+  "Drop": {
+   "en": "The Drop",
+   "ko": "절정",
+   "category": "augments"
+  },
+  "羁绊树": {
+   "en": "The Trait Tree",
+   "ko": "특성 나무",
+   "category": "augments"
+  },
+  "羁绊树+": {
+   "en": "The Trait Tree+",
+   "ko": "특성 나무+",
+   "category": "augments"
+  },
+  "武者之心，灭而后生": {
+   "en": "Three Steps Ahead",
+   "ko": "세 발짝 더 빠르게",
+   "category": "augments"
+  },
+  "时间跳跃": {
+   "en": "Time Skip",
+   "ko": "시간 건너뛰기",
+   "category": "augments"
+  },
+  "成吨的属性": {
+   "en": "Tons of Stats!",
+   "ko": "엄청나게 이로운 효과!",
+   "category": "augments"
+  },
+  "成吨的属性！": {
+   "en": "TONS of Stats!",
+   "ko": "엄청나게! 이로운! 효과!",
+   "category": "augments"
+  },
+  "DD街区": {
+   "en": "Trade Sector",
+   "ko": "교환의 장",
+   "category": "augments"
+  },
+  "DD街区+": {
+   "en": "Trade Sector+",
+   "ko": "교환의 장+",
+   "category": "augments"
+  },
+  "羁绊天梯": {
+   "en": "Trait Ladder",
+   "ko": "특성 사다리",
+   "category": "augments"
+  },
+  "双子守护神": {
+   "en": "Twin Guardians",
+   "ko": "쌍둥이 수호자",
+   "category": "augments"
+  },
+  "上进心": {
+   "en": "Upward Mobility",
+   "ko": "출세가도",
+   "category": "augments"
+  },
+  "纵深": {
+   "en": "Verticality",
+   "ko": "고단수",
+   "category": "augments"
+  },
+  "纵深 II": {
+   "en": "Verticality II",
+   "ko": "고단수 II",
+   "category": "augments"
+  },
+  "纵深 III": {
+   "en": "Verticality III",
+   "ko": "고단수 III",
+   "category": "augments"
+  },
+  "等待得值": {
+   "en": "Weight The Worth",
+   "ko": "미학의 기다림",
+   "category": "augments"
+  },
+  "世界巡演": {
+   "en": "World Tour",
+   "ko": "월드 투어",
+   "category": "augments"
+  },
+  "值得等待": {
+   "en": "Worth the Wait",
+   "ko": "기다림의 미학",
+   "category": "augments"
+  },
+  "值得等待 II": {
+   "en": "Worth the Wait II",
+   "ko": "기다림의 미학 II",
+   "category": "augments"
+  },
+  "不拘一格": {
+   "en": "Young and Wild and Free",
+   "ko": "젊음, 광란, 자유",
+   "category": "augments"
+  },
+  "战时补给：反曲之弓": {
+   "en": "Backup Bows",
+   "ko": "예비 활",
+   "category": "augments"
+  },
+  "窃贼帮派": {
+   "en": "Band of Thieves",
+   "ko": "도둑 무리",
+   "category": "augments"
+  },
+  "窃贼帮派 II": {
+   "en": "Band of Thieves II",
+   "ko": "도둑 무리 II",
+   "category": "augments"
+  },
+  "窃贼帮派 II+": {
+   "en": "Band of Thieves II+",
+   "ko": "도둑 무리 II+",
+   "category": "augments"
+  },
+  "窃贼帮派 II++": {
+   "en": "Band of Thieves II++",
+   "ko": "도둑 무리 II++",
+   "category": "augments"
+  },
+  "男爵幻域": {
+   "en": "Baron's Lair",
+   "ko": "남작의 소굴",
+   "category": "augments"
+  },
+  "腰带溢流": {
+   "en": "Belt Overflow",
+   "ko": "넘치는 허리띠",
+   "category": "augments"
+  },
+  "生日聚会": {
+   "en": "Birthday Reunion",
+   "ko": "생일 모임",
+   "category": "augments"
+  },
+  "珍藏财宝 III": {
+   "en": "Buried Treasures III",
+   "ko": "파묻힌 보물 III",
+   "category": "augments"
+  },
+  "混沌召唤": {
+   "en": "Call To Chaos",
+   "ko": "혼돈의 부름",
+   "category": "augments"
+  },
+  "游神的眷顾": {
+   "en": "Caretaker's Favor",
+   "ko": "수호자의 호의",
+   "category": "augments"
+  },
+  "战时补给：暴风大剑": {
+   "en": "Carve a Path",
+   "ko": "길을 내라",
+   "category": "augments"
+  },
+  "杖之工匠 II": {
+   "en": "Staffsmith II",
+   "ko": "지팡이 제작자 II",
+   "category": "augments"
+  },
+  "剑之工匠 II": {
+   "en": "Swordsmith II",
+   "ko": "검 제작자 II",
+   "category": "augments"
+  },
+  "认知过载": {
+   "en": "Cognitive Overload",
+   "ko": "인지 과부하",
+   "category": "augments"
+  },
+  "基础装备自助餐": {
+   "en": "Component Buffet",
+   "ko": "입맛대로 고르는 부품",
+   "category": "augments"
+  },
+  "基础装备大冒险": {
+   "en": "Component Quest",
+   "ko": "조합 아이템 퀘스트",
+   "category": "augments"
+  },
+  "金色炊具": {
+   "en": "Cooking Pot",
+   "ko": "요리용 냄비",
+   "category": "augments"
+  },
+  "精心打造": {
+   "en": "Crafted Crafting",
+   "ko": "정교한 공예",
+   "category": "augments"
+  },
+  "泪流成河": {
+   "en": "Cry Me A River",
+   "ko": "실컷 울어봐라",
+   "category": "augments"
+  },
+  "源计划植入": {
+   "en": "Cybernetic Implants",
+   "ko": "사이버네틱 이식술",
+   "category": "augments"
+  },
+  "源计划上行链路": {
+   "en": "Cybernetic Uplink",
+   "ko": "사이버네틱 통신",
+   "category": "augments"
+  },
+  "更要命的战刃": {
+   "en": "Deadlier Blades",
+   "ko": "치명적인 칼날",
+   "category": "augments"
+  },
+  "更要命的帽子": {
+   "en": "Deadlier Caps",
+   "ko": "더욱 치명적인 모자",
+   "category": "augments"
+  },
+  "假人化": {
+   "en": "Dummify",
+   "ko": "훈련 봇 변환",
+   "category": "augments"
+  },
+  "专属定制": {
+   "en": "Exclusive Customization",
+   "ko": "특별 맞춤 설정",
+   "category": "augments"
+  },
+  "远征": {
+   "en": "Expedition",
+   "ko": "탐사",
+   "category": "augments"
+  },
+  "战时补给：巨人腰带": {
+   "en": "Extra Buckles",
+   "ko": "추가 버클",
+   "category": "augments"
+  },
+  "灵活摇摆": {
+   "en": "Flexible",
+   "ko": "유연함",
+   "category": "augments"
+  },
+  "战时补给：女神之泪": {
+   "en": "Flowing Tears",
+   "ko": "흐르는 눈물",
+   "category": "augments"
+  },
+  "神力天铸": {
+   "en": "Forged In Strength",
+   "ko": "힘을 실은 제련",
+   "category": "augments"
+  },
+  "黄金赌约": {
+   "en": "Golden Gamble",
+   "ko": "경품 추첨",
+   "category": "augments"
+  },
+  "黄金赌约+": {
+   "en": "Golden Gamble+",
+   "ko": "경품 추첨+",
+   "category": "augments"
+  },
+  "黄金赌约++": {
+   "en": "Golden Gamble++",
+   "ko": "경품 추첨++",
+   "category": "augments"
+  },
+  "英勇福袋": {
+   "en": "Heroic Grab Bag",
+   "ko": "영웅 꾸러미",
+   "category": "augments"
+  },
+  "英勇福袋+": {
+   "en": "Heroic Grab Bag+",
+   "ko": "영웅 꾸러미+",
+   "category": "augments"
+  },
+  "英勇福袋++": {
+   "en": "Heroic Grab Bag++",
+   "ko": "영웅 꾸러미++",
+   "category": "augments"
+  },
+  "三相庇护": {
+   "en": "Infinity Protection",
+   "ko": "무한한 보호",
+   "category": "augments"
+  },
+  "投资+": {
+   "en": "Invested+",
+   "ko": "투자+",
+   "category": "augments"
+  },
+  "投资++": {
+   "en": "Invested++",
+   "ko": "투자++",
+   "category": "augments"
+  },
+  "黑铁资产": {
+   "en": "Iron Assets",
+   "ko": "유용한 금속",
+   "category": "augments"
+  },
+  "装备百宝袋": {
+   "en": "Item Grab Bag",
+   "ko": "아이템 꾸러미",
+   "category": "augments"
+  },
+  "休眠锻炉": {
+   "en": "Latent Forge",
+   "ko": "신중한 제작",
+   "category": "augments"
+  },
+  "三幻神": {
+   "en": "Legion Of Threes",
+   "ko": "3단계 군단",
+   "category": "augments"
+  },
+  "活体锻炉": {
+   "en": "Living Forge",
+   "ko": "간이 대장간",
+   "category": "augments"
+  },
+  "幸运手套": {
+   "en": "Lucky Gloves",
+   "ko": "행운의 장갑",
+   "category": "augments"
+  },
+  "幸运手套+": {
+   "en": "Lucky Gloves+",
+   "ko": "행운의 장갑+",
+   "category": "augments"
+  },
+  "奢侈品订购": {
+   "en": "Luxury Subscription",
+   "ko": "호화로운 정기 구독",
+   "category": "augments"
+  },
+  "意料之中的意外": {
+   "en": "Expected Unexpectedness",
+   "ko": "예상된 예상 밖의 결과",
+   "category": "augments"
+  },
+  "魔法投掷": {
+   "en": "Magic Roll",
+   "ko": "마법 주사위",
+   "category": "augments"
+  },
+  "轻量魔法投掷": {
+   "en": "Slightly Magic Roll",
+   "ko": "약간 신비한 주사위",
+   "category": "augments"
+  },
+  "顶尖构筑": {
+   "en": "Max Build",
+   "ko": "극대화 빌드",
+   "category": "augments"
+  },
+  "可大可小": {
+   "en": "Min-Max",
+   "ko": "최적화",
+   "category": "augments"
+  },
+  "锻造器套娃": {
+   "en": "Nesting Anvils",
+   "ko": "마트료시카 모루",
+   "category": "augments"
+  },
+  "锻造器套娃+": {
+   "en": "Nesting Anvils+",
+   "ko": "마트료시카 모루+",
+   "category": "augments"
+  },
+  "1个霸符，2个霸符": {
+   "en": "One Buff Two Buff",
+   "ko": "붉고 푸른 효과",
+   "category": "augments"
+  },
+  "潘朵拉的装备": {
+   "en": "Pandora's Items",
+   "ko": "판도라의 아이템",
+   "category": "augments"
+  },
+  "潘朵拉的装备 II": {
+   "en": "Pandora's Items II",
+   "ko": "판도라의 아이템 II",
+   "category": "augments"
+  },
+  "潘朵拉的装备 II+": {
+   "en": "Pandora's Items II+",
+   "ko": "판도라의 아이템 II+",
+   "category": "augments"
+  },
+  "潘朵拉的装备 II++": {
+   "en": "Pandora's Items II++",
+   "ko": "판도라의 아이템 II++",
+   "category": "augments"
+  },
+  "潘朵拉的装备 III": {
+   "en": "Pandora's Items III",
+   "ko": "판도라의 아이템 III",
+   "category": "augments"
+  },
+  "挖角": {
+   "en": "Pilfer",
+   "ko": "슬쩍하기",
+   "category": "augments"
+  },
+  "便携锻炉": {
+   "en": "Portable Forge",
+   "ko": "휴대용 대장간",
+   "category": "augments"
+  },
+  "承诺之护": {
+   "en": "Promised Protection",
+   "ko": "약속된 보호",
+   "category": "augments"
+  },
+  "光明无赖": {
+   "en": "Radiant Rascal",
+   "ko": "찬란한 장난꾸러기",
+   "category": "augments"
+  },
+  "光明圣物": {
+   "en": "Radiant Relics",
+   "ko": "찬란한 유물",
+   "category": "augments"
+  },
+  "变形重组器": {
+   "en": "Recombobulator",
+   "ko": "대격변 생성기",
+   "category": "augments"
+  },
+  "反响": {
+   "en": "Replication",
+   "ko": "복제",
+   "category": "augments"
+  },
+  "正义报复": {
+   "en": "Retribution",
+   "ko": "응징",
+   "category": "augments"
+  },
+  "打捞桶": {
+   "en": "Salvage Bin",
+   "ko": "재활용 쓰레기통",
+   "category": "augments"
+  },
+  "打捞桶+": {
+   "en": "Salvage Bin+",
+   "ko": "재활용 쓰레기통+",
+   "category": "augments"
+  },
+  "炽天使之拥": {
+   "en": "Seraphim's Staff",
+   "ko": "고위천사의 지팡이",
+   "category": "augments"
+  },
+  "金鳞精萃": {
+   "en": "Shimmerscale Essence",
+   "ko": "빛비늘 정수",
+   "category": "augments"
+  },
+  "物尽其用": {
+   "en": "Slammin'",
+   "ko": "재빠른 무장",
+   "category": "augments"
+  },
+  "物尽其用+": {
+   "en": "Slammin'+",
+   "ko": "재빠른 무장+",
+   "category": "augments"
+  },
+  "小小福袋": {
+   "en": "Small Grab Bag",
+   "ko": "작은 꾸러미",
+   "category": "augments"
+  },
+  "独自升级": {
+   "en": "Solo Leveling",
+   "ko": "나 혼자 레벨업",
+   "category": "augments"
+  },
+  "单身板甲": {
+   "en": "Solo Plate",
+   "ko": "고독한 방패",
+   "category": "augments"
+  },
+  "一波带走俩": {
+   "en": "Speedy Double Kill",
+   "ko": "재빠른 더블 킬",
+   "category": "augments"
+  },
+  "救赎盔甲": {
+   "en": "Spirit Of Redemption",
+   "ko": "구원의 영혼",
+   "category": "augments"
+  },
+  "甜点": {
+   "en": "Sweet Treats",
+   "ko": "달콤한 간식",
+   "category": "augments"
+  },
+  "大剑溢流": {
+   "en": "Sword Overflow",
+   "ko": "넘치는 대검",
+   "category": "augments"
+  },
+  "锅铲厨房": {
+   "en": "Tactician's Kitchen",
+   "ko": "전략가의 주방",
+   "category": "augments"
+  },
+  "团队建设": {
+   "en": "Team Building",
+   "ko": "끈끈한 우정",
+   "category": "augments"
+  },
+  "金霖龙": {
+   "en": "The Golden Dragon",
+   "ko": "황금 드래곤",
+   "category": "augments"
+  },
+  "厨神阿福": {
+   "en": "U.R.F",
+   "ko": "U.R.F",
+   "category": "augments"
+  },
+  "阿福的百宝袋": {
+   "en": "Urf's Grab Bag",
+   "ko": "우르프의 꾸러미",
+   "category": "augments"
+  },
+  "法杖溢流": {
+   "en": "Wand Overflow",
+   "ko": "넘치는 지팡이",
+   "category": "augments"
+  },
+  "征战之路": {
+   "en": "Warpath",
+   "ko": "출정",
+   "category": "augments"
+  },
+  "水乳交融": {
+   "en": "We Stick Together",
+   "ko": "하나로 뭉치는 거지",
+   "category": "augments"
+  },
+  "纺织魔法": {
+   "en": "Woven Magic",
+   "ko": "얽힌 마법",
+   "category": "augments"
+  },
+  "举高点，提伯斯！我看不到舞台": {
+   "en": "Tibbers! I Can't See the Stage",
+   "ko": "티버! 무대가 안 보여",
+   "category": "augments"
+  },
+  "齿痕": {
+   "en": "Bite Marks",
+   "ko": "물린 자국",
+   "category": "augments"
+  },
+  "100%的风头归我": {
+   "en": "100% Chance of Slay",
+   "ko": "무대를 장악할 확률 100%",
+   "category": "augments"
+  },
+  "他是电 他是光": {
+   "en": "He's Electric",
+   "ko": "짜릿한 사나이",
+   "category": "augments"
+  },
+  "我又蹦又唱": {
+   "en": "Dancin' n' Prancin'",
+   "ko": "춤추고 뛰놀기",
+   "category": "augments"
+  },
+  "狂斧渐强音": {
+   "en": "Axe Crescendo",
+   "ko": "도끼 크레센도",
+   "category": "augments"
+  },
+  "救生员值班中": {
+   "en": "Lifeguard on Duty",
+   "ko": "안전 요원 근무 중",
+   "category": "augments"
+  },
+  "爆梗重拳": {
+   "en": "Punch Line",
+   "ko": "펀치라인",
+   "category": "augments"
+  },
+  "法师之环": {
+   "en": "Arcanist Circlet",
+   "ko": "비전 마법사 머리띠",
+   "category": "augments"
+  },
+  "法师之冕": {
+   "en": "Arcanist Crown",
+   "ko": "비전 마법사 왕관",
+   "category": "augments"
+  },
+  "编舞师之环": {
+   "en": "Choreographer Circlet",
+   "ko": "안무가 머리띠",
+   "category": "augments"
+  },
+  "编舞师之冕": {
+   "en": "Choreographer Crown",
+   "ko": "안무가 왕관",
+   "category": "augments"
+  },
+  "舞蹈派对": {
+   "en": "Dance Party",
+   "ko": "댄스 파티",
+   "category": "augments"
+  },
+  "摇滚恶魔之环": {
+   "en": "Rock Circlet",
+   "ko": "락 머리띠",
+   "category": "augments"
+  },
+  "摇滚恶魔之冕": {
+   "en": "Rock Crown",
+   "ko": "락 왕관",
+   "category": "augments"
+  },
+  "寄灭绝于偶像": {
+   "en": "Deathbringer",
+   "ko": "사신",
+   "category": "augments"
+  },
+  "彻夜摇滚": {
+   "en": "Rock All Nite",
+   "ko": "밤새도록 락",
+   "category": "augments"
+  },
+  "刷新.exe": {
+   "en": "reroll.exe",
+   "ko": "새로고침.exe",
+   "category": "augments"
+  },
+  "一枝独秀": {
+   "en": "Big Solo",
+   "ko": "위대한 솔로",
+   "category": "augments"
+  },
+  "心之钢之环": {
+   "en": "Heartsteel Circlet",
+   "ko": "HEARTSTEEL 머리띠",
+   "category": "augments"
+  },
+  "心之钢之冕": {
+   "en": "Heartsteel Crown",
+   "ko": "HEARTSTEEL 왕관",
+   "category": "augments"
+  },
+  "棱彩巡演：心之钢": {
+   "en": "Heartsteel Prismatic Tour",
+   "ko": "HEARTSTEEL 프리즘 투어",
+   "category": "augments"
+  },
+  "棱彩巡演：心之钢+": {
+   "en": "Heartsteel Prismatic Tour+",
+   "ko": "HEARTSTEEL 프리즘 투어+",
+   "category": "augments"
+  },
+  "小分队": {
+   "en": "Small Squad",
+   "ko": "소규모 팀",
+   "category": "augments"
+  },
+  "我欲成仙": {
+   "en": "The Immortal Journey",
+   "ko": "불멸의 영웅",
+   "category": "augments"
+  },
+  "音乐制作人之环": {
+   "en": "Hitmaker Circlet",
+   "ko": "스타 제조기 머리띠",
+   "category": "augments"
+  },
+  "音乐制作人之冕": {
+   "en": "Hitmaker Crown",
+   "ko": "스타 제조기 왕관",
+   "category": "augments"
+  },
+  "大触打击乐之环": {
+   "en": "Illbeats Circlet",
+   "ko": "일류 비트 머리띠",
+   "category": "augments"
+  },
+  "大触打击乐之冕": {
+   "en": "Illbeats Crown",
+   "ko": "일류 비트 왕관",
+   "category": "augments"
+  },
+  "离子火花之环": {
+   "en": "Ionic Spark Circlet",
+   "ko": "Ionic Spark 머리띠",
+   "category": "augments"
+  },
+  "离子火花之冕": {
+   "en": "Ionic Spark Crown",
+   "ko": "Ionic Spark 왕관",
+   "category": "augments"
+  },
+  "各绽异彩，光芒万丈": {
+   "en": "Forever Burning Brighter",
+   "ko": "영원히 불타는 빛",
+   "category": "augments"
+  },
+  "棱彩巡演：离子火花": {
+   "en": "Ionic Spark Prismatic Tour",
+   "ko": "Ionic Spark 프리즘 투어",
+   "category": "augments"
+  },
+  "棱彩巡演：离子火花+": {
+   "en": "Ionic Spark Prismatic Tour+",
+   "ko": "Ionic Spark 프리즘 투어+",
+   "category": "augments"
+  },
+  "夜空正被点亮": {
+   "en": "Light up the Sky",
+   "ko": "하늘을 수놓는 불꽃",
+   "category": "augments"
+  },
+  "声浪高涨，心跳合拍": {
+   "en": "Our Hearts Aligned",
+   "ko": "하나된 마음으로",
+   "category": "augments"
+  },
+  "爵士乐之环": {
+   "en": "Jazz Circlet",
+   "ko": "재즈 머리띠",
+   "category": "augments"
+  },
+  "爵士乐之冕": {
+   "en": "Jazz Crown",
+   "ko": "재즈 왕관",
+   "category": "augments"
+  },
+  "洗耳恭听": {
+   "en": "Dig on This",
+   "ko": "이거나 들어봐",
+   "category": "augments"
+  },
+  "K/DA之环": {
+   "en": "K/DA Circlet",
+   "ko": "K/DA 머리띠",
+   "category": "augments"
+  },
+  "K/DA之冕": {
+   "en": "K/DA Crown",
+   "ko": "K/DA 왕관",
+   "category": "augments"
+  },
+  "棱彩巡演：K/DA": {
+   "en": "K/DA Prismatic Tour",
+   "ko": "K/DA 프리즘 투어",
+   "category": "augments"
+  },
+  "棱彩巡演：K/DA+": {
+   "en": "K/DA Prismatic Tour+",
+   "ko": "K/DA 프리즘 투어+",
+   "category": "augments"
+  },
+  "叫嚣着狂乱的极致": {
+   "en": "Running Wild",
+   "ko": "거친 질주",
+   "category": "augments"
+  },
+  "巨星能量": {
+   "en": "Star Power",
+   "ko": "별의 힘",
+   "category": "augments"
+  },
+  "生涯规划": {
+   "en": "Management Track",
+   "ko": "매니지먼트의 길",
+   "category": "augments"
+  },
+  "生涯规划+": {
+   "en": "Management Track+",
+   "ko": "매니지먼트의 길+",
+   "category": "augments"
+  },
+  "股东大会": {
+   "en": "Stakeholder Management",
+   "ko": "투자자 관리",
+   "category": "augments"
+  },
+  "股东大会+": {
+   "en": "Stakeholder Management+",
+   "ko": "투자자 관리+",
+   "category": "augments"
+  },
+  "舞者之环": {
+   "en": "Slayer Circlet",
+   "ko": "학살자 머리띠",
+   "category": "augments"
+  },
+  "舞者之冕": {
+   "en": "Slayer Crown",
+   "ko": "학살자 왕관",
+   "category": "augments"
+  },
+  "海之歌之环": {
+   "en": "Beach Pop Circlet",
+   "ko": "비치 팝 머리띠",
+   "category": "augments"
+  },
+  "海之歌之冕": {
+   "en": "Beach Pop Crown",
+   "ko": "비치 팝 왕관",
+   "category": "augments"
+  },
+  "赶海": {
+   "en": "Unearthed Treasure",
+   "ko": "발굴된 보물",
+   "category": "augments"
+  },
+  "五杀乐队之环": {
+   "en": "Pentakill Circlet",
+   "ko": "펜타킬 머리띠",
+   "category": "augments"
+  },
+  "五杀乐队之冕": {
+   "en": "Pentakill Crown",
+   "ko": "펜타킬 왕관",
+   "category": "augments"
+  },
+  "风暴聚集": {
+   "en": "Gathering Storm",
+   "ko": "폭풍의 결집",
+   "category": "augments"
+  },
+  "棱彩巡演：五杀乐队": {
+   "en": "Pentakill Prismatic Tour",
+   "ko": "펜타킬 프리즘 투어",
+   "category": "augments"
+  },
+  "棱彩巡演：五杀乐队+": {
+   "en": "Pentakill Prismatic Tour+",
+   "ko": "펜타킬 프리즘 투어+",
+   "category": "augments"
+  },
+  "非主流之环": {
+   "en": "Renegade Circlet",
+   "ko": "무법자 머리띠",
+   "category": "augments"
+  },
+  "非主流之冕": {
+   "en": "Renegade Crown",
+   "ko": "무법자 왕관",
+   "category": "augments"
+  },
+  "丶掷骰犭王人灬": {
+   "en": "High Rolling",
+   "ko": "간 큰 도박",
+   "category": "augments"
+  },
+  "迅击鼓手之环": {
+   "en": "Swiftstriker Circlet",
+   "ko": "신속타격대 머리띠",
+   "category": "augments"
+  },
+  "迅击鼓手之冕": {
+   "en": "Swiftstriker Crown",
+   "ko": "신속타격대 왕관",
+   "category": "augments"
+  },
+  "千刀万剐": {
+   "en": "Death by a Thousand Cuts",
+   "ko": "난도질",
+   "category": "augments"
+  },
+  "真实伤害之环": {
+   "en": "True Damage Circlet",
+   "ko": "True Damage 머리띠",
+   "category": "augments"
+  },
+  "真实伤害之冕": {
+   "en": "True Damage Crown",
+   "ko": "True Damage 왕관",
+   "category": "augments"
+  },
+  "化痛苦为激情": {
+   "en": "Pain into Passion",
+   "ko": "고통을 열정으로",
+   "category": "augments"
+  },
+  "棱彩巡演：真实伤害": {
+   "en": "True Damage Prismatic Tour",
+   "ko": "True Damage 프리즘 투어",
+   "category": "augments"
+  },
+  "在剧院中永生": {
+   "en": "Immortalized in Theater",
+   "ko": "불멸로 남을 무대",
+   "category": "augments"
+  },
+  "古典乐之环": {
+   "en": "Classical Circlet",
+   "ko": "클래식 머리띠",
+   "category": "augments"
+  },
+  "古典乐之冕": {
+   "en": "Classical Crown",
+   "ko": "클래식 왕관",
+   "category": "augments"
+  }
+ },
+ "gameplay_terms": {
+  "Teamfight Tactics": {
+   "ko": "전략적 팀 전투",
+   "source": "official KO patch notes title"
+  },
+  "Augment": {
+   "ko": "증강",
+   "source": "official KO patch notes 19.2"
+  },
+  "Trait": {
+   "ko": "특성",
+   "source": "official KO patch notes; client UI 특성 필터"
+  },
+  "Emblem": {
+   "ko": "상징",
+   "source": "official KO patch notes 19.2; item names e.g. HEARTSTEEL 상징"
+  },
+  "comp / composition": {
+   "ko": "조합",
+   "source": "official KO patch notes 19.2 (리롤 조합, 빠른 9레벨 조합)"
+  },
+  "reroll (comp)": {
+   "ko": "리롤",
+   "source": "official KO patch notes 19.2 (리롤 조합)"
+  },
+  "roll / refresh (shop)": {
+   "ko": "새로고침",
+   "source": "official KO patch notes 19.2 (무료 새로고침, 새로고침 횟수)"
+  },
+  "fast 9": {
+   "ko": "빠른 9레벨",
+   "source": "official KO patch notes 19.2 (빠른 9레벨 조합)"
+  },
+  "level": {
+   "ko": "레벨",
+   "source": "official KO patch notes 19.1/19.2"
+  },
+  "star level": {
+   "ko": "별 레벨",
+   "source": "official KO patch notes 19.2"
+  },
+  "stage": {
+   "ko": "스테이지",
+   "source": "official KO patch notes"
+  },
+  "win streak / loss streak": {
+   "ko": "연승/연패",
+   "source": "official KO patch notes 19.1"
+  },
+  "cost tier (1-cost..5-cost)": {
+   "ko": "1단계..5단계",
+   "source": "official KO patch notes (5단계 챔피언)"
+  },
+  "component item": {
+   "ko": "조합 아이템",
+   "source": "official KO patch notes 19.1"
+  },
+  "Radiant item": {
+   "ko": "찬란한 ...",
+   "source": "item names e.g. 찬란한 무한의 대검"
+  },
+  "Team Planner": {
+   "ko": "팀 구성",
+   "source": "client UI string tftteamplanner_title"
+  },
+  "Tactician": {
+   "ko": "전략가",
+   "source": "official KO patch notes 19.1"
+  },
+  "Little Legend": {
+   "ko": "꼬마 전설이",
+   "source": "official KO patch notes 19.1"
+  },
+  "Silver / Gold / Prismatic augment": {
+   "ko": "실버 / 골드 / 프리즘",
+   "source": "official KO patch notes 19.1 (실버, 골드, 프리즘)"
+  },
+  "unlock (champion unlock)": {
+   "ko": "잠금 해제",
+   "source": "client string 잠금 해제; confirm in-game wording for Set 19 unlock system before use"
+  }
+ },
+ "unverified_terms": {
+  "Team Code / deck code": {
+   "ko": null,
+   "note": "No official Korean UI string found yet. comtftcom posts say \"Team Code\". Leave untranslated or show the English label until confirmed in the Korean client."
+  },
+  "fast 8": {
+   "ko": null,
+   "note": "Only \"빠른 9레벨\" is attested in official KO notes. Do not assume 빠른 8레벨 without a source."
+  },
+  "slow roll": {
+   "ko": null,
+   "note": "Not found in official KO sources checked."
+  },
+  "Level 8 Reroll": {
+   "ko": null,
+   "note": "Label on ComTFT images. Official wording for level-specific reroll not confirmed."
+  },
+  "High Value": {
+   "ko": null,
+   "note": "Label on ComTFT cover images; not an official term found."
+  },
+  "carry / frontline / utility items": {
+   "ko": null,
+   "note": "Community vocabulary; official KO equivalents not confirmed in sources checked."
+  }
+ }
+}
