@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:18:19+09:00",
+  "updated_at": "2026-12-22T10:32:56+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -24,16 +24,16 @@
       "content": "해외 고수 해설 영상을 일본어로 번역한 노션 공략(본문 전체 + 이미지)"
     }
   ],
-  "total_decks": 28,
+  "total_decks": 29,
   "counts": {
-    "entries": 28,
+    "entries": 29,
     "deck_cards": 17,
-    "patch_notes": 5,
+    "patch_notes": 6,
     "notion_guides": 6,
-    "polls": 20,
+    "polls": 21,
     "team_codes": 8,
-    "images": 161,
-    "author_replies": 37
+    "images": 162,
+    "author_replies": 39
   },
   "terminology": "챔피언·특성·아이템·증강 이름은 data/glossary.json(라이엇 세트 19 클라이언트 데이터 기준 공식 한국어)을 따른다. \"팀 코드(Team Code)\"는 공식 한국어 UI 표기를 확인하지 못해 영문을 병기한다.",
   "notes": [
@@ -42,6 +42,83 @@
     "이미지는 저장소 기준 상대 경로(images/...)다."
   ],
   "decks": [
+    {
+      "id": "comtftcom-2135059013825896651",
+      "source_handle": "comtftcom",
+      "source_name": "ComTFT",
+      "source_type": "patch_note",
+      "title_ko": "일류 비트 데시벨(dB) 효율 분석",
+      "title_original": "🎧 ILLBEATS BREAKDOWN",
+      "patch": "세트 19",
+      "posted_at": "2026-12-22T02:05:11+09:00",
+      "x_url": "https://x.com/comtftcom/status/2135059013825896651",
+      "external_links": [],
+      "summary_ko": "일류 비트 특성의 데시벨(dB) 구간별 체력·공격력·주문력·골드 확률 상승량(점감 포함)을 정리한 정보 카드. 1~2 dB 구간 효율이 가장 높고(체력 1.8%, 공격력 3.5%, 주문력 3.2%, 골드 확률 3%), 구간이 올라갈수록 데시벨당 상승량이 줄어들며 10 dB 최대치는 체력 16%, 공격력 28%, 주문력 26%, 골드 확률 24.2%다. 작성자 투표(진행 중, 83표)에서는 '균형 분배'가 41.0%로 가장 많았다.",
+      "body_ko": "🎧 일류 비트 분석\n\n모든 데시벨(dB)의 가치가 똑같지는 않아요!\n최대 효율을 내려면 데시벨을 어떻게 분배해야 할까요? 👀\n\n#TFT",
+      "body_original": "🎧 ILLBEATS BREAKDOWN\n\nNot every dB is worth the same!\nHow do you distribute your dB for maximum value? 👀\n\n#TFT https://t.co/JIN6kGpp76",
+      "team_code": null,
+      "team_code_units_ko": [],
+      "champions_ko": [],
+      "traits_ko": [
+        "일류 비트"
+      ],
+      "poll": {
+        "question_ko": "데시벨(dB)을 어떻게 분배하시나요?",
+        "question_original": "How do you allocate your dB?",
+        "status": "open",
+        "closes_at": "2026-12-23T02:05:00+09:00",
+        "total_votes": 83,
+        "leading_option": "⚖️ 균형 분배",
+        "leading_tier": null,
+        "reply_id": "2135059144667459755",
+        "reply_url": "https://x.com/comtftcom/status/2135059144667459755",
+        "options": [
+          {
+            "label": "🎯 한 능력치에 몰빵",
+            "label_original": "🎯 Max out one stat",
+            "votes": 22,
+            "pct": 26.5
+          },
+          {
+            "label": "⚖️ 균형 분배",
+            "label_original": "⚖️ Balanced distribution",
+            "votes": 34,
+            "pct": 41.0
+          },
+          {
+            "label": "🪙 골드 우선",
+            "label_original": "🪙 Gold first",
+            "votes": 17,
+            "pct": 20.5
+          },
+          {
+            "label": "🔄 조합에 따라 다름",
+            "label_original": "🔄 Depends on the comp",
+            "votes": 10,
+            "pct": 12.0
+          }
+        ]
+      },
+      "tier": null,
+      "images": [
+        {
+          "path": "images/x_comtftcom_2135059013825896651_1_HaFAdhUXsAIkVaQ.jpg",
+          "caption_ko": "일류 비트 데시벨(dB)당 보너스 표: 1~2 dB(체력 1.8%·공격력 3.5%·주문력 3.2%·골드 확률 3%), 3~4 dB(1.6%·3.2%·3%·2.6%), 5 dB(1.6%·2.8%·2.5%·2.4%), 6 dB(1.6%·2.8%·2.5%·2.2%), 7~8 dB(1.6%·2.5%·2.3%·2.2%), 9~10 dB(1.4%·2%·2%·2%), 최대 10 dB 누적(체력 16%·공격력 28%·주문력 26%·골드 확률 24.2%)",
+          "original_url": "https://pbs.twimg.com/media/HaFAdhUXsAIkVaQ.jpg"
+        }
+      ],
+      "guide_sections_ko": [],
+      "author_replies": [],
+      "metrics": {
+        "likes": 32,
+        "reposts": 5,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 25
+      },
+      "language_original": "en",
+      "set": "TFTSet19"
+    },
     {
       "id": "comtftcom-2134707111481290753",
       "source_handle": "comtftcom",
@@ -53,7 +130,7 @@
       "posted_at": "2026-12-21T02:46:50+09:00",
       "x_url": "https://x.com/comtftcom/status/2134707111481290753",
       "external_links": [],
-      "summary_ko": "19.2b 기준 '6 전쟁기계 유미 & 탈리야' 조합. 타릭·애니·브라움·멜·요릭·유미·자크·탈리야·바이를 쓰고, 전쟁기계 6, 비치 팝 3, 비전 마법사·앙코르·일류 비트·R&B 2를 맞춘다. 단단한 전쟁기계 앞라인으로 유미와 탈리야를 지키는 AP 조합이며, 팀 코드는 타릭, 애니, 브라움, 멜, 요릭, 유미, 자크, 탈리야, 바이로 해석된다. 작성자 투표(진행 중, 160표)에서는 B티어가 40.6%로 가장 많았다.",
+      "summary_ko": "19.2b 기준 '6 전쟁기계 유미 & 탈리야' 조합. 타릭·애니·브라움·멜·요릭·유미·자크·탈리야·바이를 쓰고, 전쟁기계 6, 비치 팝 3, 비전 마법사·앙코르·일류 비트·R&B 2를 맞춘다. 단단한 전쟁기계 앞라인으로 유미와 탈리야를 지키는 AP 조합이며, 팀 코드는 타릭, 애니, 브라움, 멜, 요릭, 유미, 자크, 탈리야, 바이로 해석된다. 작성자 투표(278표)에서는 B티어가 47.8%로 가장 많았다.",
       "body_ko": "🐱 유미 조합 가이드 | 19.2b\n\n전쟁기계 6명을 넣은, 더 단단한 유미 조합!\n이 앞라인이 유미를 충분히 지켜 줘서 유미가 캐리할 수 있을까요? 👀\n\n#TFT",
       "body_original": "🐱 YUUMI COMP GUIDE | 19.2b\n\nA tankier Yuumi comp with 6 Juggernauts!\nCan this frontline keep Yuumi safe enough to carry? 👀\n\n#TFT https://twitter.com/comtftcom/status/2134707111481290753/photo/1",
       "team_code": "024303f03f641943f44144242f438000TFTSet19",
@@ -90,9 +167,9 @@
       "poll": {
         "question_ko": "이 조합을 어떻게 평가하시겠어요?",
         "question_original": "How would you rate this comp?",
-        "status": "open",
+        "status": "closed",
         "closes_at": "2026-12-22T02:48:00+09:00",
-        "total_votes": 160,
+        "total_votes": 278,
         "leading_option": "🤔 B티어",
         "leading_tier": "B",
         "reply_id": "2134707632044728587",
@@ -101,26 +178,26 @@
           {
             "label": "🔥 S티어",
             "label_original": "🔥 S Tier",
-            "votes": 11,
-            "pct": 6.9
+            "votes": 18,
+            "pct": 6.5
           },
           {
             "label": "💪 A티어",
             "label_original": "💪 A Tier",
-            "votes": 55,
-            "pct": 34.4
+            "votes": 85,
+            "pct": 30.6
           },
           {
             "label": "🤔 B티어",
             "label_original": "🤔 B Tier",
-            "votes": 65,
-            "pct": 40.6
+            "votes": 133,
+            "pct": 47.8
           },
           {
             "label": "📉 C티어 이하",
             "label_original": "📉 C Tier or below",
-            "votes": 29,
-            "pct": 18.1
+            "votes": 42,
+            "pct": 15.1
           }
         ]
       },
@@ -170,14 +247,40 @@
           "reply_to_url": "https://x.com/carvalhigorr/status/2134758835260625360",
           "reply_to_text_original": "@comtftcom I've been using it, never get any 1st but never got bot 4. https://twitter.com/carvalhigorr/status/2134758835260625360/photo/1",
           "reply_to_text_ko": "@comtftcom 써 보고 있는데 1등은 한 번도 못 했지만 하위 4등은 한 번도 안 했어요."
+        },
+        {
+          "id": "2134940850220093492",
+          "url": "https://x.com/comtftcom/status/2134940850220093492",
+          "posted_at": "2026-12-21T18:15:38+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "블라디미르가 잠금 해제까지 다 해 주죠 😂",
+          "text_original": "@Atalkingrock_ Vlad does it all, even the unlock 😂",
+          "reply_to_handle": "Atalkingrock_",
+          "reply_to_url": "https://x.com/Atalkingrock_/status/2134850750421573926",
+          "reply_to_text_original": "@comtftcom im a big fan of vlad over mel.",
+          "reply_to_text_ko": "@comtftcom 저는 멜보다 블라디미르를 훨씬 선호해요."
+        },
+        {
+          "id": "2134941299220553802",
+          "url": "https://x.com/comtftcom/status/2134941299220553802",
+          "posted_at": "2026-12-21T18:17:25+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "5단계 바이를 얻는 게 가장 이상적이지만, 멜 대신 블라디미르를 쓸 수도 있어요!",
+          "text_original": "@FireWaddles @carvalhigorr Getting 5-cost Vi would be ideal, but you can also use Vlad instead of Mel!",
+          "reply_to_handle": "FireWaddles",
+          "reply_to_url": "https://x.com/FireWaddles/status/2134896378266681483",
+          "reply_to_text_original": "@carvalhigorr @comtftcom how do u force taliyah? cheating a pyke unlock?",
+          "reply_to_text_ko": "@carvalhigorr @comtftcom 탈리야는 어떻게 강제로 띄우나요? 파이크 잠금 해제를 활용하나요?"
         }
       ],
       "metrics": {
-        "likes": 273,
-        "reposts": 12,
-        "replies": 4,
+        "likes": 463,
+        "reposts": 23,
+        "replies": 5,
         "quotes": 3,
-        "bookmarks": 186
+        "bookmarks": 321
       },
       "language_original": "en",
       "set": "TFTSet19"
