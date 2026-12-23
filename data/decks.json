@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:32:56+09:00",
+  "updated_at": "2026-12-23T10:40:05+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -24,16 +24,16 @@
       "content": "해외 고수 해설 영상을 일본어로 번역한 노션 공략(본문 전체 + 이미지)"
     }
   ],
-  "total_decks": 29,
+  "total_decks": 34,
   "counts": {
-    "entries": 29,
-    "deck_cards": 17,
+    "entries": 34,
+    "deck_cards": 18,
     "patch_notes": 6,
-    "notion_guides": 6,
-    "polls": 21,
-    "team_codes": 8,
-    "images": 162,
-    "author_replies": 39
+    "notion_guides": 10,
+    "polls": 22,
+    "team_codes": 9,
+    "images": 248,
+    "author_replies": 42
   },
   "terminology": "챔피언·특성·아이템·증강 이름은 data/glossary.json(라이엇 세트 19 클라이언트 데이터 기준 공식 한국어)을 따른다. \"팀 코드(Team Code)\"는 공식 한국어 UI 표기를 확인하지 못해 영문을 병기한다.",
   "notes": [
@@ -42,6 +42,3506 @@
     "이미지는 저장소 기준 상대 경로(images/...)다."
   ],
   "decks": [
+    {
+      "id": "scilla_tftft-2135508617331954027",
+      "source_handle": "scilla_tftft",
+      "source_name": "Scilla",
+      "source_type": "notion_guide",
+      "title_ko": "거인의 결의 애니 성능 분석 — 윈딩정선리 (19.2b)",
+      "title_original": "巨人の誓いアニーの性能分析",
+      "patch": "19.2b",
+      "posted_at": "2026-12-23T07:51:44+09:00",
+      "x_url": "https://x.com/scilla_tftft/status/2135508617331954027",
+      "notion_url": "https://busy-ziconium-740.notion.site/43e859a65b0a80fc9693d27e9aa0c3d7",
+      "external_links": [
+        {
+          "label": "원본 영상 (Bilibili)",
+          "url": "https://www.bilibili.com/video/BV1ouUdzWE5b"
+        },
+        {
+          "label": "노션 공략(번역 원문)",
+          "url": "https://busy-ziconium-740.notion.site/43e859a65b0a80fc9693d27e9aa0c3d7"
+        },
+        {
+          "label": "Bilibili",
+          "url": "https://space.bilibili.com/3493113142184590/?spm_id_from=333.788.upinfo.detail.click"
+        },
+        {
+          "label": "TFTips",
+          "url": "https://tftips.app/champs/19_annie"
+        },
+        {
+          "label": "TFTips",
+          "url": "https://tftips.app/s/KZ5LT3"
+        },
+        {
+          "label": "TFTips",
+          "url": "https://tftips.app/champs/19_taric"
+        },
+        {
+          "label": "TFTips",
+          "url": "https://tftips.app/champs/19_lulu"
+        }
+      ],
+      "summary_ko": "19.2b 핫픽스 보호막 너프(525→475) 이후에도 룰루·애쉬 조합의 단독 앞라인 애니에게 가고일 돌갑옷 + 크라운가드 + 거인의 결의가 최강인 이유를 분석한 공략. 타릭의 보호막(마나 잠금 없음 + 크라운가드 20% 증폭, 3성 애니 기준 평균 등수 -0.69)과 룰루의 기본 체력 부여(거인의 결의 최대 체력 % 증폭) 시너지로 정령의 형상보다 4,000, 워모그의 갑옷보다 7,000 많은 피해를 버텨내는 수치를 검증했다.",
+      "body_ko": "윈딩정선리의 거인의 결의 애니 성능 분석 영상을 번역했습니다.",
+      "body_original": "云顶精神力氏による巨人の誓いアニーの性能分析動画も翻訳しました。\n\n動画：\nhttps://www.bilibili.com/video/BV1ouUdzWE5b\n翻訳：\nhttps://busy-ziconium-740.notion.site/43e859a65b0a80fc9693d27e9aa0c3d7",
+      "team_code": null,
+      "team_code_units_ko": [],
+      "champions_ko": [
+        "애니",
+        "타릭",
+        "룰루",
+        "애쉬"
+      ],
+      "traits_ko": [
+        "전쟁기계",
+        "비전 마법사"
+      ],
+      "poll": null,
+      "tier": null,
+      "images": [
+        {
+          "path": "images/notion_titans_annie_1.png",
+          "caption_ko": "애니 스킬 및 능력치 정보 (TFTips) https://tftips.app/champs/19_annie",
+          "original_url": "attachment:dbbaa3ad-fd3a-4d4b-b05c-afce373d5c84:image.png"
+        },
+        {
+          "path": "images/notion_titans_annie_2.png",
+          "caption_ko": "19.2b 애니 보호막 너프 및 룰루·애쉬 조합 참고 (TFTips) https://tftips.app/s/KZ5LT3",
+          "original_url": "attachment:9b07a1ad-e0f1-4510-9e03-1adc6a2794a8:image.png"
+        },
+        {
+          "path": "images/notion_titans_annie_3.png",
+          "caption_ko": "타릭 스킬 및 능력치 정보 (TFTips) https://tftips.app/champs/19_taric",
+          "original_url": "attachment:48cbf4f8-b52a-4a85-99cb-8d1830c66486:image.png"
+        },
+        {
+          "path": "images/notion_titans_annie_4.png",
+          "caption_ko": "3성 애니 기준 타릭 유무에 따른 평균 등수 차이 데이터",
+          "original_url": "attachment:9f192503-c5c2-48b8-8b61-d451055720da:image.png"
+        },
+        {
+          "path": "images/notion_titans_annie_5.png",
+          "caption_ko": "룰루 스킬 및 능력치 정보 (TFTips) https://tftips.app/champs/19_lulu",
+          "original_url": "attachment:8ea58f6d-a07c-40fc-a541-755e9d2cd986:image.png"
+        },
+        {
+          "path": "images/notion_titans_annie_6.png",
+          "caption_ko": "아군(타릭·룰루) 포함 시 애니 아이템별 버틸 수 있는 피해량 비교 그래프",
+          "original_url": "attachment:d66ea969-8612-4932-bc54-144efbf6d131:annie_jp_clear.png"
+        }
+      ],
+      "guide_sections_ko": [
+        {
+          "type": "heading",
+          "text_ko": "원본 영상: https://www.bilibili.com/video/BV1ouUdzWE5b\n게시자: 윈딩정선리",
+          "text_original": "元動画：https://www.bilibili.com/video/BV1ouUdzWE5b\n投稿者：云顶精神力",
+          "links": [
+            "https://www.bilibili.com/video/BV1ouUdzWE5b",
+            "https://space.bilibili.com/3493113142184590/?spm_id_from=333.788.upinfo.detail.click"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "B 패치 이후에도 거인의 결의는 여전히 애니에게 잘 어울리는 아이템이다.",
+          "text_original": "Bパッチ後も、巨人の誓いは依然としてアニーに適したアイテムです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이번 아이템 분석의 주인공은 전쟁기계·비전 마법사 애니이다.",
+          "text_original": "アイテム分析、ジャガーノート・アルカニストのアニーです。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_annie_1.png",
+          "caption_ko": "애니 스킬 및 능력치 정보 (TFTips) https://tftips.app/champs/19_annie",
+          "link_url": "https://tftips.app/champs/19_annie"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "먼저 스킬을 살펴보자. 애니의 스킬은 보호막을 획득하고 범위 피해를 입히며, 4초 동안 상처를 부여한다.",
+          "text_original": "まずはスキルを見てみましょう。アニーのスキルはシールドを獲得し、範囲ダメージを与えるとともに、4秒間の負傷を付与します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "19.2b 핫픽스에서는 애니의 보호막 수치가 525에서 475로 하향되었다.",
+          "text_original": "19.2bのホットフィックスでは、アニーのシールド量が525から475に引き下げられました。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_annie_2.png",
+          "caption_ko": "19.2b 애니 보호막 너프 및 룰루·애쉬 조합 참고 (TFTips) https://tftips.app/s/KZ5LT3",
+          "link_url": "https://tftips.app/s/KZ5LT3"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "개발자에 따르면 룰루·애쉬 조합의 메인 탱커인 애니가 너무 강해서 지나치게 많은 피해를 버텨낸 것이 이유라고 한다.",
+          "text_original": "開発者によると、ルルアッシュ構成のメインタンクであるアニーが強すぎて、あまりにも多くのダメージに耐えられていたことが理由だそうです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그렇다면 아예 개발자의 의도에 반대로 가 보자. 애니가 더 많은 피해를 버텨낼 방법을 찾아보는 것이다.",
+          "text_original": "ならば、あえて開発者に逆らって、アニーがさらに多くのダメージに耐えられる方法を考えてみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "첫 번째 아이템이다. 애니는 최전방에 단독 배치하기 때문에 가고일 돌갑옷이 필수다.",
+          "text_original": "まず1つ目のアイテムです。アニーは単独で最前列に配置するため、ガーゴイルストーンプレートが欠かせません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "다음으로 크라운가드를 장착한다. 이를 통해 애니가 받는 모든 보호막 수치가 20% 증가하며, 이번 시너지의 핵심 기반이 된다.",
+          "text_original": "続いて、クラウンガードを持たせます。これにより、アニーが受けるすべてのシールド量が20%増加します。これが今回のシナジーの土台にもなります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "마지막 아이템으로는 거인의 결의를 선택한다. 애니는 최전방 단독 배치이므로 거인의 결의 중첩을 빠르게 최대치까지 쌓을 수 있다.",
+          "text_original": "最後の1つには巨人の誓いを選びます。アニーは単独で最前列に配置するため、巨人の誓いのスタックを素早く最大まで溜めることができます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "최대 중첩 시 얻는 주문력과 최대 체력 비율 증가는 모두 애니가 가장 필요로 하는 능력치다.",
+          "text_original": "最大スタック時に得られる魔力と最大HPの割合増加は、どちらもアニーが最も必要としているステータスです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "시너지 효과가 여기서 끝이라고 생각했는가?",
+          "text_original": "これで相乗効果は終わりだと思いましたか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "애니가 이렇게까지 단단한 이유는 이 조합에 서포터가 2명 있기 때문이다.",
+          "text_original": "アニーがこれほど硬いのは、この構成にサポートが2体いるからです。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_annie_3.png",
+          "caption_ko": "타릭 스킬 및 능력치 정보 (TFTips) https://tftips.app/champs/19_taric",
+          "link_url": "https://tftips.app/champs/19_taric"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그중 한 명이 타릭이다.",
+          "text_original": "そのうちの1体がタリックです。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_annie_4.png",
+          "caption_ko": "3성 애니 기준 타릭 유무에 따른 평균 등수 차이 데이터"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "3성 애니 기준으로 필터링해 보면, 아이템을 아무것도 주지 않은 타릭 1명만 있어도 평균 등수 차이가 -0.69나 벌어진다.",
+          "text_original": "★3アニーで絞り込むと、アイテムを何も持っていないタリックが1体いるだけで、平均順位の差は−0.69にもなります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "타릭이 매우 중요한 이유는 스킬로 피해를 입은 아군에게 보호막을 부여할 수 있기 때문이다.",
+          "text_original": "タリックが非常に重要なのは、タリックのスキルでダメージを受けた味方にシールドを付与できるからです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "애니를 최전방에 단독 배치하면 이 보호막은 반드시 애니에게 들어간다.",
+          "text_original": "アニーを単独で最前列に配置すれば、このシールドは必ずアニーに付与されます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "게다가 타릭의 보호막에는 마나 잠금이 없으며, 애니의 크라운가드로 보호막 수치를 더 늘릴 수도 있다.",
+          "text_original": "さらに、タリックのシールドにはマナロックがなく、アニーのクラウンガードでシールド量を増加させることもできます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "즉, 3성 타릭 1명만 있어도 한 라운드에 스킬을 2번만 발동하면 애니는 마나까지 채울 수 있는 보호막 1,500을 공짜로 얻는 셈이다.",
+          "text_original": "つまり、★3タリックが1体いるだけで、1ラウンドに2回スキルを発動できれば、アニーはマナを溜めることもできるシールドを1,500もタダで得られることになります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "보호막으로 마나를 채운 뒤 애니가 발동하는 스킬은 거인의 결의와 크라운가드 효과로 더욱 강화된다.",
+          "text_original": "シールドでマナを獲得した後、アニーが発動するスキルは、巨人の誓いとクラウンガードによってさらに強化されます。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_annie_5.png",
+          "caption_ko": "룰루 스킬 및 능력치 정보 (TFTips) https://tftips.app/champs/19_lulu",
+          "link_url": "https://tftips.app/champs/19_lulu"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "다음으로 조합의 두 번째 서포터인 룰루를 살펴보자.",
+          "text_original": "続いて、構成内の2体目のサポートであるルルを見てみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "룰루의 두 번째 스킬은 아군에게 체력을 부여한다. 게다가 아주 똑똑하게 매번 애니에게 걸어 준다.",
+          "text_original": "ルルの2つ目のスキルは味方にHPを付与します。しかも非常に賢く、毎回アニーに付与してくれます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "룰루가 부여하는 체력은 기본 체력이므로, 거인의 결의 최대 중첩 시 얻는 최대 체력 증가 효과로 더욱 불어난다.",
+          "text_original": "ルルが付与するHPは基礎HPなので、巨人の誓いの最大スタック時に得られるHP増加効果でさらに増やすことができます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그리고 그 체력으로 공격을 버텨 마나를 얻고, 마나를 얻으면 스킬을 발동하고, 그 스킬이 다시 아이템으로 강화되는 무한 루프가 완성된다.",
+          "text_original": "そして、そのHPがあれば攻撃を受けてマナを獲得でき、マナを獲得すればスキルを発動でき、そのスキルがまたアイテムによって強化されるという無限ループになります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "왜 이렇게까지 시간을 들여 아군 챔피언까지 분석했을까?",
+          "text_original": "なぜここまで時間をかけて味方の分析をしたのでしょうか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "아이템 | 버틸 수 있는 피해량",
+          "text_original": ""
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "가고일 돌갑옷 + 거인의 결의 + 크라운가드 | 25,865",
+          "text_original": ""
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "가고일 돌갑옷 + 크라운가드 + 정령의 형상 | 24,436",
+          "text_original": ""
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "가고일 돌갑옷 + 크라운가드 + 워모그의 갑옷 | 22,578",
+          "text_original": ""
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "애니 단독으로만 보면 거인의 결의를 줬을 때 버틸 수 있는 피해량이 25,800으로, 정령의 형상(24,000)이나 워모그의 갑옷(22,000)을 웃돌기는 하지만 이것만으로는 설득력이 조금 부족하기 때문이다.",
+          "text_original": "アニー単体で見ると、巨人の誓いを持たせた場合に耐えられるダメージ量は25,800で、スピリットビサージュを持たせた場合の24,000、ワーモグアーマーを持たせた場合の22,000を上回るものの、これだけではまだ十分な説得力がないからです。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_annie_6.png",
+          "caption_ko": "아군(타릭·룰루) 포함 시 애니 아이템별 버틸 수 있는 피해량 비교 그래프"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 아군을 함께 넣고 계산해 보면 거인의 결의를 줬을 때 수치가 확 뛰어오르는 것을 볼 수 있다.",
+          "text_original": "しかし、味方を加えてみると、巨人の誓いを持たせた場合の数値が一気に跳ね上がることが分かります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "거인의 결의를 장착했을 때 버틸 수 있는 피해량은 다른 아이템을 압도하며, 정령의 형상보다 4,000, 워모그의 갑옷보다 7,000이나 더 많은 피해를 버텨낸다.",
+          "text_original": "巨人の誓いを持たせた場合に耐えられるダメージ量は他を圧倒しており、スピリットビサージュよりも4,000、ワーモグアーマーよりも7,000多くのダメージに耐えられます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "아군의 스킬과 시너지를 만들어 낼 수 있다는 점. 바로 이것이 거인의 결의 애니가 무서운 이유다.",
+          "text_original": "味方のスキルとシナジーを生み出せること。これこそが巨人の誓いアニーの恐ろしいところです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "자, 이제 거인의 결의 애니를 어떻게 쓰는지 감이 잡혔는가?",
+          "text_original": "さて、巨人の誓いアニーの使い方は分かりましたか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이상, 해산!",
+          "text_original": "以上、解散！"
+        }
+      ],
+      "author_replies": [],
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1
+      },
+      "language_original": "ja",
+      "set": "TFTSet19",
+      "guide_block_count": 41
+    },
+    {
+      "id": "scilla_tftft-2135503108579246378-titans_tank",
+      "source_handle": "scilla_tftft",
+      "source_name": "Scilla",
+      "source_type": "notion_guide",
+      "title_ko": "거인의 결의 탱커 성능 분석 — 윈딩펑샹뱌오 (19.2b)",
+      "title_original": "巨人の誓いのタンク性能解析",
+      "patch": "19.2b",
+      "posted_at": "2026-12-23T07:29:51+09:00",
+      "x_url": "https://x.com/scilla_tftft/status/2135503108579246378",
+      "notion_url": "https://busy-ziconium-740.notion.site/43e859a65b0a8041ad8fcca18a4487c9",
+      "external_links": [
+        {
+          "label": "원본 영상 (Bilibili)",
+          "url": "https://www.bilibili.com/video/BV1pVSKzaErf"
+        },
+        {
+          "label": "원본 영상 (Bilibili)",
+          "url": "https://www.bilibili.com/video/BV1HxUszVETA"
+        },
+        {
+          "label": "노션 공략(번역 원문)",
+          "url": "https://busy-ziconium-740.notion.site/43e859a65b0a8041ad8fcca18a4487c9"
+        },
+        {
+          "label": "같은 글의 다른 노션 공략",
+          "url": "https://busy-ziconium-740.notion.site/43c859a65b0a80afa457dbea47be4bf3"
+        },
+        {
+          "label": "Bilibili",
+          "url": "https://space.bilibili.com/3546666107931417/?spm_id_from=333.788.upinfo.detail.click"
+        }
+      ],
+      "summary_ko": "19.2b 기준 25중첩 시 최대 체력 15%와 주문력 50을 주는 거인의 결의를 탱커 아이템으로 분석한 가이드. 워모그의 갑옷과 비교해 주문력 계수가 높은 나서스(경호대 6), 애니(크라운가드 보호막 20% 시너지)에서 압도적인 효율을 내는 이유와 마나 1당 보호막·회복량 기준(레오나·아무무·일라오이, 추후 상향 시 스웨인·티버)을 데이터로 정리했다.",
+      "body_ko": "윈딩펑샹뱌오의 거인의 결의 탱커 성능 분석 영상을 번역했습니다.",
+      "body_original": "云顶风向标氏による巨人の誓いのタンク性能の解析動画と、手刃猫咪氏による巨人の誓い・ブラッドサースターのタンク適性の解説動画を翻訳しました。\n\n動画：\nhttps://www.bilibili.com/video/BV1pVSKzaErf\nhttps://www.bilibili.com/video/BV1HxUszVETA\n翻訳：\nhttps://busy-ziconium-740.notion.site/43e859a65b0a8041ad8fcca18a4487c9\nhttps://busy-ziconium-740.notion.site/43c859a65b0a80afa457dbea47be4bf3",
+      "team_code": null,
+      "team_code_units_ko": [],
+      "champions_ko": [
+        "나서스",
+        "애니",
+        "레오나",
+        "아무무",
+        "일라오이",
+        "스웨인",
+        "티버"
+      ],
+      "traits_ko": [
+        "경호대",
+        "전쟁기계",
+        "비전 마법사",
+        "K/DA"
+      ],
+      "poll": null,
+      "tier": null,
+      "images": [
+        {
+          "path": "images/notion_titans_tank_1.jpg",
+          "caption_ko": "거인의 결의 25중첩 최대 체력 15% 효과 소개",
+          "original_url": "attachment:79ae03ab-99c9-4786-b18e-7bcd1dd41f8f:01.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_2.jpg",
+          "caption_ko": "기존 탱커 아이템과의 비교 도입",
+          "original_url": "attachment:ee07d835-2f13-4f8c-aacb-eaa0809c45ac:02.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_3.jpg",
+          "caption_ko": "거인의 결의 최대 중첩 능력치 정리",
+          "original_url": "attachment:f277d9d7-a159-4b1c-b2d8-9b73b85a7e82:03.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_4.jpg",
+          "caption_ko": "워모그의 갑옷 능력치와 비교",
+          "original_url": "attachment:3ce0405e-2f97-4b98-8500-ab3b86dd29bb:04.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_5.jpg",
+          "caption_ko": "주문력 50을 활용할 수 있는 탱커 조건",
+          "original_url": "attachment:6a875643-f0e3-4e90-8f49-4aab2440c83f:05.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_6.jpg",
+          "caption_ko": "나서스 스킬 회복량 및 주문력 효율",
+          "original_url": "attachment:c2f1d6c6-c7b2-4de6-b1b5-67ae351dc5f5:06.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_7.jpg",
+          "caption_ko": "경호대(6) 나서스 아이템별 버틸 수 있는 피해량 비교 그래프",
+          "original_url": "attachment:389f0c4d-fdd3-44e4-b810-eb028b6ead75:07.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_8.jpg",
+          "caption_ko": "나서스 S등급 추천 아이템 통계 (거인의 결의 포함)",
+          "original_url": "attachment:b78f55e0-f241-4028-9c52-d72629f9a1a3:08.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_9.jpg",
+          "caption_ko": "2코스트 애니 스킬 보호막 수치와 스웨인 비교",
+          "original_url": "attachment:bf6881ce-c7c0-46f1-a1a3-4ccacde37fdb:09.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_10.jpg",
+          "caption_ko": "주문력 50 기준 추가 보호막 계산",
+          "original_url": "attachment:291a89d5-d994-4d1f-b185-409878f395f9:10.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_11.jpg",
+          "caption_ko": "크라운가드 + 거인의 결의 보호막 20% 증폭 시너지",
+          "original_url": "attachment:6c6d78c3-2d21-4faa-936d-46935d32a7a6:11.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_12.jpg",
+          "caption_ko": "애니 크라운가드 + 거인의 결의 vs 표준 탱커 아이템 그래프",
+          "original_url": "attachment:b1d2049c-52d3-4516-9bd4-dd47d1eb6ee5:12.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_13.jpg",
+          "caption_ko": "애니 크라운가드 + 거인의 결의 평균 등수 통계",
+          "original_url": "attachment:25cd656e-c721-4f2f-8bf6-bfacb1e08bce:13.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_14.jpg",
+          "caption_ko": "마나 1당 보호막/회복량 기준표 (애니·레오나·아무무·일라오이)",
+          "original_url": "attachment:8bbcd1eb-a26c-497d-84b8-43978933dfb6:14.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_15.jpg",
+          "caption_ko": "레오나·아무무·일라오이 거인의 결의 활용 통계",
+          "original_url": "attachment:feb0fed5-d573-4642-96e8-bac9f2e38b0e:15.webp"
+        },
+        {
+          "path": "images/notion_titans_tank_16.jpg",
+          "caption_ko": "추후 상향 시 주목할 챔피언 (스웨인·티버)",
+          "original_url": "attachment:6a196a57-8a37-48a8-a9c0-5f11adb5ec59:16.webp"
+        }
+      ],
+      "guide_sections_ko": [
+        {
+          "type": "heading",
+          "text_ko": "원본 영상: https://www.bilibili.com/video/BV1pVSKzaErf\n게시자: 윈딩펑샹뱌오",
+          "text_original": "元動画：https://www.bilibili.com/video/BV1pVSKzaErf\n投稿者：云顶风向标",
+          "links": [
+            "https://www.bilibili.com/video/BV1pVSKzaErf",
+            "https://space.bilibili.com/3546666107931417/?spm_id_from=333.788.upinfo.detail.click"
+          ]
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_1.jpg",
+          "caption_ko": "거인의 결의 25중첩 최대 체력 15% 효과 소개"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "거인의 결의는 탱커에게 정말 좋은 아이템일까?",
+          "text_original": "巨人の誓いは、タンクにとって優秀なアイテムなのでしょうか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "현재 거인의 결의는 25중첩에 도달하면 피해량 증가 10% 대신 최대 체력 15%를 얻는다.",
+          "text_original": "現在、巨人の誓いは25スタックに到達すると、ダメージ増加10%の代わりに最大HP15%を獲得します。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_2.jpg",
+          "caption_ko": "기존 탱커 아이템과의 비교 도입"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "직관적으로 생각하면 이 정도 수치로는 제대로 된 탱커 아이템 중 어느 하나의 자리도 위협하기 어렵다.",
+          "text_original": "直感的に考えると、この程度の数値では、まともなタンクアイテムのどれ一つとしてその地位を揺るがすことはできません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 개발자는 현재의 거인의 결의가 탱커 아이템이라고 명확히 밝혔다.",
+          "text_original": "しかし、開発者は現在の巨人の誓いはタンクアイテムだと明言しています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "여기에 파고들 만한 숨은 정보가 있을까?",
+          "text_original": "ここに何か掘り下げる価値のある情報が隠されているのでしょうか？"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_3.jpg",
+          "caption_ko": "거인의 결의 최대 중첩 능력치 정리"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "먼저 아이템 능력치를 간단히 살펴보자.",
+          "text_original": "まずはアイテムのステータスを簡単に見てみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "거인의 결의는 최대 중첩 시 공격 속도 10%, 방어력 20, 주문력 50, 공격력 50%, 그리고 최대 체력 15%를 부여한다.",
+          "text_original": "巨人の誓いは最大スタック時に、攻撃速度10%、物理防御20、魔力50、攻撃力50、そして最大HP15%を付与します。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_4.jpg",
+          "caption_ko": "워모그의 갑옷 능력치와 비교"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "비교 대상인 워모그의 갑옷은 고정 체력 550과 최대 체력 18%를 부여한다.",
+          "text_original": "比較対象となるワーモグアーマーは、固定値でHP550と最大HP18%を付与します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "거인의 결의가 탱커 아이템으로 자리 잡으려면 주문력 50이 고정 체력 550에 맞먹는다는 점을 증명해야 한다.",
+          "text_original": "巨人の誓いのタンクアイテムとしての地位を確立するには、魔力50が固定値のHP550に匹敵することを証明する必要があります。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_5.jpg",
+          "caption_ko": "주문력 50을 활용할 수 있는 탱커 조건"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 주문력 50을 충분히 활용할 수 있는 챔피언은 누구일까?",
+          "text_original": "この魔力50を十分に活かせるのは、どのチャンピオンでしょうか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "맞다. 단연 주문력 계수를 가진 탱커다.",
+          "text_original": "そうです。間違いなく魔力でスケールするタンクです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "회복이든 보호막이든 수치만 충분히 높으면 문제없다!",
+          "text_original": "回復でもシールドでも、数値が十分に高ければ問題ありません！"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_6.jpg",
+          "caption_ko": "나서스 스킬 회복량 및 주문력 효율"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "한 가지 예로 나서스를 들 수 있다!",
+          "text_original": "一例を挙げると、ナサスです！"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "나서스의 스킬은 5초에 걸쳐 체력을 서서히 회복하는 방식으로, 초당 체력을 225 회복한다.",
+          "text_original": "ナサスのスキルは5秒間かけて徐々にHPを回復するもので、毎秒HPを225回復します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "스킬을 1번만 발동해도 주문력 50 덕분에 추가로 체력을 687이나 더 회복할 수 있다.",
+          "text_original": "スキルを1回発動するだけでも、魔力50によって追加でHPを687も回復できます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이것만 봐도 나서스가 얼마나 주문력을 원하는지 잘 알 수 있다!",
+          "text_original": "これだけでも、ナサスがいかに魔力を欲しているかがよく分かります！"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "나서스 통계에는 심지어 대천사의 지팡이 같은 아이템까지 포함될 정도다.",
+          "text_original": "ナサスの統計には、アークエンジェルスタッフのようなアイテムまで含まれています。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_7.jpg",
+          "caption_ko": "경호대(6) 나서스 아이템별 버틸 수 있는 피해량 비교 그래프"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "구체적으로 비교하기 위해 얼마나 많은 피해를 버틸 수 있는지 나타낸 상세 데이터 그래프를 살펴보자.",
+          "text_original": "具体的に比較するために、どれだけのダメージに耐えられるかを示した詳細なデータのグラフを見てみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "경호대(6) 기준 크라운가드 + 정령의 형상 + 거인의 결의 조합은 표준 탱커 아이템 구성과 거의 동등한 피해량을 버텨낸다.",
+          "text_original": "ボディーガード（6）の場合、クラウンガード＋スピリットビサージュ＋巨人の誓いの組み合わせは、標準的なタンクアイテム構成とほぼ同等のダメージに耐えられます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "즉, 나서스에게 거인의 결의를 만들어 주면 자체 탱킹력을 떨어뜨리지 않으면서 아군 체력을 더 많이 회복시켜 줄 수 있다.",
+          "text_original": "つまり、ナサスに巨人の誓いを作ることで、自身の硬さを落とすことなく、味方のHPをより多く回復できます。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_8.jpg",
+          "caption_ko": "나서스 S등급 추천 아이템 통계 (거인의 결의 포함)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "통계상으로도 나서스의 우수한 S등급 핵심 아이템 조합에 거인의 결의가 여러 차례 등장하는 것을 확인할 수 있다.",
+          "text_original": "統計上でも、ナサスの優秀なSランクの理想装備の組み合わせに、巨人の誓いが何度も登場していることが分かります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "매우 분명한 신호다.",
+          "text_original": "これは非常に分かりやすい兆候です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "주문력을 원하는 챔피언일수록 거인의 결의와 궁합이 좋다!",
+          "text_original": "魔力を欲しがるチャンピオンほど、巨人の誓いとの相性が良いのです！"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_9.jpg",
+          "caption_ko": "2코스트 애니 스킬 보호막 수치와 스웨인 비교"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "2코스트 중에도 스킬 계수가 높고 마찬가지로 주문력에만 비례하는 탱커가 한 명 더 있다.",
+          "text_original": "2コストの中にも、スキルの数値が高く、同じく魔力のみにスケールするタンクがもう1体います。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "바로 애니이다.",
+          "text_original": "そうです。アニーです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이전에도 이야기했듯 애니는 주문력에서 얻는 이득이 엄청나게 크다.",
+          "text_original": "以前にもお話ししましたが、アニーは魔力から得られる恩恵がとてつもなく大きいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "마나 80으로 보호막 525를 획득할 수 있다.",
+          "text_original": "マナ80で525のシールドを獲得できます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "스웨인은 3코스트인데도 체력을 475밖에 회복하지 못하며, 마나도 120이나 필요하다.",
+          "text_original": "スウェインは3コストでありながら、HPを475しか回復できず、しかもマナが120も必要です。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_10.jpg",
+          "caption_ko": "주문력 50 기준 추가 보호막 계산"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "간단히 계산해 보자.",
+          "text_original": "簡単な計算をしてみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "주문력 50만으로는 스킬을 2번 발동해도 추가로 얻는 보호막이 525에 그친다.",
+          "text_original": "魔力50では、スキルを2回発動しても、追加で獲得できるシールドは525にしかなりません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이것만으로는 워모그의 갑옷의 고정 체력 550에 한참 못 미친다.",
+          "text_original": "これでは、ワーモグアーマーの固定値のHP550には到底及びません。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_11.jpg",
+          "caption_ko": "크라운가드 + 거인의 결의 보호막 20% 증폭 시너지"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "따라서 현재 수치의 거인의 결의는 단독으로 쓰기보다 보호막 효과를 20% 늘려 주는 크라운가드와 함께 조합해야 한다.",
+          "text_original": "そのため、巨人の誓いは現在の数値では単独で使用するべきではなく、シールドの効果を20%増加させるクラウンガードの効果と組み合わせる必要があります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그래야 비로소 애니가 상대를 절망시킬 정도로 거대한 흰색 보호막을 얻고 효율을 극대화할 수 있다.",
+          "text_original": "そうすることで初めて、アニーは相手を絶望させるほどの巨大な白いシールドを獲得し、恩恵を最大限に引き出せます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "특히 현재 게임에는 이런 보호막을 깨뜨릴 수단이 없다.",
+          "text_original": "特に、現在のゲームにはこうしたシールドを破る手段がありません。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_12.jpg",
+          "caption_ko": "애니 크라운가드 + 거인의 결의 vs 표준 탱커 아이템 그래프"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그래프를 보면 크라운가드 + 거인의 결의가 표준 탱커 아이템 구성을 압도적으로 앞선다.",
+          "text_original": "グラフを見ると、クラウンガード＋巨人の誓いが標準的なタンクアイテム構成を圧倒的に上回っています。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_13.jpg",
+          "caption_ko": "애니 크라운가드 + 거인의 결의 평균 등수 통계"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "통계상으로도 마찬가지로 크라운가드 + 거인의 결의가 평균 등수에서 압도적으로 앞서고 있다.",
+          "text_original": "統計上でも同様で、クラウンガード＋巨人の誓いは平均順位で圧倒的にリードしています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "다만 표본 수는 아직 적은 편이다.",
+          "text_original": "ただし、サンプル数は少なめです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "데이터를 다루는 영상 제작자로서 책임지고 단언한다.",
+          "text_original": "私たちはデータを扱う動画投稿者として、責任を持って断言します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "스킬 수치가 높은 탱커 × 거인의 결의 주문력 × 크라운가드 시너지는 티어를 올리기 위한 알짜 테크닉이다.",
+          "text_original": "スキルの数値が高いタンク×巨人の誓いの魔力×クラウンガードの効果は、ランクを上げるためのちょっとしたテクニックです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "앞으로 거인의 결의 수치가 상향된다면 새로운 유행 아이템 빌드가 될 것이다.",
+          "text_original": "今後、巨人の誓いの数値が強化されれば、新たな流行のアイテムビルドにもなるでしょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "알아 두어서 손해 볼 일은 절대 없다!",
+          "text_original": "知っておいて損はありません！"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_14.jpg",
+          "caption_ko": "마나 1당 보호막/회복량 기준표 (애니·레오나·아무무·일라오이)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "지금까지 나서스를 예로 거인의 결의 주문력을, 애니를 예로 크라운가드와 거인의 결의 시너지를 설명했다.",
+          "text_original": "ここまで、ナサスを例に巨人の誓いの魔力について、アニーを例にクラウンガードと巨人の誓いの相乗効果について説明しました。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "마지막으로 간단한 기준 하나를 더 소개한다.",
+          "text_original": "最後にもう一つ、ちょっとした考え方を紹介します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "탱커의 스킬 수치가 높은지 낮은지는 어떻게 판단하면 될까?",
+          "text_original": "タンクのスキルの数値が高いかどうかは、どのように判断すればよいのでしょうか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "애니를 기준으로 생각해 보자.",
+          "text_original": "アニーを基準に考えてみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "애니는 마나 1당 평균 보호막량이 6.5다.",
+          "text_original": "マナ1あたりのシールド量は平均6.5です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "반면 K/DA(3) 레오나, 3코스트 아무무, 2코스트 일라오이는 마나 1당 각각 평균 보호막량 7.5, 회복량 6.1, 회복량 6.0이다.",
+          "text_original": "一方、K/DA（3）のレオナ、3コストのアムム、2コストのイラオイは、マナ1あたりそれぞれ平均でシールド量7.5、回復量6.1、回復量6.0となります。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_15.jpg",
+          "caption_ko": "레오나·아무무·일라오이 거인의 결의 활용 통계"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "통계상으로도 이 3명은 거인의 결의를 잘 활용할 수 있는 챔피언임을 알 수 있다.",
+          "text_original": "統計上でも、この3体が巨人の誓いを上手く活用できるチャンピオンであることが分かります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "다만 현시점에서는 확실히 표본 수가 아주 많지는 않다.",
+          "text_original": "ただし、現時点では確かにサンプル数があまり多くありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "실전에서 얼마나 효과가 있는지 여러분도 꼭 다양하게 시험해 보길 바란다.",
+          "text_original": "実戦でどれほどの効果があるのか、皆さんもぜひ色々と試してみてください。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "거인의 결의는 중첩만 쌓이면 정말 강하다.",
+          "text_original": "巨人の誓いはスタックが溜まると本当に強いです。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_tank_16.jpg",
+          "caption_ko": "추후 상향 시 주목할 챔피언 (스웨인·티버)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "앞으로 스웨인과 티버가 상향된다면 이 두 챔피언 역시 거인의 결의를 잘 활용하는 탱커가 될 것이다.",
+          "text_original": "今後、スウェインとティバーズが強化されれば、この2体も巨人の誓いを上手く活用できるチャンピオンになるでしょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "수치에 관한 간단한 사고방식이지만 여러분께 도움이 되길 바란다.",
+          "text_original": "数値に関するちょっとした考え方でしたが、皆さんのお役に立てれば幸いです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "윈딩펑샹뱌오였다.",
+          "text_original": "云顶风向标でした。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그럼 다음 영상에서 다시 만나자!",
+          "text_original": "それでは、次回の動画でお会いしましょう！"
+        }
+      ],
+      "author_replies": [],
+      "metrics": {
+        "likes": 32,
+        "reposts": 4,
+        "replies": 1,
+        "quotes": 2,
+        "bookmarks": 22
+      },
+      "language_original": "ja",
+      "set": "TFTSet19",
+      "guide_block_count": 72
+    },
+    {
+      "id": "scilla_tftft-2135503108579246378-titans_bt",
+      "source_handle": "scilla_tftft",
+      "source_name": "Scilla",
+      "source_type": "notion_guide",
+      "title_ko": "거인의 결의·피바라기 탱커 적성 & 19.2 탱커 아이템 총정리 — 서우런마오미 (19.2b)",
+      "title_original": "巨人の誓い・ブラッドサースターのタンク適性",
+      "patch": "19.2b",
+      "posted_at": "2026-12-23T07:29:51+09:00",
+      "x_url": "https://x.com/scilla_tftft/status/2135503108579246378",
+      "notion_url": "https://busy-ziconium-740.notion.site/43c859a65b0a80afa457dbea47be4bf3",
+      "external_links": [
+        {
+          "label": "원본 영상 (Bilibili)",
+          "url": "https://www.bilibili.com/video/BV1pVSKzaErf"
+        },
+        {
+          "label": "원본 영상 (Bilibili)",
+          "url": "https://www.bilibili.com/video/BV1HxUszVETA"
+        },
+        {
+          "label": "같은 글의 다른 노션 공략",
+          "url": "https://busy-ziconium-740.notion.site/43e859a65b0a8041ad8fcca18a4487c9"
+        },
+        {
+          "label": "노션 공략(번역 원문)",
+          "url": "https://busy-ziconium-740.notion.site/43c859a65b0a80afa457dbea47be4bf3"
+        },
+        {
+          "label": "Bilibili",
+          "url": "https://space.bilibili.com/262943792/?spm_id_from=333.788.upinfo.detail.click"
+        }
+      ],
+      "summary_ko": "거인의 결의(메인 탱커 3~5초 만에 25중첩 달성, 주문력 전환율별 추천/비추천 탱커)와 피바라기(절대 가치 8.62, 보호막 발동 후 흡혈 35%, 3성 레넥톤·나서스·일라오이·렐·자크 최상급 적성)의 탱커 활용법을 검증하고, 19.2 상향 3종(적응형 투구·용의 발톱·굳건한 심장)과 크라운가드·수호자의 맹세·스테락의 도전·덤불 조끼·유틸리티 3종까지 모든 탱커 아이템의 가치와 적성을 총정리했다.",
+      "body_ko": "서우런마오미의 거인의 결의·피바라기 탱커 적성 및 19.2 상향 탱커 아이템 해설 영상을 번역했습니다.",
+      "body_original": "云顶风向标氏による巨人の誓いのタンク性能の解析動画と、手刃猫咪氏による巨人の誓い・ブラッドサースターのタンク適性の解説動画を翻訳しました。\n\n動画：\nhttps://www.bilibili.com/video/BV1pVSKzaErf\nhttps://www.bilibili.com/video/BV1HxUszVETA\n翻訳：\nhttps://busy-ziconium-740.notion.site/43e859a65b0a8041ad8fcca18a4487c9\nhttps://busy-ziconium-740.notion.site/43c859a65b0a80afa457dbea47be4bf3",
+      "team_code": null,
+      "team_code_units_ko": [],
+      "champions_ko": [
+        "레오나",
+        "렐",
+        "티버",
+        "애니",
+        "나서스",
+        "일라오이",
+        "레넥톤",
+        "아무무",
+        "릴리아",
+        "요릭",
+        "자크",
+        "가렌",
+        "크산테",
+        "오공",
+        "브라움",
+        "갈리오",
+        "알리스타",
+        "문도 박사",
+        "스웨인",
+        "엘리스",
+        "코부코"
+      ],
+      "traits_ko": [
+        "경호대",
+        "전쟁기계",
+        "프론트맨",
+        "컨트리",
+        "신스웨이브"
+      ],
+      "poll": null,
+      "tier": null,
+      "images": [
+        {
+          "path": "images/notion_titans_bt_1.jpg",
+          "caption_ko": "거인의 결의 · 피바라기 탱커 활용 도입",
+          "original_url": "attachment:ff3fb493-5cc0-4b35-8d72-c0d629eafc12:japanese_v9.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_2.png",
+          "caption_ko": "19.2 패치 상향 탱커 아이템 3종 (적응형 투구·용의 발톱·굳건한 심장)",
+          "original_url": "attachment:6eb203cd-26a7-4919-a62e-30441f7c6a1d:slide20_finish_japanese.png"
+        },
+        {
+          "path": "images/notion_titans_bt_3.jpg",
+          "caption_ko": "조합 아이템 활용 폭 확대 개요",
+          "original_url": "attachment:39f0c46f-f8a9-468e-9fa4-308739680168:slide2_final_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_4.jpg",
+          "caption_ko": "거인의 결의 탱커용 핵심 능력치 4가지",
+          "original_url": "attachment:f0bb429e-74c1-47bd-841f-271d5641a550:slide3_complete.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_5.jpg",
+          "caption_ko": "거인의 결의 탱커 아이템 포지션 분류",
+          "original_url": "attachment:9cd64fe8-ad8d-4593-b28e-f440224b2ae6:slide4_verified.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_6.jpg",
+          "caption_ko": "워모그의 갑옷(6.91) vs 거인의 결의(6.73+) 가치 비교",
+          "original_url": "attachment:f5e59651-498a-4fde-bc49-9b07e905e06c:slide5_complete_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_7.jpg",
+          "caption_ko": "탱커별 주문력 가치 전환율 구간 정리",
+          "original_url": "attachment:e1d44715-59b2-40f4-8cd8-245764660a75:slide6_final_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_8.jpg",
+          "caption_ko": "전사(12~16초) vs 메인 탱커(3~5초) 최대 중첩 도달 시간 비교",
+          "original_url": "attachment:d5029eee-5033-47d7-bcfb-8ef1e98540ae:slide7_revision4_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_9.jpg",
+          "caption_ko": "레오나 기준 방어 감소 환경 내구도 비교 (워모그 vs 거인의 결의)",
+          "original_url": "attachment:a3772a73-ea63-4924-aa78-ecb8ba2e20a8:slide8_final_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_10.jpg",
+          "caption_ko": "레오나 기준 방어 감소 없는 환경 내구도 비교",
+          "original_url": "attachment:bf7fda01-100b-49b0-9981-c6b066e460e8:slide9_verified_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_11.jpg",
+          "caption_ko": "후반 상처 환경 거인의 결의 추천 보호막 탱커 (레오나·렐·티버·애니)",
+          "original_url": "attachment:37519d3e-a7fa-4860-ae6b-796a52a52ef0:slide11_verified_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_12.jpg",
+          "caption_ko": "초중반·장기전 추천 회복/물리 탱커 (나서스·일라오이·레넥톤·아무무 등)",
+          "original_url": "attachment:ef711866-f3de-4e98-84a2-7b57e9378448:slide12_final_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_13.jpg",
+          "caption_ko": "거인의 결의 비추천 1유형 (주문력 무관·노마나 탱커)",
+          "original_url": "attachment:715a7f99-3814-4a94-9aaa-1086b742a273:slide13_verified_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_14.jpg",
+          "caption_ko": "거인의 결의 비추천 2유형 (최대 체력 비례·체력 조건 탱커)",
+          "original_url": "attachment:4e73010a-4a61-4c63-8a1b-6615e3119460:slide14_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_15.jpg",
+          "caption_ko": "피바라기 절대 가치(8.62) 및 보호막 발동 후 흡혈 35% 분석",
+          "original_url": "attachment:eed26f3c-9ebd-4973-a615-9acc70eee267:slide15_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_16.jpg",
+          "caption_ko": "피바라기가 가혹한 환경에서 강한 두 가지 이유 (보호막 + 범위 흡혈)",
+          "original_url": "attachment:c663d4cb-d671-4e96-b744-923e0a89b9db:slide16_revised_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_17.jpg",
+          "caption_ko": "피바라기 최상급 적성 탱커 (3성 레넥톤·나서스·일라오이, 렐, 자크)",
+          "original_url": "attachment:def8053f-5c1b-4a96-bb32-1f1df3ddf192:slide17_rank_final.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_18.jpg",
+          "caption_ko": "피바라기 탱커별 내구도 상세 비교표",
+          "original_url": "attachment:21c1cc5c-fba4-4765-89da-c5fd69acbc94:slide18_bgfix_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_19.jpg",
+          "caption_ko": "피바라기 준수한 적성 vs 비추천 탱커 분류",
+          "original_url": "attachment:f8b54c1c-2686-4433-a870-13c41300b39c:slide19_verified_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_20.jpg",
+          "caption_ko": "19.2 상향 탱커 아이템 3종 능력치 비교표",
+          "original_url": "attachment:61a81f0a-8eaf-4669-94c6-9bd3dcd05d73:slide20_finish_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_21.jpg",
+          "caption_ko": "적응형 투구 능력치 가치(6.85) 및 앞라인 효과 분석",
+          "original_url": "attachment:e3c1457c-a3fc-4cb1-9b02-7266e17acb7b:slide21_finish_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_22.jpg",
+          "caption_ko": "적응형 투구 추천 탱커 (자크·요릭·아무무·렐) 및 주의점",
+          "original_url": "attachment:960994cc-deab-42f6-8178-3ece3a3962c1:slide22_refined_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_23.jpg",
+          "caption_ko": "용의 발톱 능력치 가치(5.52) 및 19.2 상향 분석",
+          "original_url": "attachment:b435093a-0d34-4907-ac79-ce8c39444a86:slide23_completed_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_24.jpg",
+          "caption_ko": "굳건한 심장 능력치 가치(6.15) 및 체력 300 상향 분석",
+          "original_url": "attachment:9a9f00d8-d519-4da5-8c77-a7e664391848:slide24_final_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_25.jpg",
+          "caption_ko": "굳건한 심장 추천/비추천 기준 (경호대·알리스타 추천, 전쟁기계 비추천)",
+          "original_url": "attachment:457227e9-42a0-4cb0-889f-2b57660b62ad:slide25_final_checked.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_26.jpg",
+          "caption_ko": "범용 3대 탱커 아이템 (워모그·정령의 형상·가고일 돌갑옷)",
+          "original_url": "attachment:370566a4-3788-4f2d-8ba5-69af7bbe66df:slide26_verified_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_27.jpg",
+          "caption_ko": "크라운가드 리워크 분석 (보호막 탱커 최우선, 순수 회복 탱커 비추천)",
+          "original_url": "attachment:baf0f534-6f4d-4577-a002-b2daf1a989f9:slide27_refined_japanese.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_28.jpg",
+          "caption_ko": "수호자의 맹세 vs 적응형 투구 역할 분담 비교",
+          "original_url": "attachment:64d4343e-4ec3-40ef-869b-f227ec8c233c:slide29_smooth.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_29.jpg",
+          "caption_ko": "스테락의 도전 분석 (가렌 신스웨이브 예외 외 비추천)",
+          "original_url": "attachment:fc20ed31-0fd9-428f-b965-a9d3d06f0225:slide30_final_audit.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_30.jpg",
+          "caption_ko": "덤불 조끼 평가 (비추천)",
+          "original_url": "attachment:fda62181-8192-4814-aaed-84936c2540d0:slide31_final.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_31.jpg",
+          "caption_ko": "유틸리티 3종 (이온 충격기·저녁갑주·태양불꽃 망토) 메인/서브 탱커 배치 기준",
+          "original_url": "attachment:96a4c1ca-a363-49ca-a617-65c461e1ffce:slide32_delivery_final.webp"
+        },
+        {
+          "path": "images/notion_titans_bt_32.jpg",
+          "caption_ko": "19.2b 탱커 아이템 종합 요약표",
+          "original_url": "attachment:ff69b7c8-4998-4a92-8a9a-046daea84ee2:s33_complete_review.webp"
+        }
+      ],
+      "guide_sections_ko": [
+        {
+          "type": "heading",
+          "text_ko": "원본 영상: https://www.bilibili.com/video/BV1HxUszVETA\n게시자: 서우런마오미",
+          "text_original": "元動画：https://www.bilibili.com/video/BV1HxUszVETA\n投稿者：手刃猫咪",
+          "links": [
+            "https://www.bilibili.com/video/BV1HxUszVETA",
+            "https://space.bilibili.com/262943792/?spm_id_from=333.788.upinfo.detail.click"
+          ]
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_1.jpg",
+          "caption_ko": "거인의 결의 · 피바라기 탱커 활용 도입"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "거인의 결의와 피바라기는 사실 탱커 아이템으로도 쓸 수 있으며, 일부 챔피언에게는 기존의 가고일 돌갑옷이나 워모그의 갑옷 못지않은 성능을 낸다.",
+          "text_original": "巨人の誓いとブラッドサースターは、実はタンクアイテムとしても使用でき、一部のチャンピオンでは従来のガーゴイルストーンプレートやワーモグアーマーにも劣りません。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_2.png",
+          "caption_ko": "19.2 패치 상향 탱커 아이템 3종 (적응형 투구·용의 발톱·굳건한 심장)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "적응형 투구, 용의 발톱, 굳건한 심장은 이번 패치에서 모두 상향되었다.",
+          "text_original": "アダプティブヘルム、ドラゴンクロウ、揺るがぬ心は、今回のパッチですべて強化されました。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그렇다면 현재 어느 정도의 위력을 보여 줄까?",
+          "text_original": "では、現在はどの程度の強さなのでしょうか？"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_3.jpg",
+          "caption_ko": "조합 아이템 활용 폭 확대 개요"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이번 영상을 보면 활용할 수 있는 조합 아이템 폭이 두 배로 넓어지고, 빌드업 과정에서 일방적으로 얻어맞는 일도 사라질 것이다.",
+          "text_original": "今回の動画を見れば、活用できる素材アイテムが倍になり、進行中に一方的に攻撃されることもなくなります。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "거인의 결의",
+          "text_original": "巨人の誓い"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "탱커 아이템으로서의 성능",
+          "text_original": "タンクアイテムとしての性能"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_4.jpg",
+          "caption_ko": "거인의 결의 탱커용 핵심 능력치 4가지"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "먼저 거인의 결의부터 살펴보자.",
+          "text_original": "まずは、巨人の誓いです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "곡궁이 귀한 재료만 아니라면 거인의 결의는 현 패치에서 가장 강력한 탱커 아이템이라고 말하고 싶다.",
+          "text_original": "リカーブボウが貴重でなければ、巨人の誓いは現パッチで最も強力なタンクアイテムだと言いたいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "탱커에게 특히 유용한 4가지 능력치만 떼어 놓고 보자.",
+          "text_original": "タンクにとって特に有用な4つのステータスだけを見てみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "방어력 20, 최대 중첩 시 주문력 50, 최대 체력 15%, 그리고 최대 중첩 시 군중 제어 면역이다.",
+          "text_original": "物理防御20、最大スタック時の魔力50、最大HP15%、そして最大スタック時のCC無効です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 4가지만 합쳐도 충분히 강력하다.",
+          "text_original": "これらを合わせるだけで十分な強さがあります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "기본으로 붙는 공격 속도 10%와 최대 중첩 시 공격력 50%는 덤으로 생각해도 무방하다.",
+          "text_original": "元々備わっている攻撃速度10%と最大スタック時の攻撃力50%についてはおまけと考えて構いません。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "워모그의 갑옷과 비교",
+          "text_original": "ワーモグアーマーとの比較"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_5.jpg",
+          "caption_ko": "거인의 결의 탱커 아이템 포지션 분류"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그렇다면 이 아이템은 어떤 포지션일까?",
+          "text_original": "では、このアイテムはどのような位置付けなのでしょうか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "워모그의 갑옷, 정령의 형상, 크라운가드처럼 체력과 유지력을 높여 주는 아이템과 같은 분류로 보면 된다.",
+          "text_original": "ワーモグアーマー、スピリットビサージュ、クラウンガードといった、HPや継戦能力を高めるアイテムと同じように考えられると思います。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "대부분의 앞라인 탱커는 주문력을 스킬 보호막이나 체력 회복으로 전환할 수 있기 때문이다.",
+          "text_original": "多くの前衛タンクでは、魔力をスキルによるシールドやHP回復に変換できるためです。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_6.jpg",
+          "caption_ko": "워모그의 갑옷(6.91) vs 거인의 결의(6.73+) 가치 비교"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "가장 순수하게 체력을 올려 주는 워모그의 갑옷과 비교해 보자.",
+          "text_original": "最も純粋にHPを増加させるワーモグアーマーと比較してみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "워모그의 갑옷의 종합 가치는 6.91이다.",
+          "text_original": "ワーモグアーマーの総合価値は6.91です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "거인의 결의는 방어력, 최대 체력, 군중 제어 면역만 계산하고 주문력 50의 가치를 탱커 실전 평균치인 50%로 잡아도 이 4항목의 합계가 6.73으로 워모그의 갑옷에 매우 근접한다.",
+          "text_original": "巨人の誓いは、物理防御、最大HP、CC無効だけを計算し、さらに魔力50の価値をタンクの実戦での平均値に基づいて50%として計算しても、この4項目の合計は6.73となり、ワーモグアーマーに非常に近い数値になります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "주문력 가치 전환율이 55% 이상이면 워모그의 갑옷을 넘어선다.",
+          "text_original": "魔力の価値への変換率が55%以上であれば、ワーモグアーマーを上回ります。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_7.jpg",
+          "caption_ko": "탱커별 주문력 가치 전환율 구간 정리"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "다만 탱커에 따라 주문력 전환율에는 큰 차이가 있다.",
+          "text_original": "ただし、タンクによって魔力の変換率には大きな差があります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "티버, 나서스, 레오나, 렐, 일라오이처럼 보호막이나 체력 회복에 주문력을 충분히 활용하는 탱커는 70~100%의 가치로 전환할 수 있다.",
+          "text_original": "ティバーズ、ナサス、レオナ、レル、イラオイのように、シールドやHP回復に魔力を十分に活用できるタンクでは、70～100%の価値に変換できます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "일반적인 주문력 탱커는 30~50% 수준이다.",
+          "text_original": "一般的なAPタンクでは30～50%です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "반면 브라움, 갈리오, 그라가스처럼 주로 최대 체력 비율에 의존하는 탱커는 10~20%에 불과하다.",
+          "text_original": "一方、ブラウム、ガリオ、グラガスのように、主に最大HPに対する割合に依存するタンクでは、10～20%しかありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "문도 박사, 에코, 올라프에 이르러서는 주문력 혜택을 거의 받지 못한다.",
+          "text_original": "ドクター・ムンド、エコー、オラフに至っては、魔力の恩恵をほとんど受けません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "주문력 전환율이 낮은 앞라인만 피해서 어울리는 탱커에게 주면 거인의 결의는 기준치를 뛰어넘는 성능의 탱커 아이템이 된다.",
+          "text_original": "魔力の変換率が低い前衛を避け、適切なタンクに持たせれば、巨人の誓いは基準を上回る性能を持つタンクアイテムになります。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "최대 중첩까지 걸리는 시간",
+          "text_original": "最大スタックまでの所要時間"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_8.jpg",
+          "caption_ko": "전사(12~16초) vs 메인 탱커(3~5초) 최대 중첩 도달 시간 비교"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "여기서 날카로운 시청자라면 '최대 중첩을 전제로 계산하는 건 반칙 아니냐, 거인의 결의는 중첩을 쌓는 시간이 필요하지 않냐'는 의문이 들 것이다.",
+          "text_original": "ここで、鋭い視聴者からは、最大スタックを前提に計算するのはずるいのではないか、巨人の誓いはスタックを貯める必要があるのではないか、という疑問が出るでしょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "맞는 말이다.",
+          "text_original": "その通りです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 바로 이 점이 메인 탱커에게 거인의 결의를 줬을 때의 가장 큰 장점이기도 하다.",
+          "text_original": "しかし、これこそがメインタンクに巨人の誓いを持たせる際の大きな利点でもあります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "원래 이 아이템의 능력치 고점은 전사 챔피언이 중첩을 쌓는 데 오래 걸리는 단점을 보상하기 위해 높게 설계되어 있다.",
+          "text_original": "元々、このアイテムのステータスの上限は、ファイターがスタックを貯めるのに時間がかかることを補償するためのものです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "전사는 보통 전투 시작 후 12~16초가 지나야 겨우 최대 중첩에 도달한다.",
+          "text_original": "ファイターは通常、戦闘開始から12～16秒経過してようやく最大スタックに到達します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 최전방 메인 탱커에게 주면 전투 시작 후 3~5초 만에 집중 공격을 받아 25중첩에 도달한다.",
+          "text_original": "しかし、最前列のメインタンクに持たせると、戦闘開始から3～5秒で集中攻撃を受け25スタックに到達できます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "대부분 첫 스킬 발동 전에 최대 중첩이 완료되므로, 중첩을 쌓는 동안 생기는 손실은 매우 작다.",
+          "text_original": "ほとんどの場合、最初のスキル発動前に最大スタックに到達するため、スタックを貯めることによる損失は非常に小さいです。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "레오나 내구도 비교",
+          "text_original": "レオナでの耐久性能比較"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_9.jpg",
+          "caption_ko": "레오나 기준 방어 감소 환경 내구도 비교 (워모그 vs 거인의 결의)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "내구도 계산기를 사용해 4코스트 레오나로 직접 검증해 보자.",
+          "text_original": "耐久性能計算機を使って、4コストのレオナで実際に検証してみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "초당 피해 900에 방어력·마법 저항력 감소가 걸린 환경에서 가고일 돌갑옷과 크라운가드를 끼고 워모그의 갑옷을 거인의 결의로 바꾸면 생존 시간은 거의 동일하다.",
+          "text_original": "DPS900で防御低下効果がある環境において、ガーゴイルストーンプレートとクラウンガードを持たせ、ワーモグアーマーを巨人の誓いに変更すると、生存時間はほぼ同じになります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 스킬 보호막량과 반격 피해는 모두 약 40% 증가하며, 전투 내내 군중 제어 면역까지 얻는다.",
+          "text_original": "しかし、スキルによるシールド量と反撃ダメージはいずれも約40%増加し、さらに戦闘中を通してCC無効も得られます。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_10.jpg",
+          "caption_ko": "레오나 기준 방어 감소 없는 환경 내구도 비교"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "상대에게 방어 감소 효과가 없다면 레오나는 세 번째 스킬 발동까지 버틸 수 있다.",
+          "text_original": "相手に防御低下効果がない場合、レオナは3回目のスキル発動まで耐えられます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "거인의 결의를 장착한 경우 스킬을 1번 더 쓸 때마다 주문력으로 늘어난 보호막을 추가로 얻는다.",
+          "text_original": "巨人の誓いを持っている場合、スキルを1回多く発動するたびに魔力によって増加した分のシールドを追加で得られます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "게다가 추가 방어력 20이 파열로 깎이지 않기 때문에 워모그의 갑옷보다 1,000이 넘는 피해를 더 버텨 낸다.",
+          "text_original": "さらに、追加の物理防御20が分解によって減少しなくなるため、ワーモグアーマーよりも1000強多くのダメージを受けられるようになります。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "궁합이 좋은 챔피언",
+          "text_original": "相性の良いチャンピオン"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그렇다면 거인의 결의는 구체적으로 어떻게 활용하면 될까?",
+          "text_original": "では、巨人の誓いは具体的にどのように使えばよいのでしょうか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "여기서는 비교적 범용적인 판단 기준을 소개한다.",
+          "text_original": "ここでは、比較的汎用的な判断基準を紹介します。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_11.jpg",
+          "caption_ko": "후반 상처 환경 거인의 결의 추천 보호막 탱커 (레오나·렐·티버·애니)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "주문력 전환율이 높거나 표준 수준인 앞라인에 주목하자.",
+          "text_original": "魔力の変換率が高い、または標準的な前衛に注目してください。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "상처 효과가 있는 환경, 즉 게임 후반부에는 주문력으로 보호막량이 늘어나는 탱커에게 우선적으로 준다.",
+          "text_original": "負傷がある環境、つまりゲーム終盤では、魔力によってシールド量が増加するタンクに優先して持たせます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "예를 들어 레오나, 렐, 티버, 애니이다.",
+          "text_original": "例えば、レオナ、レル、ティバーズ、アニーです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "여기에 크라운가드까지 조합하면 훨씬 효과적이다.",
+          "text_original": "さらにクラウンガードを組み合わせると、より効果的です。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_12.jpg",
+          "caption_ko": "초중반·장기전 추천 회복/물리 탱커 (나서스·일라오이·레넥톤·아무무 등)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "상처가 부족한 게임 초중반이나 전투 시간이 길어지는 구도에서는 주문력으로 체력 회복량이 늘어나는 탱커나 성장형 탱커가 더 큰 이득을 본다.",
+          "text_original": "負傷が不足しているゲーム序中盤や戦闘時間が長い場合には、魔力によってHP回復量が増加するタンクや成長するタンクがより大きな恩恵を受けられます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "나서스, 일라오이, 레넥톤, 아무무, 릴리아, 요릭 등이 매우 강력하다.",
+          "text_original": "ナサス、イラオイ、レネクトン、アムム、リリア、ヨリックなどは非常に強力です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그중에서도 레넥톤, 티버, 가렌, 크산테, 오공 같은 물리 계열 탱커는 덤으로 얻는 공격 속도와 공격력 50%까지 활용할 수 있어 평가가 더욱 높아진다.",
+          "text_original": "その中でも、レネクトン、ティバーズ、ガレン、カ・サンテ、ウーコンのような物理系タンクは、おまけで得られる攻撃速度と攻撃力50%も活用できるため、さらに評価が高くなります。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "궁합이 나쁜 챔피언",
+          "text_original": "相性の悪いチャンピオン"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "반대로 누구에게 주는 것을 피해야 할까?",
+          "text_original": "では、誰に持たせるのを避けるべきでしょうか？"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_13.jpg",
+          "caption_ko": "거인의 결의 비추천 1유형 (주문력 무관·노마나 탱커)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "첫째, 유지력 메커니즘 자체가 주문력 혜택을 받지 못하거나 아예 마나 바가 없어 능동 스킬을 쓰지 않는 챔피언이다.",
+          "text_original": "1つ目は、継戦能力を支えるメカニズム自体が魔力の恩恵を受けないチャンピオンや、そもそもマナゲージがなく、能動的に発動するスキルを持たないチャンピオンです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "예를 들어 문도 박사는 스킬 회복량이 최대 체력에만 비례하므로 주문력으로 피해량은 늘어도 회복량은 늘지 않는다.",
+          "text_original": "例えばドクター・ムンドは、スキルによるHP回復量が最大HPのみに依存し、魔力によってダメージは増加しても、回復量は増加しません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "올라프와 케넨은 마나가 없어 능동적으로 발동하는 스킬이 없다.",
+          "text_original": "オラフとケネンはマナがなく、能動的に発動するスキルを持ちません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "기본 지속 효과의 주문력 계수도 극히 미미하다.",
+          "text_original": "パッシブの魔力による恩恵もごくわずかです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "에코는 받은 피해를 되감는 방식으로 유지력을 챙기므로 마찬가지로 주문력 혜택을 받지 못한다.",
+          "text_original": "エコーは受けたダメージを巻き戻すことで継戦能力を確保しており、同様に魔力の恩恵を受けません。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_14.jpg",
+          "caption_ko": "거인의 결의 비추천 2유형 (최대 체력 비례·체력 조건 탱커)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "둘째, 내구도의 대부분이 최대 체력 비율에서 나오거나 특정 체력 조건을 충족해야 하는 챔피언이다.",
+          "text_original": "2つ目は、耐久性能の大部分が最大HPに対する割合に由来するチャンピオンや、特定のHP条件を満たす必要があるチャンピオンです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이런 챔피언은 워모그의 갑옷 같은 체력 아이템을 줘야 핵심 스킬 효과를 증폭시킬 수 있다.",
+          "text_original": "このようなチャンピオンは、ワーモグアーマーなどのHPアイテムを持たせることで主要なスキルの効果を増幅できます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "반면 거인의 결의로 바꾸면 체력과 보호막 양쪽에서 손해를 본다.",
+          "text_original": "しかし、巨人の誓いに変更するとHPとシールドの両方で損をします。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "예를 들어 브라움, 갈리오, 그라가스, 코부코, 세트, 그리고 체력 3,000 조건이 있는 문도 박사나 컨트리 추가 체력 450 조건이 있는 알리스타가 해당된다.",
+          "text_original": "例えば、ブラウム、ガリオ、グラガス、コブコ、セト、そしてHP3000の条件があるドクター・ムンドや、カントリーのHP450の条件があるアリスターです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "셋째, 최대 마나가 너무 많거나 마나 잠금이 지나치게 길어서 전투 전체를 통틀어 스킬을 거의 못 쓰는 챔피언이다.",
+          "text_original": "3つ目は、最大マナが多すぎる、あるいはマナロックが長すぎるため、戦闘全体を通してスキルをあまり発動できないチャンピオンです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "거인의 결의는 스킬을 여러 번 발동해 전투 시작 시점의 부족한 고정 체력을 메워야 한다.",
+          "text_original": "巨人の誓いはスキルを多く発動することで戦闘開始時点で不足している固定値のHPを補う必要があります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "스킬 발동 빈도가 너무 낮으면 주문력 50을 활용할 횟수도 줄어든다.",
+          "text_original": "スキルの発動頻度が低すぎる場合、魔力50を活用できる回数も少なくなります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "예를 들어 최대 마나가 155인 알리스타, 135인 브라움, 120인 갈리오, 그리고 마나 잠금이 8초나 되는 코부코가 대표적이다.",
+          "text_original": "例えば、最大マナ155のアリスター、135のブラウム、120のガリオ、そしてマナロックが8秒もあるコブコです。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "피바라기",
+          "text_original": "ブラッドサースター"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "탱커 아이템으로서의 성능",
+          "text_original": "タンクアイテムとしての性能"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_15.jpg",
+          "caption_ko": "피바라기 절대 가치(8.62) 및 보호막 발동 후 흡혈 35% 분석"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "마찬가지로 저평가되기 쉬운 아이템이 피바라기다.",
+          "text_original": "同様に過小評価されやすいのがブラッドサースターです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "피바라기는 전사에게만 주는 아이템이 아니다.",
+          "text_original": "ブラッドサースターはファイターにしか持たせられないアイテムではありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "피바라기의 절대 가치는 8.62로 모든 완성 아이템 중 가장 높다.",
+          "text_original": "ブラッドサースターの絶対価値は8.62で、すべての完成アイテムの中で最も高いです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "공격력 15%, 주문력 15, 마법 저항력 20, 모든 피해 흡혈 20%, 체력 50%에서 발동하는 최대 체력 25% 보호막에 더해, 이번 세트에서는 보호막 발동 후 모든 피해 흡혈이 추가로 15% 영구 증가한다.",
+          "text_original": "攻撃力15%、魔力15、魔法防御20、オムニヴァンプ20%、HP50%で発動する最大HPの25%分のシールドに加えて、今セットではシールド発動後にオムニヴァンプがさらに15%永続的に増加します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "즉 전투 후반에는 무려 35%의 모든 피해 흡혈을 얻게 된다.",
+          "text_original": "つまり、戦闘後半では35%のオムニヴァンプを得られます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "내구도 계산기로 검증해 보면 초당 피해 900에 방어 감소와 상처가 모두 걸린 가혹한 환경에서도 많은 탱커에게 피바라기가 예상 이상의 성능을 발휘한다.",
+          "text_original": "耐久性能計算機で検証すると、DPS900で防御低下効果と負傷がある厳しい環境であっても、多くのタンクにおいてブラッドサースターは予想を上回る性能を発揮します。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_16.jpg",
+          "caption_ko": "피바라기가 가혹한 환경에서 강한 두 가지 이유 (보호막 + 범위 흡혈)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "여기에는 두 가지 이유가 있다.",
+          "text_original": "これには2つの理由があります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "첫째, 보호막 자체는 상처(치유 감소)의 영향을 받지 않는다.",
+          "text_original": "1つ目は、シールド自体が負傷の影響を受けないことです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "여기에 크라운가드까지 조합하면 25% 보호막이 30%로 늘어나 보호막만으로도 상당한 피해를 받아낼 수 있다.",
+          "text_original": "さらにクラウンガードを組み合わせれば、25%のシールドが30%に増加し、このシールドだけでもかなりのダメージを受けられます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "둘째, 탱커 자신이 지속적으로 범위 피해를 줄 수 있다면 모든 피해 흡혈로 상당한 체력을 회복할 수 있다.",
+          "text_original": "2つ目は、タンク自身が継続的に範囲ダメージを与えられるのであれば、オムニヴァンプによって相当な量のHPを回復できることです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "반면 상대에게 상처나 방어 감소가 없거나, 실전에서 단일 대상에게만 피해를 줄 수 있는 상황이라면 피바라기의 우위는 뚜렷하게 줄어든다.",
+          "text_original": "一方、相手に負傷や防御低下効果がなかったり、実戦で単体の対象にしかダメージを与えられなかったりすると、ブラッドサースターの優位性は明らかに小さくなります。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "궁합이 좋은 챔피언 · 나쁜 챔피언",
+          "text_original": "相性の良いチャンピオン・悪いチャンピオン"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_17.jpg",
+          "caption_ko": "피바라기 최상급 적성 탱커 (3성 레넥톤·나서스·일라오이, 렐, 자크)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그렇다면 피바라기는 누구에게 주는 것이 좋을까?",
+          "text_original": "では、誰にブラッドサースターを持たせるべきでしょうか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "범위 반격 스킬을 가진 탱커나 크라운가드를 조합해 보호막량을 증폭시킬 수 있는 탱커에 주목하면 된다.",
+          "text_original": "範囲反撃スキルを持つタンクや、クラウンガードを組み合わせてシールド量を増幅できるタンクに注目するとよいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "실전에서 피바라기가 가장 잘 어울리는 챔피언은 3성 레넥톤, 3성 나서스, 3성 일라오이, 5코스트 렐, 4코스트 자크이다.",
+          "text_original": "実戦でブラッドサースターが最も適しているのは、★3レネクトン、★3ナサス、★3イラオイ、5コストのレル、4コストのザックです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "가혹한 전투 환경에서 피바라기를 주면 일반 탱커 아이템 구성보다 몇 초 더 오래 버틴다.",
+          "text_original": "厳しい戦闘環境でブラッドサースターを持たせると、通常のアイテム構成よりも数秒長く耐えられます。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_18.jpg",
+          "caption_ko": "피바라기 탱커별 내구도 상세 비교표"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "상세한 비교 수치는 위 표와 같다.",
+          "text_original": "詳細な比較は図の通りです。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_19.jpg",
+          "caption_ko": "피바라기 준수한 적성 vs 비추천 탱커 분류"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "케넨, 아무무, 릴리아, 요릭, 레오나에게도 충분히 좋은 효율을 낸다.",
+          "text_original": "ケネン、アムム、リリア、ヨリック、レオナでも十分な効果を発揮します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 갈리오, 코부코, 쓰레쉬, 브라움, 올라프, 티버, 쉬바나처럼 범위 피해로 얻는 체력 회복량이 적은 앞라인에게 피바라기를 주면 모든 피해 흡혈 능력치를 낭비하게 되어 일반 탱커 아이템에 못 미친다.",
+          "text_original": "しかし、ガリオ、コブコ、スレッシュ、ブラウム、オラフ、ティバーズ、シヴァーナのように、範囲ダメージによるHP回復量が少ない前衛にブラッドサースターを持たせると、オムニヴァンプのステータスを無駄にすることになり、通常のタンクアイテムには及びません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "알리스타와 문도 박사 역시 체력 능력치가 특히 중요하므로 피바라기를 줘도 효과가 크지 않다.",
+          "text_original": "アリスターとドクター・ムンドはHPのステータスが特に重要であるため、ブラッドサースターを持たせても同様に効果は小さいです。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "19.2 패치에서 상향된 탱커 아이템",
+          "text_original": "19.2で強化されたタンクアイテム"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_20.jpg",
+          "caption_ko": "19.2 상향 탱커 아이템 3종 능력치 비교표"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "19.2 패치에서 상향된 3종의 탱커 아이템인 적응형 투구, 용의 발톱, 굳건한 심장은 현재 어느 정도의 성능일까?",
+          "text_original": "19.2で強化された3つのタンクアイテム、アダプティブヘルム、ドラゴンクロウ、揺るがぬ心は、現在どの程度の強さなのでしょうか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "전체적으로 보면 어울리는 챔피언에게 줬을 때 핵심 아이템이 될 수 있는 수준이다.",
+          "text_original": "全体的に見れば、適切なチャンピオンに持たせることでコアアイテムになり得る性能です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "구체적인 능력치 비교는 위 표와 같다.",
+          "text_original": "具体的なステータスの比較は図の通りです。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "적응형 투구",
+          "text_original": "アダプティブヘルム"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_21.jpg",
+          "caption_ko": "적응형 투구 능력치 가치(6.85) 및 앞라인 효과 분석"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "먼저 적응형 투구다.",
+          "text_original": "まずはアダプティブヘルムです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "앞라인에 장착했을 때의 능력치 가치는 6.85다.",
+          "text_original": "前衛に持たせた場合のステータス価値は6.85です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "현 패치에서는 탱커와 전사 역할군 유닛이 적응형 투구에서 얻는 방어력과 마법 저항력이 각각 30에서 35로 증가했다.",
+          "text_original": "現パッチでは、タンクとファイターのロールを持つユニットがアダプティブヘルムから得られる物理防御と魔法防御が、それぞれ30から35に増加しました。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "기본으로 붙어 있는 마법 저항력 20까지 합치면 앞라인 장착 시 방어력 35, 마법 저항력 55가 된다.",
+          "text_original": "元々備わっている魔法防御20を合わせると、前衛に持たせた場合は物理防御35、魔法防御55となります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "여기에 초당 마나 재생 3과 모든 수단의 마나 획득량 15% 증가가 붙는다.",
+          "text_original": "さらに、マナ自動回復3と、あらゆる手段によるマナ獲得量15%増加があります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "탱커가 피해를 받아 얻는 마나에도 이 효과가 적용된다.",
+          "text_original": "タンクがダメージを受けることで獲得するマナにもこの効果が適用されます。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_22.jpg",
+          "caption_ko": "적응형 투구 추천 탱커 (자크·요릭·아무무·렐) 및 주의점"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "가장 잘 어울리는 챔피언은 전투 시간이 길고 전투가 진행될수록 스킬 리턴이 커지는 탱커다.",
+          "text_original": "最も適しているのは、戦闘時間が長く、戦闘が進むほどスキルのリターンが大きくなるタンクです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "예를 들어 자크, 요릭, 아무무, 그리고 체력이 절반이 되면 말에서 내려 최대 마나가 절반으로 줄어드는 렐이 있다.",
+          "text_original": "例えば、ザック、ヨリック、アムム、そしてHPが半分になると馬から降り、最大マナが半減するレルです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "마법 피해 조합이 많은 로비라면 오공이나 브라움에게 가고일 돌갑옷 대신 주는 것도 나쁘지 않다.",
+          "text_original": "魔法系の構成が多い場合には、ウーコンやブラウムのガーゴイルストーンプレートの代わりに持たせるのも悪くありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "단, 마나 바가 없는 올라프와 케넨에게 주는 것은 피해야 한다.",
+          "text_original": "マナゲージがないオラフとケネンに持たせるのは避けてください。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "용의 발톱",
+          "text_original": "ドラゴンクロウ"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_23.jpg",
+          "caption_ko": "용의 발톱 능력치 가치(5.52) 및 19.2 상향 분석"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "두 번째는 용의 발톱이다.",
+          "text_original": "2つ目はドラゴンクロウです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "능력치 가치는 5.52다.",
+          "text_original": "ステータス価値は5.52です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "19.2 패치에서 최대 체력 증가량이 6%에서 9%로 상향되었다.",
+          "text_original": "19.2では最大HPの増加量が6%から9%に引き上げられました。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "여기에 마법 저항력 60과 2초마다 최대 체력의 2.5%를 회복하는 효과가 붙는다.",
+          "text_original": "これに加えて、魔法防御60と2秒ごとに最大HPの2.5%を回復する効果があります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "계산상 평가가 높지 않은 이유는 두 가지 체력 관련 효과가 모두 최대 체력 비율로 계산되기 때문이다.",
+          "text_original": "計算上の評価が高くないのは、2つのHPに関する効果がどちらも最大HPに対する割合で計算されるためです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "기본 체력이 충분히 높다면 실전에서 버텨 내는 피해량은 이 평가보다 훨씬 높다.",
+          "text_original": "基礎HPが十分に高ければ、実戦でダメージを受けられる量はこの評価以上になります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "마법 피해 조합이 다소 많은 환경에서는 이미 충분히 우수한 탱커 아이템이다.",
+          "text_original": "魔法系の構成がやや多い環境では、すでに十分優秀なタンクアイテムです。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "굳건한 심장",
+          "text_original": "揺るがぬ心"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_24.jpg",
+          "caption_ko": "굳건한 심장 능력치 가치(6.15) 및 체력 300 상향 분석"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "세 번째는 굳건한 심장이다.",
+          "text_original": "3つ目は揺るがぬ心です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "능력치 가치는 6.15다.",
+          "text_original": "ステータス価値は6.15です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "체력이 300으로 증가했다.",
+          "text_original": "HPが300に増加しました。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "체력이 절반 이상일 때는 15% 피해 감소, 절반 미만일 때는 5% 피해 감소를 제공한다.",
+          "text_original": "HPが半分を上回っている場合は15%のダメージ軽減、半分を下回っている場合は5%のダメージ軽減があります。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_25.jpg",
+          "caption_ko": "굳건한 심장 추천/비추천 기준 (경호대·알리스타 추천, 전쟁기계 비추천)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 아이템이 유효한지는 두 가지 포인트를 보면 된다.",
+          "text_original": "このアイテムが有効かどうかは、2つの点に注目するとよいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "첫째, 두꺼운 보호막으로 체력을 절반 이상 유지할 수 있는 것이 이상적이다.",
+          "text_original": "1つ目は、厚いシールドによってHPを半分以上に維持できることが望ましいという点です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "둘째, 특성 자체에 높은 피해 감소가 이미 붙어 있지 않아야 한다.",
+          "text_original": "2つ目は、特性自体に高いダメージ軽減が備わっていないことです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "TFT의 피해 감소는 곱연산으로 적용된다.",
+          "text_original": "TFTのダメージ軽減は乗算です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "경호대 유닛은 높은 방어력과 마법 저항력을 얻는 대신 피해 감소가 없기 때문에 굳건한 심장과 매우 잘 어울린다.",
+          "text_original": "ボディーガードのユニットは、高い物理防御と魔法防御を得られる一方でダメージ軽減を得られないため、非常に適しています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "알리스타 역시 체력 300을 활용해 컨트리의 추가 체력 450 조건을 채울 수 있다.",
+          "text_original": "アリスターもHP300を利用して、カントリーの追加HP450という条件を満たすことができます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "반면 전쟁기계(4)는 원래 피해 감소가 높기 때문에 자크나 요릭 같은 전쟁기계 탱커에게 주면 효율이 떨어져 그다지 추천하지 않는다.",
+          "text_original": "一方、ジャガーノート（4）は元々ダメージ軽減が高いため、ザックやヨリックといったジャガーノートのタンクに持たせても効果が薄くなり、あまり推奨できません。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "기타 탱커 아이템",
+          "text_original": "その他のタンクアイテム"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "범용성이 높은 탱커 아이템",
+          "text_original": "汎用性の高いタンクアイテム"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_26.jpg",
+          "caption_ko": "범용 3대 탱커 아이템 (워모그·정령의 형상·가고일 돌갑옷)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "대표적인 3대 탱커 아이템인 워모그의 갑옷, 정령의 형상, 가고일 돌갑옷은 모두 능력치 가치가 기준을 충족하는 무난하고 범용성 높은 아이템이다.",
+          "text_original": "一般的な3つのタンクアイテムであるワーモグアーマー、スピリットビサージュ、ガーゴイルストーンプレートは、ステータス価値がいずれも基準を満たしており、無難で汎用性の高いアイテムです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "고민 없이 바로 만들어 써도 실패하지 않는다.",
+          "text_original": "そのまま合成しても間違いありません。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "크라운가드",
+          "text_original": "クラウンガード"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_27.jpg",
+          "caption_ko": "크라운가드 리워크 분석 (보호막 탱커 최우선, 순수 회복 탱커 비추천)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "남은 4종의 아이템 중 크라운가드와 수호자의 맹세는 사실 모두 최상위권 성능이다.",
+          "text_original": "残りの4つのアイテムのうち、クラウンガードとプロテクターの誓いは、実はいずれもトップクラスの性能です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "크라운가드는 리워크 이후 모든 수단의 회복량과 보호막량을 20% 증폭시켜 주므로 상처가 있는 전투에서 매우 유용하다.",
+          "text_original": "クラウンガードはリワーク後、あらゆる手段による回復量とシールド量を20%増幅するようになり、負傷がある戦闘では非常に有用です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "레오나, 렐, 티버, 애니, 갈리오, 타릭 같은 보호막 탱커에게 우선적으로 고려할 수 있으며, 거인의 결의나 피바라기와 조합하면 더욱 강력하다.",
+          "text_original": "レオナ、レル、ティバーズ、アニー、ガリオ、タリックのようなシールドタンクでは優先的に検討でき、巨人の誓いやブラッドサースターと組み合わせるとさらに効果的です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "반면 순수 체력 회복형 탱커에게는 크라운가드를 우선 제작하는 것을 권장하지 않는다.",
+          "text_original": "一方、純粋なHP回復型のタンクにはクラウンガードを優先して合成することは推奨しません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "전투 시작 시 8초간 생기는 보호막 때문에 첫 스킬의 체력 회복이 초과 치유로 낭비될 수 있기 때문이다.",
+          "text_original": "戦闘開始時の8秒間のシールドによって最初のスキルによるHP回復が過剰となり、無駄になる可能性があるためです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그런 탱커에게는 정령의 형상이나 용의 발톱이 더 실용적이다.",
+          "text_original": "スピリットビサージュやドラゴンクロウの方が実用的です。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "수호자의 맹세 · 적응형 투구",
+          "text_original": "プロテクターの誓い・アダプティブヘルム"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_28.jpg",
+          "caption_ko": "수호자의 맹세 vs 적응형 투구 역할 분담 비교"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "수호자의 맹세와 적응형 투구는 역할이 딱 갈린다.",
+          "text_original": "プロテクターの誓いとアダプティブヘルムは、ちょうど役割が分かれています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "적응형 투구는 전투 중반 이후 스킬을 여러 번 굴리는 데 강점이 있고, 수호자의 맹세는 전투 시작 직후 첫 스킬을 빠르게 발동하는 것과 최대 체력 40% 보호막이 강점이다.",
+          "text_original": "アダプティブヘルムは戦闘中盤以降にスキルを多く発動できる点が優れており、プロテクターの誓いは戦闘開始直後に最初のスキルを素早く発動できる点と、HPの40%分のシールドが優れています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "가장 잘 어울리는 챔피언은 스웨인, 엘리스, 코부코 같은 프론트맨 유닛이나 최대 마나가 큰 알리스타와 브라움이다.",
+          "text_original": "最も適しているのは、スウェイン、エリス、コブコといったフロントマンのユニットや、最大マナが多いアリスターとブラウムです。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "스테락의 도전",
+          "text_original": "ステラックの篭手"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_29.jpg",
+          "caption_ko": "스테락의 도전 분석 (가렌 신스웨이브 예외 외 비추천)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "다음은 스테락의 도전이다.",
+          "text_original": "続いてステラックの篭手です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "스테락의 도전의 40% 보호막은 4초에 걸쳐 서서히 사라지므로 소멸 속도가 너무 빠르다.",
+          "text_original": "ステラックの篭手の40%分のシールドは4秒間で減衰するため、消失するのが早すぎます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "대부분의 탱커에게는 그다지 추천하지 않는다.",
+          "text_original": "大部分のタンクにはあまり推奨できません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "유일하게 비교적 궁합이 좋은 챔피언은 가렌이다.",
+          "text_original": "唯一比較的相性が良いのはガレンです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "신스웨이브 효과로 스테락의 도전 보호막의 40%만큼 빠르게 사라지지 않는 보호막이 복제되기 때문이다.",
+          "text_original": "シンセウェーブによって、ステラックの篭手のシールドの40%分が急速に減衰しないシールドとして複製されます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그 외에는 폭딜이 극단적으로 강한 전투에서 물리 계열 앞라인에게 B.F. 대검을 처리할 용도로 줄 때만 권장한다.",
+          "text_original": "それ以外では、極端にバーストダメージが大きい戦闘で、物理系の前衛にB.F.ソードを消化させるために持たせる場合のみ推奨します。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "덤불 조끼",
+          "text_original": "ブランブルベスト"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_30.jpg",
+          "caption_ko": "덤불 조끼 평가 (비추천)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "덤불 조끼는 도저히 다른 아이템을 만들 수 없는 상황이 아니라면 후보에서 빼도 무방하다.",
+          "text_original": "ブランブルベストは、他に合成できるものがない場合を除き、候補から外して構いません。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "유틸리티 아이템",
+          "text_original": "ユーティリティアイテム"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_31.jpg",
+          "caption_ko": "유틸리티 3종 (이온 충격기·저녁갑주·태양불꽃 망토) 메인/서브 탱커 배치 기준"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이온 충격기, 저녁갑주, 태양불꽃 망토 3종의 유틸리티 아이템은 모두 능력치 가치 자체는 높다.",
+          "text_original": "アイオニックスパーク、イーブンシュラウド、サンファイアケープの3つのユーティリティアイテムは、ステータス価値がいずれも高いです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "팀 전체가 활용할 수 있는 방어력·마법 저항력 감소와 상처의 가치가 계산에 포함되어 있기 때문이다.",
+          "text_original": "これは、チーム全体で活用できる防御低下効果と負傷の価値が計算に含まれているためです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 메인 탱커 본인이 장착하면 모두 버틸 수 있는 피해량이 줄어든다.",
+          "text_original": "メインタンク自身に持たせると、いずれも耐えられるダメージ量が少なくなります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "저녁갑주의 방어력·마법 저항력 보너스는 15초가 지나면 사라지고, 태양불꽃 망토는 내구도 자체가 가장 낮다.",
+          "text_original": "イーブンシュラウドの物理防御と魔法防御は15秒で効果が切れ、サンファイアケープは最も耐久性能が低いです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 두 아이템은 가급적 서브 탱커에게 주는 것이 좋다.",
+          "text_original": "この2つはできる限りサブタンクに持たせてください。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이온 충격기만은 체력과 마법 저항력 능력치가 충분히 높기 때문에 마법 피해 조합에서 아이템이 부족할 때 메인 탱커의 세 번째 아이템으로 줘도 괜찮다.",
+          "text_original": "アイオニックスパークだけはHPと魔法防御のステータスが十分に高いため、魔法系の構成でアイテムが不足している場合には、メインタンクの3つ目のアイテムとして持たせても構いません。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "한눈에 보는 요약표",
+          "text_original": "早見表"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_titans_bt_32.jpg",
+          "caption_ko": "19.2b 탱커 아이템 종합 요약표"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "시청해 주셔서 감사하다.",
+          "text_original": "ご視聴ありがとうございました。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그럼 다음 영상에서 다시 만나자.",
+          "text_original": "また次回お会いしましょう。"
+        }
+      ],
+      "author_replies": [],
+      "metrics": {
+        "likes": 32,
+        "reposts": 4,
+        "replies": 1,
+        "quotes": 2,
+        "bookmarks": 22
+      },
+      "language_original": "ja",
+      "set": "TFTSet19",
+      "guide_block_count": 210
+    },
+    {
+      "id": "scilla_tftft-2135406681949606212",
+      "source_handle": "scilla_tftft",
+      "source_name": "Scilla",
+      "source_type": "notion_guide",
+      "title_ko": "HEARTSTEEL 아펠리오스 심화 해설 — 윈딩샤오원러우 (19.2b)",
+      "title_original": "Heartsteelアフェリオス解説",
+      "patch": "19.2b",
+      "posted_at": "2026-12-23T01:06:41+09:00",
+      "x_url": "https://x.com/scilla_tftft/status/2135406681949606212",
+      "notion_url": "https://busy-ziconium-740.notion.site/Heartsteel-43d859a65b0a80c4bfb5eb56fded1d8e",
+      "external_links": [
+        {
+          "label": "원본 영상 (Bilibili)",
+          "url": "https://www.bilibili.com/video/BV1zSSFzkEbc"
+        },
+        {
+          "label": "노션 공략(번역 원문)",
+          "url": "https://busy-ziconium-740.notion.site/Heartsteel-43d859a65b0a80c4bfb5eb56fded1d8e"
+        },
+        {
+          "label": "Bilibili",
+          "url": "https://space.bilibili.com/3546391196470241"
+        },
+        {
+          "label": "TFTips",
+          "url": "https://tftips.app/champs/19_ksante"
+        }
+      ],
+      "summary_ko": "19.2b 기준 HEARTSTEEL(7) + 레오나 아펠리오스 조합의 심화 운영 공략. 자원이 풍족하지 않은 판에서 저점을 방어하는 빌드업(나르·유나라·카이사·케인)과 전환 루트(베인·Ionic Spark 징크스·드레이븐), 4-2 8레벨 리롤 기준, 크산테·레오나 앞라인 역할 분담 및 대체 탱커(쉬바나·알리스타·가렌), HEARTSTEEL 최애 지정, 상징 보유 시 이즈리얼 제외 근거와 9~10레벨 완성형까지 상세히 정리했다.",
+      "body_ko": "윈딩샤오원러우의 HEARTSTEEL 아펠리오스 해설 영상을 번역했습니다.",
+      "body_original": "云顶小温柔氏によるHeartsteelアフェリオスの解説動画を翻訳しました。\n\n動画：\nhttps://www.bilibili.com/video/BV1zSSFzkEbc\n翻訳：\nhttps://busy-ziconium-740.notion.site/Heartsteel-43d859a65b0a80c4bfb5eb56fded1d8e",
+      "team_code": null,
+      "team_code_units_ko": [],
+      "champions_ko": [
+        "아펠리오스",
+        "크산테",
+        "레오나",
+        "요네",
+        "알룬",
+        "이즈리얼",
+        "케인",
+        "세트",
+        "누누와 윌럼프",
+        "문도 박사",
+        "쉬바나",
+        "알리스타",
+        "가렌",
+        "나르",
+        "유나라",
+        "카이사",
+        "라칸",
+        "소나"
+      ],
+      "traits_ko": [
+        "HEARTSTEEL",
+        "경호대",
+        "프론트맨",
+        "매니저",
+        "안무가",
+        "Ionic Spark",
+        "펜타킬",
+        "하이퍼팝"
+      ],
+      "poll": null,
+      "tier": null,
+      "images": [
+        {
+          "path": "images/notion_hs_aphelios_1.jpg",
+          "caption_ko": "HEARTSTEEL(7) + 레오나 8레벨 기본 구성",
+          "original_url": "attachment:a59df10b-362f-42f7-883c-ec38ecd1dc57:1.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_2.jpg",
+          "caption_ko": "아펠리오스 추천 아이템 (구인수의 격노검·무한의 대검 + 3신기 후보)",
+          "original_url": "attachment:51dffe6e-7939-4a09-b34a-bca3987a399a:2.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_3.jpg",
+          "caption_ko": "HEARTSTEEL 초반 빌드업의 한계",
+          "original_url": "attachment:7119add1-bf8e-4533-a927-b0db764c81ec:3.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_4.jpg",
+          "caption_ko": "초반 아이템 창고 후보 1",
+          "original_url": "attachment:11d8b092-fa26-4de2-b378-cc9a1899d841:4.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_5.jpg",
+          "caption_ko": "초반 아이템 창고 후보 2",
+          "original_url": "attachment:6b484400-d8bf-47d0-8dcf-6ba774670333:5.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_6.jpg",
+          "caption_ko": "나르 + 올라프·카서스 펜타킬 초반 빌드업 배치",
+          "original_url": "attachment:1694eb28-509c-4f3c-8946-0304901f0d1c:6.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_7.jpg",
+          "caption_ko": "나르 빌드업 중 HEARTSTEEL 기물 수집 및 전환",
+          "original_url": "attachment:37ae4dba-13b2-42c6-876d-1d13a7ab5bac:7.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_8.jpg",
+          "caption_ko": "나르 빌드업에서 베인 조합으로 선회하는 루트",
+          "original_url": "attachment:0c1ee942-854a-4b76-9ed3-19b94c404ec4:8.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_9.jpg",
+          "caption_ko": "유나라 + Ionic Spark(3)·난동꾼 빌드업 배치",
+          "original_url": "attachment:69d858e0-5860-46ca-ab66-19fcc563b43c:9.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_10.jpg",
+          "caption_ko": "코부코/잭스 활용 경호대·하이퍼팝 보강",
+          "original_url": "attachment:8ccbab9a-a4dc-4c54-a707-ca52fe0319fc:10.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_11.jpg",
+          "caption_ko": "유나라 빌드업에서 Ionic Spark 징크스로 선회하는 루트",
+          "original_url": "attachment:aec5f6de-0c05-4396-a1b6-7f2176331f9e:11.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_12.jpg",
+          "caption_ko": "카이사 + 드레이븐 빌드업 배치",
+          "original_url": "attachment:aa547149-f1f0-441a-8a94-786b48157dee:12.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_13.jpg",
+          "caption_ko": "19.2b 드레이븐 전환 루트 (콜라보 시 고승률)",
+          "original_url": "attachment:cd5dc58f-8edb-434d-bc11-af5c740b031b:13.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_14.jpg",
+          "caption_ko": "케인 아이템 창고 + HEARTSTEEL(3) 초반 배치",
+          "original_url": "attachment:c39703d4-331c-4866-bb03-b9af9b06b721:14.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_15.jpg",
+          "caption_ko": "케인 빌드업 3스테이지 보강 예시",
+          "original_url": "attachment:14fc586e-7b3d-467f-96b2-6901c4fd3ec2:15.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_16.jpg",
+          "caption_ko": "추천 증강 구성 (경제 1 + 아이템/전투 2)",
+          "original_url": "attachment:7504f805-b589-416b-91c1-c0e1e5b914da:16.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_17.jpg",
+          "caption_ko": "크산테와 레오나 앞라인 배치 및 역할 분담",
+          "original_url": "attachment:d9ab425e-af88-4dd0-8ff5-aeac37cf03fa:17.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_18.png",
+          "caption_ko": "크산테 스킬 정보 (TFTips) https://tftips.app/champs/19_ksante",
+          "original_url": "attachment:9f3ff246-4ffd-479d-8377-3a1fb85ba013:image.png"
+        },
+        {
+          "path": "images/notion_hs_aphelios_19.jpg",
+          "caption_ko": "레오나 첫 어그로 → 크산테 도발 연계 배치 1",
+          "original_url": "attachment:5a3eb0c8-2e80-4caf-9be1-de73edb04b92:18.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_20.jpg",
+          "caption_ko": "레오나 첫 어그로 → 크산테 도발 연계 배치 2",
+          "original_url": "attachment:f1f2dfc8-42bd-4e75-ac0d-d963ef6cc276:19.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_21.jpg",
+          "caption_ko": "레오나 대체 앞라인 후보 (쉬바나·알리스타·가렌)",
+          "original_url": "attachment:773e7a21-52b9-4224-aac0-12dacd15ae58:20.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_22.jpg",
+          "caption_ko": "HEARTSTEEL 최애 지정 기준 (아펠리오스 + 크산테/요네)",
+          "original_url": "attachment:843a652d-547f-4b93-a08f-29d24f8a6bb0:21.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_23.jpg",
+          "caption_ko": "9레벨 누누와 윌럼프 추가 최종 배치",
+          "original_url": "attachment:b5e8bf14-bc33-4e73-a96f-e7ab6d4def09:22.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_24.jpg",
+          "caption_ko": "HEARTSTEEL 상징 보유 시 문도 박사 활용 루트",
+          "original_url": "attachment:84370919-aa52-41a7-8115-149c4237fa2f:23.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_25.jpg",
+          "caption_ko": "HEARTSTEEL 상징 보유 시 이즈리얼 제외 근거",
+          "original_url": "attachment:9dd14502-1894-4223-b9f0-4fedaf24fa5c:24.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_26.jpg",
+          "caption_ko": "알룬 유지 시 팀 주문력 및 유틸리티 이점",
+          "original_url": "attachment:792d029c-6691-4942-954d-fbcdd839564d:25.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_27.jpg",
+          "caption_ko": "후반 배치 주의점 (오로라·알리스타·전사 대응)",
+          "original_url": "attachment:c9729ecf-b176-480a-87b0-21aa54273ebd:26.webp"
+        },
+        {
+          "path": "images/notion_hs_aphelios_28.jpg",
+          "caption_ko": "10레벨 고점 필드 (라칸·안무가 또는 소나 추가)",
+          "original_url": "attachment:b24cdf27-1539-427f-aa90-610d839e4b26:27.webp"
+        }
+      ],
+      "guide_sections_ko": [
+        {
+          "type": "heading",
+          "text_ko": "원본 영상: https://www.bilibili.com/video/BV1zSSFzkEbc\n게시자: 윈딩샤오원러우",
+          "text_original": "元動画：https://www.bilibili.com/video/BV1zSSFzkEbc\n投稿者：云顶小温柔",
+          "links": [
+            "https://www.bilibili.com/video/BV1zSSFzkEbc",
+            "https://space.bilibili.com/3546391196470241"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "오늘은 HEARTSTEEL 아펠리오스 조합에 대해 이야기해 보겠다.",
+          "text_original": "今日はHeartsteelアフェリオスについてお話しします。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "나 역시 중국 서버 마스터 티어에서 이틀 동안 직접 플레이하며 여러 고수들에게 묻고 의견을 나눴다.",
+          "text_original": "私も中国サーバーのマスター帯で2日間プレイし、多くの方に教えを請い、意見を交わしてきました。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 조합은 자원이 그다지 풍부하지 않은 게임에서는 꽤 괜찮은 선택지다.",
+          "text_original": "この構成は、リソースがそれほど豊富でない試合ではなかなか良い選択肢です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 통계상 아펠리오스의 성적은 매우 나쁘며, 평균 등수가 4.91위에 그친다.",
+          "text_original": "しかし、アフェリオスの統計上の成績は非常に悪く、平均順位は4.91位です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그런데 왜 갑자기 인기를 끌게 되었을까?",
+          "text_original": "なぜ突然人気が出てきたのでしょうか？"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 조합은 전형적인 8레벨 4코스트 조합도, 9레벨 5코스트 조합도 아니다.",
+          "text_original": "この構成は84構成でも95構成でもありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "따라서 8레벨에서는 리롤이 잘 풀린 4코스트 조합이나 리롤 조합을 이긴다는 보장이 없고, 9레벨에서는 정통 95 조합이나 고밸류 9레벨 조합을 이긴다는 보장도 없다.",
+          "text_original": "そのため、レベル8ではリロールがうまくいった84構成やリロール構成に勝てるとは限らず、レベル9では正統派の95構成や十七構成に勝てるとは限りません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그렇기 때문에 템포와 상황 판단이 매우 중요하다.",
+          "text_original": "ですから、テンポも判断も非常に重要です。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "조합 개요",
+          "text_original": "構成の概要"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "기본 구성",
+          "text_original": "基本構成"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_1.jpg",
+          "caption_ko": "HEARTSTEEL(7) + 레오나 8레벨 기본 구성"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "조합 구성은 8레벨에 HEARTSTEEL(7)을 맞추고 레오나를 추가하는 형태다.",
+          "text_original": "構成の組み方は、レベル8でHeartsteel（7）にレオナを加える形です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 메인 캐리인 아펠리오스는 5코스트다.",
+          "text_original": "しかし、メインキャリーのアフェリオスは5コストです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "잠금 해제하면 1장을 얻지만, 2성으로 만들려면 9레벨까지 올려야 한다.",
+          "text_original": "解除すると1体もらえますが、★2にするにはレベル9に上げる必要があります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "레오나 역시 비인기 챔피언이 아니다.",
+          "text_original": "レオナも不人気なチャンピオンではありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 조합을 플레이할 때는 아직 파고들어야 할 세부 포인트가 아주 많다.",
+          "text_original": "この構成をプレイするうえでは、まだまだ掘り下げられる細かいポイントがたくさんあります。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "아펠리오스 추천 아이템",
+          "text_original": "アフェリオスの推奨アイテム"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_2.jpg",
+          "caption_ko": "아펠리오스 추천 아이템 (구인수의 격노검·무한의 대검 + 3신기 후보)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "먼저 아이템부터 살펴보자.",
+          "text_original": "まずはアイテムついてお話しします。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "아펠리오스는 물리 피해를 입히는 원거리 딜러로, 스킬 피해 비중도 매우 높다.",
+          "text_original": "アフェリオスは物理ダメージを与えるマークスマンで、スキルによるダメージの割合も非常に高いです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "따라서 구인수의 격노검은 필수이며, 무한의 대검도 궁합이 매우 좋다.",
+          "text_original": "そのため、グインソーレイジブレードは必須で、インフィニティエッジは相性の良いアイテムです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "세 번째 아이템은 구인수의 격노검, 거인 학살자, 최후의 속삭임, 크라켄의 분노, 죽음의 검 중 무엇이든 괜찮다.",
+          "text_original": "3つ目はグインソーレイジブレード、ジャイアントスレイヤー、ラストウィスパー、クラーケンの怒り、デスブレードのどれでも構いません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "만들 수 있는 아이템을 바로 만들어 주면 된다.",
+          "text_original": "作れるものを作ってください。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그러므로 빌드업 단계에서는 가급적 이런 아이템과 잘 맞는 챔피언을 아이템 창고로 활용한다.",
+          "text_original": "ですから、進行ではできるだけこれらのアイテムと相性の良いチャンピオンをアイテムホルダーとして使います。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "HEARTSTEEL 빌드업의 문제점",
+          "text_original": "Heartsteelで進行する際の問題点"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_3.jpg",
+          "caption_ko": "HEARTSTEEL 초반 빌드업의 한계"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "아쉽게도 HEARTSTEEL 챔피언 중에는 초반 빌드업에서 구인수의 격노검을 들기에 딱 맞는 챔피언이 없다.",
+          "text_original": "残念ながら、Heartsteelのチャンピオンの中には、進行でグインソーレイジブレードを持たせるのに非常に適したチャンピオンがいません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그래서 아무 생각 없이 HEARTSTEEL 챔피언으로만 빌드업하면 2~3스테이지에서 체력을 대량으로 잃기 쉽고, 결국 2성 아펠리오스를 찾을 체력 여유가 사라진다.",
+          "text_original": "そのため、何も考えずにHeartsteelのチャンピオンで進行すると、ステージ2、3で大量に体力を失いやすく、★2アフェリオスを探すための体力の余裕がなくなってしまいます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "리롤을 시작했을 때 상점 운이 조금만 나빠도 그대로 곧장 탈락해 버리는 경우까지 생긴다.",
+          "text_original": "リロールを始めたときに引きが悪ければ、そのまますぐに敗退してしまうことさえあります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "최근 몇 시즌 동안 나는 체력이 정말 귀중한 자원이라는 확신을 갖게 되었다.",
+          "text_original": "ここ数セット、私は体力が非常に役に立つものだと確信しています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "나에게는 최상위권 고수들처럼 한계까지 체력을 깎아가며 버틸 배짱이 없다.",
+          "text_original": "私には上級者のように限界まで体力を削る度胸がありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "우리 같은 일반 플레이어가 조금이라도 점수를 올리고 싶다면 역시 저점 방어를 우선하는 편이 옳다고 본다.",
+          "text_original": "私たちのような一般プレイヤーが少しでもLPを盛りたいのであれば、やはり下振れを抑えることを優先すべきだと思います。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "애초에 체력을 깎아가며 진행한 판에서 매번 1등을 하는 것도 아니다.",
+          "text_original": "そもそも、体力を削って進行した試合で毎回1位を取れるわけではありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 한 번 8등을 해서 잃는 점수는 여러 판에 걸쳐 쌓아 올린 노력과 맞먹을 수 있다.",
+          "text_original": "しかし、1回8位を取って失うLPは、何試合もかけて積み重ねてきた努力に相当するかもしれません。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "초반 빌드업 방법과 전환 루트",
+          "text_original": "序盤の進行方法と移行先"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_4.jpg",
+          "caption_ko": "초반 아이템 창고 후보 1"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_5.jpg",
+          "caption_ko": "초반 아이템 창고 후보 2"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "여기서는 추천하는 초반 빌드업 몇 가지를 소개한다.",
+          "text_original": "ここでは、おすすめの進行方法をいくつか紹介します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "구인수의 격노검과 무한의 대검을 잘 소화하는 우수한 아이템 창고로는 나르, 유나라, 카이사가 있다.",
+          "text_original": "グインソーレイジブレードとインフィニティエッジの優秀なアイテムホルダーには、ナー、ユナラ、カイ＝サがいます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "애쉬도 가능은 하지만 기본적으로는 거의 쓰지 않는다.",
+          "text_original": "アッシュでも構いませんが、基本的に使うことはありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "직스와 유나라는 세트로 묶인다.",
+          "text_original": "ジグスとユナラはセットです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "초반 상점에서 뜨는 챔피언에 따라 결정하면 된다.",
+          "text_original": "序盤の引きに応じて決めます。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "나르 빌드업",
+          "text_original": "ナーでの進行"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_6.jpg",
+          "caption_ko": "나르 + 올라프·카서스 펜타킬 초반 빌드업 배치"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "베인 조합을 할 때 자주 쓰는 빌드업 배치다.",
+          "text_original": "こちらはヴェインをプレイするときによく使う進行盤面です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "올라프는 목숨이 두 개이므로 앞쪽에 세워 적 어그로를 모은다.",
+          "text_original": "オラフは命が2つあるので、前に配置して敵を集めます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "나머지 챔피언은 모두 맨 뒷줄로 내린다.",
+          "text_original": "それ以外は全員一番後ろまで下げます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "앞라인 챔피언은 오른쪽에 배치해 파고드는 적을 받아낸다.",
+          "text_original": "前衛のチャンピオンは右側に配置し、入り込んでくる敵を受け止めます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "카서스는 펜타킬과 조합하면 초반 빌드업에서 사기급 위력을 발휘한다.",
+          "text_original": "カーサスはPentakillと組み合わせると、序盤の進行では反則級の強さです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "레벨업을 하면 상황에 맞춰 특성을 추가하거나 콜라보 효과를 받는다.",
+          "text_original": "レベルを上げたら、状況に応じて特性を追加するか、コラボの恩恵を受けます。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_7.jpg",
+          "caption_ko": "나르 빌드업 중 HEARTSTEEL 기물 수집 및 전환"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이후 HEARTSTEEL 핵심 기물이 나오면 일단 대기석에 모아 두었다가 2성이 붙으면 필드에 올린다.",
+          "text_original": "その後、Heartsteelの基本となるチャンピオンを引いたら、ひとまずベンチに置いておき、重なってから盤面に入れていきます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그다음 리롤 타이밍에 맞춰 조합을 전환하면 된다.",
+          "text_original": "あとはリロールを始めるタイミングで構成を移行すればいいです。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_8.jpg",
+          "caption_ko": "나르 빌드업에서 베인 조합으로 선회하는 루트"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "진행 도중 자연 상점이 안 풀리거나 정찰 결과 겹치는 사람이 많다면, 이 빌드업에서 그대로 베인 조합으로 틀 수 있다.",
+          "text_original": "進行中の自然な引きが悪かったり、偵察して競合が多いことが分かったりした場合は、この盤面からそのままヴェインに移行できます。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "유나라 빌드업",
+          "text_original": "ユナラでの進行"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_9.jpg",
+          "caption_ko": "유나라 + Ionic Spark(3)·난동꾼 빌드업 배치"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "다음은 유나라다.",
+          "text_original": "次はユナラです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "Ionic Spark(3)를 활성화하고 난동꾼을 섞는다.",
+          "text_original": "Ionic Spark（3）を発動させ、ブルーザーと組み合わせます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "2성 직스가 있다면 코부코를 잠금 해제해 하이퍼팝 효과를 조금 챙기면서 경제도 보충할 수 있다.",
+          "text_original": "★2ジグスがいる場合はコブコを解除して、ハイパーポップの恩恵を少し受け、経済を補うことができます。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_10.jpg",
+          "caption_ko": "코부코/잭스 활용 경호대·하이퍼팝 보강"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "없다면 잭스를 넣어 경호대를 활성화해도 괜찮다.",
+          "text_original": "いなければ、ジャックスを組み合わせてボディーガードを発動させても構いません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "레벨업을 하면 마찬가지로 상황에 맞춰 특성을 추가하거나 콜라보 효과를 받는다.",
+          "text_original": "レベルを上げたら、こちらも状況に応じて特性を追加するか、コラボの恩恵を受けます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "앞라인 아이템을 몇 개 만들어 든든하게 버티기만 하면 뒷라인에 구인수의 격노검 1개만 있어도 상당한 전투력이 나온다.",
+          "text_original": "前衛のアイテムをいくつか作ってしっかり耐えられるようにすれば、後衛にグインソーレイジブレードが1つあるだけでかなりの戦闘力になります。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_11.jpg",
+          "caption_ko": "유나라 빌드업에서 Ionic Spark 징크스로 선회하는 루트"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이후 이 조합에서 빠져나와야 할 상황이면 징크스 조합으로 전환할 수 있다.",
+          "text_original": "その後、この構成から逃げたい場合はジンクスに移行できます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "Ionic Spark로 빌드업하면 자연스럽게 그웬이 잠금 해제된다.",
+          "text_original": "Ionic Sparkで進行していると自然にグウェンを解除できます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "Ionic Spark 고밸류 구성은 재즈 징크스보다 통계 성적이 훨씬 좋고 자원 요구치도 높지 않다.",
+          "text_original": "Ionic Sparkを高い発動段階まで出す構成はジャズジンクスよりも統計上の成績がかなり良く、リソースの要求も高くありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "매우 훌륭한 타협 선택지다.",
+          "text_original": "非常に良い妥協先です。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "카이사 빌드업",
+          "text_original": "カイ＝サでの進行"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_12.jpg",
+          "caption_ko": "카이사 + 드레이븐 빌드업 배치"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "카이사의 경우 드레이븐 빌드업 필드로 진행한다.",
+          "text_original": "カイ＝サの場合は、ドレイヴンの盤面で進行します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "앞라인은 상점에서 붙는 대로 쓰면 된다.",
+          "text_original": "前衛は引いたものを使ってください。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "구인수의 격노검을 드는 챔피언은 누구든 앞라인이 단단할수록 강해진다.",
+          "text_original": "グインソーレイジブレードを持たせるチャンピオンは、どれも前衛が硬ければ硬いほど強くなります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "프론트맨, 전쟁기계, 경호대 중에서 2성이 먼저 붙은 챔피언을 기용한다.",
+          "text_original": "フロントマン、ジャガーノート、ボディーガードなどの中から、重なったチャンピオンを使います。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_13.jpg",
+          "caption_ko": "19.2b 드레이븐 전환 루트 (콜라보 시 고승률)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "드레이븐은 19.2b 패치에서 매우 좋은 성적을 내고 있다.",
+          "text_original": "ドレイヴンはパッチ19.2Bで非常に良い成績を残しています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "상점이 잘 풀리거나 콜라보를 확인했을 때 나르·그라가스·아무무 조합이라면 그대로 드레이븐을 플레이하는 것을 추천한다.",
+          "text_original": "引きが良かったり、コラボを確認してナー、グラガス、アムムの組み合わせだったりした場合は、そのままドレイヴンをプレイすることをおすすめします。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 조합은 1등 확률이 20%를 넘을 정도로 매우 높다.",
+          "text_original": "この構成は1位率が非常に高く、20％を超えています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "콜라보만 받으면 게임 내내 경제와 필드 파워를 보충할 수 있어 골드가 크게 부족하지도 않다.",
+          "text_original": "コラボがあれば試合を通して経済と盤面の強さを補えるので、そこまでゴールドに困ることもありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "솔직히 이 조합에 콜라보까지 붙으면 아펠리오스보다 훨씬 강하다고 본다.",
+          "text_original": "正直、この構成にコラボがあるならアフェリオスよりもかなり強いと思います。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "케인 빌드업",
+          "text_original": "ケインでの進行"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_14.jpg",
+          "caption_ko": "케인 아이템 창고 + HEARTSTEEL(3) 초반 배치"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "마지막으로 앞서 소개한 챔피언이 하나도 안 나오고 HEARTSTEEL 기본 기물만 잡힌 경우다.",
+          "text_original": "最後に、ここまで紹介したチャンピオンが1体もおらず、Heartsteelの基本となるチャンピオンしかいない場合です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그래도 꼭 아펠리오스를 가고 싶다면 일단 케인을 아이템 창고로 쓸 수도 있다.",
+          "text_original": "それでもどうしてもアフェリオスをプレイしたいのであれば、ひとまずケインをアイテムホルダーとして使うこともできます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이즈리얼은 정말 답이 없는 챔피언이고 구인수의 격노검과 궁합도 좋지 않다.",
+          "text_original": "エズリアルは本当にどうしようもないチャンピオンで、グインソーレイジブレードとの相性もあまり良くありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "케인 쪽이 2성을 찍기 조금 더 쉽다.",
+          "text_original": "ケインの方が少し★2にしやすいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "가능하면 크산테를 1장 찾아 케인을 위해 경호대를 켜고, 케인·세트와 함께 HEARTSTEEL(3)을 활성화하는 것이 이상적이다.",
+          "text_original": "できればカ・サンテを1体引いて、ケインのためにボディーガードを発動させ、ケイン、セトと合わせてHeartsteel（3）を発動させたいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "없다면 세트로 프론트맨을 켜는 것만으로도 2스테이지는 대체로 무난하게 넘길 수 있다.",
+          "text_original": "いなければ、セトでフロントマンを発動させれば、ステージ2ではおおむね十分です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "3스테이지에 들어선 뒤 필드를 추가로 보강한다.",
+          "text_original": "ステージ3に入ってから、さらに盤面を改善します。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_15.jpg",
+          "caption_ko": "케인 빌드업 3스테이지 보강 예시"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "증강 선택",
+          "text_original": "オーグメントの選択"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_16.jpg",
+          "caption_ko": "추천 증강 구성 (경제 1 + 아이템/전투 2)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "증강은 좋은 경제 증강 1개와 아이템 증강 또는 우수한 전투 증강 2개를 고르는 것을 추천한다.",
+          "text_original": "オーグメントは、優秀な経済オーグメントを1つ、アイテムオーグメントか優秀な戦闘オーグメントを2つ取ることをおすすめします。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "경제 증강은 리롤 라운드에 매끄럽게 2성 요네나 2성 알룬을 찾아 아펠리오스를 잠금 해제하기 위해 필요하다.",
+          "text_original": "経済オーグメントは、リロールを始めるラウンドでスムーズに★2ヨネか★2アルーンを引き、アフェリオスを解除できるようにするためです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "아이템 증강은 앞라인의 단단함을 확보하고 아펠리오스에게 핵심 아이템을 맞춰 주기 위해 필요하다.",
+          "text_original": "アイテムオーグメントは、前衛の硬さを確保し、アフェリオスに理想のアイテムを持たせられるようにするためです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "물론 조우자에서 얻는 자원도 함께 고려해 부족한 쪽을 보완해야 한다.",
+          "text_original": "もちろん、遭遇から得られるリソースも考慮して、より不足しているものを選ぶ必要があります。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "8레벨 리롤",
+          "text_original": "レベル8でのリロール"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "4-2 전후로 리롤을 시작한다.",
+          "text_original": "そして、4-2前後でリロールを始めます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "골드에 여유가 있다면 조금 더 일찍 돌려도 되지만, 골드가 없더라도 이보다 늦춰서는 안 된다.",
+          "text_original": "ゴールドに余裕があればもう少し早くなるかもしれません。ゴールドがなくてもこれより遅らせることはできません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "리롤을 시작하면 알룬과 요네 2성을 찾아 아펠리오스를 잠금 해제한다.",
+          "text_original": "リロールを始めたら、アルーンとヨネの★2を探してアフェリオスを解除します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그 과정에서 다른 HEARTSTEEL 기본 기물들도 함께 2성을 맞춰 나간다.",
+          "text_original": "そのついでに、ほかのHeartsteelの基本となるチャンピオンも重ねていきます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "현재 아펠리오스는 그리 비인기 조합이 아니며, 9레벨을 가야 할 필요성도 매우 높다.",
+          "text_original": "現在、アフェリオスはそれほど不人気な構成ではありませんし、レベル9に上げる必要性も非常に高いです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "골드가 너무 부족하다면 베인 조합으로 선회하는 것을 추천한다.",
+          "text_original": "あまりにもゴールドがない場合は、ヴェインに妥協することをおすすめします。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "8레벨에서 끝까지 리롤하며 버틸 수 있어 저점을 방어하기 좋다.",
+          "text_original": "レベル8で最後までリロールし続けられるので、下振れを抑えられます。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "크산테와 레오나의 역할",
+          "text_original": "カ・サンテとレオナの役割"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_17.jpg",
+          "caption_ko": "크산테와 레오나 앞라인 배치 및 역할 분담"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "기본 앞라인은 크산테와 레오나다.",
+          "text_original": "定番の前衛はカ・サンテとレオナです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이상적으로는 두 챔피언에게 각각 탱커 아이템을 한 세트씩 주는 것이다.",
+          "text_original": "理想は、それぞれにタンクアイテムを一式ずつ持たせることです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 조합에서 레오나는 원래 힘의 절반밖에 발휘하지 못한다.",
+          "text_original": "この構成のレオナは、本来の力を半分しか発揮できません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "레오나의 단단함은 K/DA(5)에서 나오는 마나 감소와 보호막에 크게 의존하기 때문이다.",
+          "text_original": "レオナの硬さはK/DA（5）によるマナの減少とシールドに大きく依存しているからです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "반면 크산테는 HEARTSTEEL 최애로 지정하면 방어력과 마법 저항력 보너스를 받는다.",
+          "text_original": "一方、カ・サンテはHeartsteelの推しに指定すると物理防御と魔法防御にボーナスを得られます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "철벽이라 부를 만큼 완벽한 수준은 아니더라도 레오나보다 훨씬 안정적이다.",
+          "text_original": "鉄壁と呼べるほどの硬さには遠く及びませんが、レオナよりも安定しています。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_18.png",
+          "caption_ko": "크산테 스킬 정보 (TFTips) https://tftips.app/champs/19_ksante",
+          "link_url": "https://tftips.app/champs/19_ksante"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "크산테의 스킬을 살펴보자.",
+          "text_original": "カ・サンテのスキルを見てみましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "적진으로 돌진해 적을 도발한다.",
+          "text_original": "敵陣に突っ込んで、挑発します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 메커니즘을 활용하는 방식은 예전 세트의 람머스와 조금 비슷하다.",
+          "text_original": "この仕組みの活用方法は、以前のセットのラムスに少し似ています。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_19.jpg",
+          "caption_ko": "레오나 첫 어그로 → 크산테 도발 연계 배치 1"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_20.jpg",
+          "caption_ko": "레오나 첫 어그로 → 크산테 도발 연계 배치 2"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "먼저 레오나가 첫 집중 공격을 받아낸 뒤, 크산테가 스킬을 발동해 피해를 끌어오면 레오나를 살릴 수 있다.",
+          "text_original": "まずレオナに最初の攻撃を受けさせ、その後、カ・サンテがスキルを発動してダメージを引き受けることで、レオナを生存させます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "따라서 탱커 아이템은 2명 분량을 준비하는 편이 훨씬 안정적이다.",
+          "text_original": "ですから、タンクアイテムは2人分用意した方が堅実です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "레오나는 스킬 보호막으로 어느 정도 피해를 버티면서 약간의 피해와 거의 쓸모없는 마법 저항력 감소를 넣는다.",
+          "text_original": "レオナはスキル発動時のシールドである程度ダメージを受けつつ、少しばかりのダメージと、ほとんど役に立たない魔法防御低下を与えます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "크산테에게 더 좋은 탱커 아이템을 몰아줘 시간을 벌고, 그 사이 아펠리오스가 구인수의 격노검 중첩을 쌓게 만든다.",
+          "text_original": "カ・サンテにはより優秀なタンクアイテムを持たせ、ダメージを引き受けて時間を稼ぎ、アフェリオスにグインソーレイジブレードのスタックを溜めさせます。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "레오나 대체 후보",
+          "text_original": "レオナの代替候補"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_21.jpg",
+          "caption_ko": "레오나 대체 앞라인 후보 (쉬바나·알리스타·가렌)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "아펠리오스는 5코스트이며, 잠금 해제 조건은 2성 요네 또는 2성 알룬 보유다.",
+          "text_original": "アフェリオスは5コストで、解除条件は★2ヨネか★2アルーンを所持していることです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "따라서 8레벨 리롤로 아펠리오스를 잠금 해제한 뒤 9레벨에 올라가 2성을 찾아야 한다.",
+          "text_original": "そのため、レベル8でリロールを始めてアフェリオスを解除し、その後レベル9に上げて★2を探す必要があります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "리롤 가성비를 높이려면 정석 조합에만 얽매이지 말고 쉬바나를 집어 프론트맨을 활성화해도 된다.",
+          "text_original": "そこで、リロールの費用対効果を高めるために、定番の組み合わせ以外にも、シヴァーナを拾ってフロントマンを発動させることができます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "수호자의 맹세가 있다면 알리스타를 기용해도 괜찮다.",
+          "text_original": "プロテクターの誓いがあればアリスターを拾っても構いません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "단독으로 자체 내구도를 높이는 특성을 가진 가렌을 앞라인에 세우는 방법도 있다.",
+          "text_original": "単独で自身の硬さを高められる特性を持つガレンを拾って、前衛にすることもできます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "4스테이지에서 2성 4코스트 탱커와 2성 크산테가 앞라인을 받쳐 주면 1성 아펠리오스만으로도 2성 4코스트급 화력을 낸다.",
+          "text_original": "ステージ4で★2の4コストと★2カ・サンテが前衛の軸になっていれば、★1アフェリオスでも★2の4コスト並みの火力を発揮できます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "정석 레오나만 고집하다가 골드를 과도하게 쓰지 말자.",
+          "text_original": "定番のレオナにこだわってゴールドを使いすぎないでください。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "HEARTSTEEL 최애 선택",
+          "text_original": "Heartsteelの推しの選択"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_22.jpg",
+          "caption_ko": "HEARTSTEEL 최애 지정 기준 (아펠리오스 + 크산테/요네)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "HEARTSTEEL 최애는 나중에 지정할 수도 있다.",
+          "text_original": "Heartsteelの推しは、後から指定することもできます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하나는 무조건 아펠리오스에게 준다.",
+          "text_original": "1つは必ずアフェリオスに渡します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "디테일까지 챙기고 싶다면 나머지 하나는 남겨 두었다가 상대 매치업을 확인한 뒤 결정해도 좋다.",
+          "text_original": "細かいところまで詰めるのであれば、もう1つは手元に残しておき、誰と対戦するかをしっかり確認してから決めてもいいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "아이템을 준 요네에게 줘서 화력을 보태거나, 크산테에게 줘서 앞라인 내구도를 높이는 선택이다.",
+          "text_original": "アイテムを持たせているヨネに渡して火力を補うのか、それともカ・サンテに渡して硬さを高めるのかを決めます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "조작이 번거롭다면 기본적으로 고민 없이 크산테와 아펠리오스에게 주면 된다.",
+          "text_original": "操作が面倒であれば、基本的には何も考えずにカ・サンテとアフェリオスに渡せばいいです。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "9레벨 필드 강화",
+          "text_original": "レベル9での盤面強化"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_23.jpg",
+          "caption_ko": "9레벨 누누와 윌럼프 추가 최종 배치"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "빠르게 9레벨을 찍어 누누와 윌럼프를 추가하고 2성 아펠리오스를 찾으며, 먼저 겹친 경쟁자가 탈락할 때까지 버틴다.",
+          "text_original": "早めにレベル9に上げてヌヌを追加し、★2アフェリオスを探して、まずは競合が先に敗退するまで生き残ります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그다음에 필드 보강과 고점을 고민한다.",
+          "text_original": "それから盤面の改善や上限について考えます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "기본적으로 문도 박사를 넣을 자리는 없다.",
+          "text_original": "基本的に、ドクター・ムンドを出す枠はありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "애초에 매니저(3)는 이 조합에서 상당히 약한 특성이다.",
+          "text_original": "そもそもマネージャー（3）は、この構成ではかなり弱い特性です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "문도 박사의 능력치도 딱 문도다운 수준에 머문다.",
+          "text_original": "ドクター・ムンドのステータスも、本当にムンドらしい数値です。"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "상징이 있을 때",
+          "text_original": "紋章がある場合"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_24.jpg",
+          "caption_ko": "HEARTSTEEL 상징 보유 시 문도 박사 활용 루트"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "다만 상징이 있고 8레벨 리롤이 매우 잘 풀렸을 때는 이야기가 다르다.",
+          "text_original": "ただし、紋章があり、レベル8でのリロールが非常にうまくいった場合は別です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "문도 박사가 뜨면 필드에 올려 두고 여유롭게 9레벨을 노린다.",
+          "text_original": "ドクター・ムンドを引いたら盤面に出しておき、そのまま余裕を持ってレベル9を目指します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "아직 조합이 덜 완성된 상대에게는 2성 크산테와 아펠리오스의 힘으로 이길 수 있다.",
+          "text_original": "まだ構成が完成していない相手には、★2カ・サンテとアフェリオスの力で勝てます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "완성된 상대를 만나더라도 패배를 감수할 만한 체력이 남아 있다.",
+          "text_original": "構成が完成している相手に当たっても、負けを許容できるだけの体力が残っています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이럴 때는 후반 고점을 높이기 위해 욕심내어 문도 박사를 성장시켜도 좋다.",
+          "text_original": "こういうときは、終盤の上限を高めるために、欲張ってドクター・ムンドをファームさせてもいいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "체력 여유가 없고 필드도 안 붙었다면 쉬바나나 누누와 윌럼프를 집어 프론트맨을 켠다.",
+          "text_original": "体力に余裕がなく、盤面も重なっていないときは、シヴァーナかヌヌを拾ってフロントマンを発動させます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "가능한 한 가장 강한 필드를 만들어 점수를 지킨다는 생각으로 매 라운드 신중하게 싸우자.",
+          "text_original": "可能な限り強い盤面を作り、LPを守るという考え方で、1ラウンドずつしっかり戦ってください。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "HEARTSTEEL 상징이 있을 때 뺄 챔피언",
+          "text_original": "Heartsteelの紋章がある場合に外すチャンピオン"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "다음으로 현재 의견이 꽤 갈리는 주제인, 상징이 있을 때 누구를 뺄 것인가에 대해 다룬다.",
+          "text_original": "次に、現在かなり意見が分かれている、紋章がある場合に誰を外すのかという話をします。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_25.jpg",
+          "caption_ko": "HEARTSTEEL 상징 보유 시 이즈리얼 제외 근거"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "상징 기준으로만 보면 통계를 봐도 실전을 해 봐도 보석 연꽃이 없는 한 빼야 할 챔피언은 이즈리얼이다.",
+          "text_original": "紋章だけに絞って話すと、統計を調べても実際にプレイしてみても、ジュエルロータスがない限り、外すのはエズリアルです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 챔피언은 정말 답이 없고 순전히 특성 셔틀에 불과하다.",
+          "text_original": "このチャンピオンは本当にどうしようもありません。完全に特性を発動させるためだけの存在です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이즈리얼이 제공하는 치명타 확률 역시 이미 무한의 대검을 낀 아펠리오스만 혜택을 받는다.",
+          "text_original": "エズリアルが提供するクリティカル率も、その恩恵を受けられるのはもともとインフィニティエッジを持っているアフェリオスだけです。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_26.jpg",
+          "caption_ko": "알룬 유지 시 팀 주문력 및 유틸리티 이점"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "반면 알룬이 제공하는 주문력은 팀 전체가 혜택을 받는다.",
+          "text_original": "一方、アルーンが提供する魔力はチーム全体が恩恵を受けられます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "앞라인의 단단함을 높여 주고 아펠리오스의 스킬에도 소폭 보정이 붙는다.",
+          "text_original": "前衛の硬さを高められますし、アフェリオスのスキルにもわずかながら補正がかかります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "게다가 알룬은 남는 주문력 아이템을 활용할 수 있다.",
+          "text_original": "さらに、アルーンは余ったAPアイテムを活用できます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "유틸리티 아이템을 줘서 효과를 넓게 뿌릴 수도 있다.",
+          "text_original": "ユーティリティアイテムを持たせることもでき、効果を広範囲に行き渡らせられます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "HEARTSTEEL(7)로 1등한 전적을 검색해 보면 알룬을 쓰지 않은 판은 단 하나도 없다.",
+          "text_original": "Heartsteel（7）で1位を取った戦績を検索してみると、アルーンを採用していないものは1つもありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "매니저(2)는 좋은 특성이지만 상대에 맞춰 배치를 조정해야 한다면 매니저 칸을 굳이 안 써도 괜찮다.",
+          "text_original": "マネージャー（2）は優秀な特性ですが、相手に合わせて配置を調整する必要がある場合はマネージャーのマスを使わなくても構いません。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "배치 주의사항",
+          "text_original": "配置の注意点"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_27.jpg",
+          "caption_ko": "후반 배치 주의점 (오로라·알리스타·전사 대응)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "배치는 전사 챔피언에게 파고들리지만 않는다면 나머지는 오로라와 알리스타만 주의하면 된다.",
+          "text_original": "配置については、ファイターに入り込まれさえしなければ、あとはオーロラとアリスターに注意するだけでいいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "필요하다면 매니저 칸을 포기하고 생존을 우선해도 무방하다.",
+          "text_original": "必要であればマネージャーのマスを使わず、生存を優先しても構いません。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "heading",
+          "text_ko": "조합의 고점과 10레벨 필드",
+          "text_original": "構成の上限とレベル10での盤面"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "일반적으로 9레벨 리롤로 필드 전체를 2성으로 채우는 것이 이 조합의 최종 도달점이다.",
+          "text_original": "一般的には、レベル9でリロールして盤面がすべて★2になったところが、この構成の最終到達点です。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "자원이 아주 풍부한 게임이라면 애초에 아펠리오스를 선택하지 않기 때문이다.",
+          "text_original": "というのも、リソースが非常に豊富な試合ではアフェリオスをプレイするという選択をしないからです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 조합은 본질적으로 원캐리 조합이라 활용할 수 있는 아이템 폭에 한계가 있다.",
+          "text_original": "この構成は本質的にキャリーが1人の構成なので、活用できるアイテムには限りがあります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "주문력 아이템은 알룬에게 줄 수 있지만 알룬을 위해 특성을 따로 켜지는 않는다.",
+          "text_original": "APアイテムはアルーンに持たせられますが、アルーンのために特性を発動させることはありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "필요할 때는 2성 알룬을 팔고 1성으로 교체해 골드를 확보하기까지 한다.",
+          "text_original": "必要なときには、★2アルーンを売却して★1に入れ替え、ゴールドに換えることさえあります。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "전사 아이템은 요네에게 줄 수 있지만 요네 역시 그리 뛰어난 캐리는 아니다.",
+          "text_original": "ファイターアイテムはヨネに持たせられますが、ヨネもそれほど優秀なキャリーではありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "스미치를 잠금 해제하려 들면 이번엔 운영과 조작이 지나치게 복잡해진다.",
+          "text_original": "スミーチを解除しようとすると、今度は操作が複雑すぎます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이 조합은 내부 특성과 딱 맞아떨어지는 준수한 서브 캐리를 추가하기가 매우 어렵다.",
+          "text_original": "この構成では、構成内の特性としっかり噛み合うまともなサブキャリーを追加するのが非常に難しいです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "자원이 충분히 많은 게임에서는 보통 더 나은 조합 선택지가 존재한다.",
+          "text_original": "リソースが十分に多い試合では、通常、もっと良い構成の選択肢があります。"
+        },
+        {
+          "type": "image",
+          "image_path": "images/notion_hs_aphelios_28.jpg",
+          "caption_ko": "10레벨 고점 필드 (라칸·안무가 또는 소나 추가)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "어떻게든 더 위를 노려 필드를 업그레이드하고 싶다면 라칸을 잠금 해제하고 가렌이나 니달리를 넣어 안무가를 활성화한다.",
+          "text_original": "どうしてもさらに上を目指して盤面を改善するのであれば、ラカンを解除し、ガレンかニダリーを採用してコレオグラファーを発動させます。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "또는 콜라보 효과를 받았다면 10레벨을 찍고 소나를 추가한다.",
+          "text_original": "あるいは、コラボの恩恵を受けていたのであれば、レベル10に上げてソナを追加します。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "하지만 여기까지 도달하는 경우는 그리 흔치 않다.",
+          "text_original": "しかし、ここまでいけることはなかなかありません。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "게다가 8레벨과 9레벨 모두에서 리롤해야 하는 이 조합이 10레벨에 닿을 때쯤이면, 처음부터 95 조합을 노린 상대는 이미 훨씬 먼저 10레벨 필드를 완성해 두었을 것이다.",
+          "text_original": "しかも、レベル8とレベル9の両方でリロールする必要があるこの構成でレベル10に上げられる頃には、最初から95構成に決め打ちしていた相手は間違いなくこちらよりも早くレベル10に到達し、盤面を完成させています。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "따라서 이 조합의 강함은 단 한두 판의 결과만으로는 판단하기 어려운 경우가 많다.",
+          "text_original": "ですから、この構成の強さは、たった1、2試合の結果だけでは判断できないことが多いです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "적절한 각에서 이 조합을 선택했는지, 그리고 판단이 필요한 매 분기점에서 올바른 선택을 했는지.",
+          "text_original": "適切な状況でその構成をプレイできたかどうか、そして判断を求められる各段階で正しい選択ができたかどうか。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "바로 이것이 최종 등수를 가르는 근본적인 요소다.",
+          "text_original": "これこそが、最終順位を左右する根本的な要素です。"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "이번 공략 내용은 여기까지다.",
+          "text_original": "それでは、今回の内容はここまでです。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "윈딩샤오원러우를 팔로우하고 TFT의 다양한 운영 사고방식을 체계적으로 익혀 보자.",
+          "text_original": "云顶小温柔をフォローして、TFTのさまざまな考え方を体系的に学んでいきましょう。"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "그럼 다음 영상에서 다시 만나자.",
+          "text_original": "また次回お会いしましょう。"
+        }
+      ],
+      "author_replies": [],
+      "metrics": {
+        "likes": 111,
+        "reposts": 2,
+        "replies": 0,
+        "quotes": 1,
+        "bookmarks": 111
+      },
+      "language_original": "ja",
+      "set": "TFTSet19",
+      "guide_block_count": 212
+    },
+    {
+      "id": "comtftcom-2135337248941822201",
+      "source_handle": "comtftcom",
+      "source_name": "ComTFT",
+      "source_type": "deck_card",
+      "title_ko": "3 재즈 자야 & 유미 (19.2b)",
+      "title_original": "🪶 XAYAH COMP GUIDE | 19.2b",
+      "patch": "19.2b",
+      "posted_at": "2026-12-22T20:30:47+09:00",
+      "x_url": "https://x.com/comtftcom/status/2135337248941822201",
+      "external_links": [],
+      "summary_ko": "19.2b 기준 '3 재즈 자야 & 유미' 8레벨 리롤 조합(총 비용 105, 하이브리드 피해). 일라오이·루시안·갈리오·오공·자야·요네·유미·렐·스미치로 1 비트의 대가·3 재즈·2 앙코르·2 프론트맨·2 고풍·2 스타 제조기·2 일류 비트·2 학살자·1 HEARTSTEEL·1 R&B를 맞춘다. 초반 자야나 4 고풍 없이도 재즈 기반으로 자야와 유미를 투캐리로 굴리며, 오공(자야 출전 중 아군 피해량 25,000)과 스미치(9레벨 이상 고유 특성 제외 9특성 활성화)를 잠금 해제한다. 팀 코드는 일라오이, 루시안, 갈리오, 오공, 자야, 요네, 유미, 렐, 스미치로 해석된다. 작성자 투표(진행 중, 201표)에서는 A티어가 34.8%로 1위, B티어가 30.3%로 2위다.",
+      "body_ko": "🪶 자야 조합 가이드 | 19.2b\n\n초반 자야가 안 나왔나요? 4 고풍이 없나요? 문제없습니다.\n재즈가 자야를 굴리는 완전히 새로운 길을 열어 줍니다. 🎷\n\n#TFT",
+      "body_original": "🪶 XAYAH COMP GUIDE | 19.2b\n\nNo early Xayah? No 4 Gu Feng? No problem.\nJazz opens up a whole new way to play her. 🎷\n\n#TFT https://t.co/rWFiMLzZ6V",
+      "team_code": "0240541540043b43c43e44142242a000TFTSet19",
+      "team_code_units_ko": [
+        "일라오이",
+        "루시안",
+        "갈리오",
+        "오공",
+        "자야",
+        "요네",
+        "유미",
+        "렐",
+        "스미치"
+      ],
+      "champions_ko": [
+        "일라오이",
+        "루시안",
+        "갈리오",
+        "오공",
+        "자야",
+        "요네",
+        "유미",
+        "렐",
+        "스미치"
+      ],
+      "traits_ko": [
+        "비트의 대가",
+        "재즈",
+        "앙코르",
+        "프론트맨",
+        "고풍",
+        "스타 제조기",
+        "일류 비트",
+        "학살자",
+        "HEARTSTEEL",
+        "R&B"
+      ],
+      "poll": {
+        "question_ko": "재즈 자야는 몇 티어인가요?",
+        "question_original": "What tier is Jazz Xayah?",
+        "status": "open",
+        "closes_at": "2026-12-23T20:31:00+09:00",
+        "total_votes": 201,
+        "leading_option": "💪 A티어",
+        "leading_tier": "A",
+        "reply_id": "2135337524658606144",
+        "reply_url": "https://x.com/comtftcom/status/2135337524658606144",
+        "options": [
+          {
+            "label": "🔥 S티어",
+            "label_original": "🔥 S Tier",
+            "votes": 23,
+            "pct": 11.4
+          },
+          {
+            "label": "💪 A티어",
+            "label_original": "💪 A Tier",
+            "votes": 70,
+            "pct": 34.8
+          },
+          {
+            "label": "👌 B티어",
+            "label_original": "👌 B Tier",
+            "votes": 61,
+            "pct": 30.3
+          },
+          {
+            "label": "💀 C티어 이하",
+            "label_original": "💀 C Tier or below",
+            "votes": 47,
+            "pct": 23.4
+          }
+        ]
+      },
+      "tier": "A",
+      "images": [
+        {
+          "path": "images/x_comtftcom_2135337248941822201_1_HaI9WyHWEAAebm3.jpg",
+          "caption_ko": "표지: 3 재즈 자야 & 유미 (19.2b, 8레벨 리롤)",
+          "original_url": "https://pbs.twimg.com/media/HaI9WyHWEAAebm3.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2135337248941822201_2_HaI9WyEXUAA9r2j.jpg",
+          "caption_ko": "최종 배치와 추천 증강: 총 비용 105, 하이브리드 피해 / 실버 판도라의 아이템·치트 코드·불완전한 초월 / 골드 구원의 영혼·돈독·시간 건너뛰기 / 프리즘 파묻힌 보물 III·미친 과학·투자+",
+          "original_url": "https://pbs.twimg.com/media/HaI9WyEXUAA9r2j.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2135337248941822201_3_HaI9WyIWMAAsASE.jpg",
+          "caption_ko": "레벨별 조합과 잠금 해제 조건: 8레벨(공통 7기물 + 바드 메인 또는 렐/잔나 대체), 9레벨(공통 7기물 + 렐·스미치 메인 또는 라칸·렐 / 잔나·라칸 대체) / 오공(자야 출전 상태에서 아군 피해량 25,000 달성), 스미치(고유 특성 제외 9개 이상 특성 활성화, 9레벨 이상)",
+          "original_url": "https://pbs.twimg.com/media/HaI9WyIWMAAsASE.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2135337248941822201_4_HaI9WyLXAAAMkFK.jpg",
+          "caption_ko": "추천 아이템과 조합 아이템 수량: 자야(쇼진의 창·무한의 대검·최후의 속삭임 / 유동 타격대의 철퇴·푸른 파수꾼), 유미(모렐로노미콘·공허의 지팡이·쇼진의 창 / 유동 보석 건틀릿), 오공·렐(정령의 형상·가고일 돌갑옷·워모그의 갑옷 / 유동 덤불 조끼·크라운가드)",
+          "original_url": "https://pbs.twimg.com/media/HaI9WyLXAAAMkFK.jpg"
+        }
+      ],
+      "guide_sections_ko": [],
+      "author_replies": [
+        {
+          "id": "2135338268866593260",
+          "url": "https://x.com/comtftcom/status/2135338268866593260",
+          "posted_at": "2026-12-22T20:34:50+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_self_reply",
+          "text_ko": "📋 팀 코드(Team Code):\n\n0240541540043b43c43e44142242a000TFTSet19\n(해석: 일라오이, 루시안, 갈리오, 오공, 자야, 요네, 유미, 렐, 스미치)",
+          "text_original": "📋 Team Code:\n\n0240541540043b43c43e44142242a000TFTSet19"
+        },
+        {
+          "id": "2135426543237185830",
+          "url": "https://x.com/comtftcom/status/2135426543237185830",
+          "posted_at": "2026-12-23T02:25:36+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "@Saul__Goode 붙기만 하면 바로 우승이죠 😏",
+          "text_original": "@Saul__Goode If you hit, you win 😏",
+          "reply_to_handle": "Saul__Goode",
+          "reply_to_url": "https://x.com/Saul__Goode/status/2135421305507955000",
+          "reply_to_text_original": "@comtftcom me begging the RNG gods for a random Xayah in Stage 3 shop",
+          "reply_to_text_ko": "@comtftcom 3스테이지 상점에서 자야 한 장만 제발 떠 달라고 운의 신께 비는 중"
+        },
+        {
+          "id": "2135439505897521539",
+          "url": "https://x.com/comtftcom/status/2135439505897521539",
+          "posted_at": "2026-12-23T03:17:07+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "@Saul__Goode 운의 신이 배신했군요 😭",
+          "text_original": "@Saul__Goode The RNG gods failed you 😭",
+          "reply_to_handle": "Saul__Goode",
+          "reply_to_url": "https://x.com/Saul__Goode/status/2135432025683460131",
+          "reply_to_text_original": "@comtftcom just got 7th because Xayah didn't show up until 4-3, no one else was playing Gu Feng",
+          "reply_to_text_ko": "@comtftcom 고풍 가는 사람도 아무도 없었는데 4-3까지 자야가 안 나와서 방금 7등 했어요"
+        }
+      ],
+      "metrics": {
+        "likes": 342,
+        "reposts": 17,
+        "replies": 3,
+        "quotes": 1,
+        "bookmarks": 225
+      },
+      "language_original": "en",
+      "set": "TFTSet19"
+    },
     {
       "id": "comtftcom-2135059013825896651",
       "source_handle": "comtftcom",
@@ -53,7 +3553,7 @@
       "posted_at": "2026-12-22T02:05:11+09:00",
       "x_url": "https://x.com/comtftcom/status/2135059013825896651",
       "external_links": [],
-      "summary_ko": "일류 비트 특성의 데시벨(dB) 구간별 체력·공격력·주문력·골드 확률 상승량(점감 포함)을 정리한 정보 카드. 1~2 dB 구간 효율이 가장 높고(체력 1.8%, 공격력 3.5%, 주문력 3.2%, 골드 확률 3%), 구간이 올라갈수록 데시벨당 상승량이 줄어들며 10 dB 최대치는 체력 16%, 공격력 28%, 주문력 26%, 골드 확률 24.2%다. 작성자 투표(진행 중, 83표)에서는 '균형 분배'가 41.0%로 가장 많았다.",
+      "summary_ko": "일류 비트 특성의 데시벨(dB) 구간별 체력·공격력·주문력·골드 확률 상승량(점감 포함)을 정리한 정보 카드. 1~2 dB 구간 효율이 가장 높고(체력 1.8%, 공격력 3.5%, 주문력 3.2%, 골드 확률 3%), 구간이 올라갈수록 데시벨당 상승량이 줄어들며 10 dB 최대치는 체력 16%, 공격력 28%, 주문력 26%, 골드 확률 24.2%다. 작성자 투표(207표, 마감)에서는 '균형 분배'가 44.0%로 가장 많았다.",
       "body_ko": "🎧 일류 비트 분석\n\n모든 데시벨(dB)의 가치가 똑같지는 않아요!\n최대 효율을 내려면 데시벨을 어떻게 분배해야 할까요? 👀\n\n#TFT",
       "body_original": "🎧 ILLBEATS BREAKDOWN\n\nNot every dB is worth the same!\nHow do you distribute your dB for maximum value? 👀\n\n#TFT https://t.co/JIN6kGpp76",
       "team_code": null,
@@ -65,9 +3565,9 @@
       "poll": {
         "question_ko": "데시벨(dB)을 어떻게 분배하시나요?",
         "question_original": "How do you allocate your dB?",
-        "status": "open",
+        "status": "closed",
         "closes_at": "2026-12-23T02:05:00+09:00",
-        "total_votes": 83,
+        "total_votes": 207,
         "leading_option": "⚖️ 균형 분배",
         "leading_tier": null,
         "reply_id": "2135059144667459755",
@@ -76,26 +3576,26 @@
           {
             "label": "🎯 한 능력치에 몰빵",
             "label_original": "🎯 Max out one stat",
-            "votes": 22,
-            "pct": 26.5
+            "votes": 62,
+            "pct": 30.0
           },
           {
             "label": "⚖️ 균형 분배",
             "label_original": "⚖️ Balanced distribution",
-            "votes": 34,
-            "pct": 41.0
+            "votes": 91,
+            "pct": 44.0
           },
           {
             "label": "🪙 골드 우선",
             "label_original": "🪙 Gold first",
-            "votes": 17,
-            "pct": 20.5
+            "votes": 41,
+            "pct": 19.8
           },
           {
             "label": "🔄 조합에 따라 다름",
             "label_original": "🔄 Depends on the comp",
-            "votes": 10,
-            "pct": 12.0
+            "votes": 13,
+            "pct": 6.3
           }
         ]
       },
