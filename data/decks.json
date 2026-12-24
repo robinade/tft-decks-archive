@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:40:05+09:00",
+  "updated_at": "2026-12-24T10:26:00+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -24,16 +24,16 @@
       "content": "해외 고수 해설 영상을 일본어로 번역한 노션 공략(본문 전체 + 이미지)"
     }
   ],
-  "total_decks": 34,
+  "total_decks": 35,
   "counts": {
-    "entries": 34,
-    "deck_cards": 18,
+    "entries": 35,
+    "deck_cards": 19,
     "patch_notes": 6,
     "notion_guides": 10,
-    "polls": 22,
-    "team_codes": 9,
-    "images": 248,
-    "author_replies": 42
+    "polls": 23,
+    "team_codes": 10,
+    "images": 252,
+    "author_replies": 44
   },
   "terminology": "챔피언·특성·아이템·증강 이름은 data/glossary.json(라이엇 세트 19 클라이언트 데이터 기준 공식 한국어)을 따른다. \"팀 코드(Team Code)\"는 공식 한국어 UI 표기를 확인하지 못해 영문을 병기한다.",
   "notes": [
@@ -42,6 +42,139 @@
     "이미지는 저장소 기준 상대 경로(images/...)다."
   ],
   "decks": [
+    {
+      "id": "comtftcom-2135816391278178617",
+      "source_handle": "comtftcom",
+      "source_name": "ComTFT",
+      "source_type": "deck_card",
+      "title_ko": "5 True Damage 세나 (19.2b)",
+      "title_original": "🔫 SENNA COMP GUIDE | 19.2b",
+      "patch": "19.2b",
+      "posted_at": "2026-12-24T04:14:43+09:00",
+      "x_url": "https://x.com/comtftcom/status/2135816391278178617",
+      "external_links": [],
+      "summary_ko": "19.2b 기준 '5 True Damage 세나' 3단계 리롤 조합(총 비용 135, 물리 피해). 케넨·아무무·에코·세나·자야·야스오·요네·아칼리로 1 이모코어·5 True Damage·2 스타 제조기·2 학살자·1 HEARTSTEEL을 맞춘다. B.F. 대검이 많이 나올 때 세나를 메인 캐리로, 야스오를 보조 캐리로 쓰고 아무무·에코 3성 앞라인을 세운다. 야스오(7레벨 이상 True Damage 또는 학살자 챔피언 고유 성급 합계 6)와 True Damage 아칼리(K/DA 아칼리 미해제 상태에서 True Damage 반짝임 320 획득)를 잠금 해제한다. 작성자는 9레벨에 잔나를 넣기 위해 미스 포츈 대신 자야를 쓰지만 미스 포츈도 좋은 선택이라고 덧붙였다. 팀 코드는 케넨, 아무무, 에코, 세나, 자야, 야스오, 요네, 아칼리로 해석된다. 작성자 투표(진행 중, 32표)에서는 B티어가 37.5%로 1위, A티어가 34.4%로 2위다.",
+      "body_ko": "🔫 세나 조합 가이드 | 19.2b\n\nB.F. 대검이 너무 많이 나왔나요? 세나가 최고의 선택입니다!\n세나가 1등까지 캐리해 줄 수 있을까요? 👀\n\n#TFT",
+      "body_original": "🔫 SENNA COMP GUIDE | 19.2b\n\nToo many B.F ? Senna is your best bet!\nCan she carry you to a first place? 👀\n\n#TFT https://t.co/m2r2uS2UsU",
+      "team_code": "0240f3ef3fc42643c43d43e3ea000000TFTSet19",
+      "team_code_units_ko": [
+        "케넨",
+        "아무무",
+        "에코",
+        "세나",
+        "자야",
+        "야스오",
+        "요네",
+        "아칼리"
+      ],
+      "champions_ko": [
+        "케넨",
+        "아무무",
+        "에코",
+        "세나",
+        "자야",
+        "야스오",
+        "요네",
+        "아칼리"
+      ],
+      "traits_ko": [
+        "이모코어",
+        "True Damage",
+        "스타 제조기",
+        "학살자",
+        "HEARTSTEEL"
+      ],
+      "poll": {
+        "question_ko": "세나는 몇 티어인가요? 👀",
+        "question_original": "What tier is Senna? 👀",
+        "status": "open",
+        "closes_at": "2026-12-25T04:15:00+09:00",
+        "total_votes": 32,
+        "leading_option": "🤔 B티어",
+        "leading_tier": "B",
+        "reply_id": "2135816561407746490",
+        "reply_url": "https://x.com/comtftcom/status/2135816561407746490",
+        "options": [
+          {
+            "label": "🔥 S티어",
+            "label_original": "🔥 S Tier",
+            "votes": 3,
+            "pct": 9.4
+          },
+          {
+            "label": "💪 A티어",
+            "label_original": "💪 A Tier",
+            "votes": 11,
+            "pct": 34.4
+          },
+          {
+            "label": "🤔 B티어",
+            "label_original": "🤔 B Tier",
+            "votes": 12,
+            "pct": 37.5
+          },
+          {
+            "label": "💀 C티어 이하",
+            "label_original": "💀 C Tier or below",
+            "votes": 6,
+            "pct": 18.8
+          }
+        ]
+      },
+      "tier": "B",
+      "images": [
+        {
+          "path": "images/x_comtftcom_2135816391278178617_1_HaPxUHXW4AEyH6a.jpg",
+          "caption_ko": "표지: 5 True Damage 세나 (19.2b, 3단계 리롤)",
+          "original_url": "https://pbs.twimg.com/media/HaPxUHXW4AEyH6a.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2135816391278178617_2_HaPxUHbWYAArlEh.jpg",
+          "caption_ko": "최종 배치와 추천 증강: 총 비용 135, 물리 피해 / 실버 끈끈한 우정·길을 내라·검 제작자 / 골드 고독한 방패·계산된 패배·검 제작자 II / 프리즘 고통을 열정으로·넘치는 대검·프리즘 티켓",
+          "original_url": "https://pbs.twimg.com/media/HaPxUHbWYAArlEh.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2135816391278178617_3_HaPxUHYXwAAAmPu.jpg",
+          "caption_ko": "레벨별 조합과 잠금 해제 조건: 7레벨(공통 5기물 + 자야·요네 메인 또는 키아나·요네 / 키아나·자야 대체), 8레벨(공통 6기물 + 케넨·자야 메인 또는 미스 포츈·키아나 / 케넨·미스 포츈 대체) / 야스오(7레벨 이상 True Damage 또는 학살자 챔피언 고유 성급 합계 6), True Damage 아칼리(K/DA 아칼리 미해제 상태에서 True Damage 반짝임 320 획득)",
+          "original_url": "https://pbs.twimg.com/media/HaPxUHYXwAAAmPu.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2135816391278178617_4_HaPxUHZX0AAYeyq.jpg",
+          "caption_ko": "추천 아이템과 조합 아이템 수량: 세나(쇼진의 창 2개·무한의 대검 / 유동 최후의 속삭임·푸른 파수꾼), 야스오(피바라기·스테락의 도전·거인의 결의 / 유동 무한의 대검·정의의 손길·밤의 끝자락), 아무무(가고일 돌갑옷·정령의 형상·크라운가드 / 유동 워모그의 갑옷), 에코(가고일 돌갑옷·크라운가드·저녁갑주 / 유동 정령의 형상·워모그의 갑옷)",
+          "original_url": "https://pbs.twimg.com/media/HaPxUHZX0AAYeyq.jpg"
+        }
+      ],
+      "guide_sections_ko": [],
+      "author_replies": [
+        {
+          "id": "2135826056426971370",
+          "url": "https://x.com/comtftcom/status/2135826056426971370",
+          "posted_at": "2026-12-24T04:53:08+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_self_reply",
+          "text_ko": "📋 팀 코드(Team Code):\n\n0240f3ef3fc42643c43d43e3ea000000TFTSet19\n(해석: 케넨, 아무무, 에코, 세나, 자야, 야스오, 요네, 아칼리)",
+          "text_original": "📋 Team Code:\n\n0240f3ef3fc42643c43d43e3ea000000TFTSet19"
+        },
+        {
+          "id": "2135826956839190691",
+          "url": "https://x.com/comtftcom/status/2135826956839190691",
+          "posted_at": "2026-12-24T04:56:42+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_self_reply",
+          "text_ko": "+ 9레벨에 잔나를 넣기 위해 미스 포츈 대신 자야를 쓰지만, 미스 포츈도 충분히 좋은 선택이에요!",
+          "text_original": "+ Xayah is used over Miss Fortune to fit Janna in at level 9, but MF is also a solid option!"
+        }
+      ],
+      "metrics": {
+        "likes": 106,
+        "reposts": 7,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 43
+      },
+      "language_original": "en",
+      "set": "TFTSet19"
+    },
     {
       "id": "scilla_tftft-2135508617331954027",
       "source_handle": "scilla_tftft",
@@ -3396,7 +3529,7 @@
       "posted_at": "2026-12-22T20:30:47+09:00",
       "x_url": "https://x.com/comtftcom/status/2135337248941822201",
       "external_links": [],
-      "summary_ko": "19.2b 기준 '3 재즈 자야 & 유미' 8레벨 리롤 조합(총 비용 105, 하이브리드 피해). 일라오이·루시안·갈리오·오공·자야·요네·유미·렐·스미치로 1 비트의 대가·3 재즈·2 앙코르·2 프론트맨·2 고풍·2 스타 제조기·2 일류 비트·2 학살자·1 HEARTSTEEL·1 R&B를 맞춘다. 초반 자야나 4 고풍 없이도 재즈 기반으로 자야와 유미를 투캐리로 굴리며, 오공(자야 출전 중 아군 피해량 25,000)과 스미치(9레벨 이상 고유 특성 제외 9특성 활성화)를 잠금 해제한다. 팀 코드는 일라오이, 루시안, 갈리오, 오공, 자야, 요네, 유미, 렐, 스미치로 해석된다. 작성자 투표(진행 중, 201표)에서는 A티어가 34.8%로 1위, B티어가 30.3%로 2위다.",
+      "summary_ko": "19.2b 기준 '3 재즈 자야 & 유미' 8레벨 리롤 조합(총 비용 105, 하이브리드 피해). 일라오이·루시안·갈리오·오공·자야·요네·유미·렐·스미치로 1 비트의 대가·3 재즈·2 앙코르·2 프론트맨·2 고풍·2 스타 제조기·2 일류 비트·2 학살자·1 HEARTSTEEL·1 R&B를 맞춘다. 초반 자야나 4 고풍 없이도 재즈 기반으로 자야와 유미를 투캐리로 굴리며, 오공(자야 출전 중 아군 피해량 25,000)과 스미치(9레벨 이상 고유 특성 제외 9특성 활성화)를 잠금 해제한다. 팀 코드는 일라오이, 루시안, 갈리오, 오공, 자야, 요네, 유미, 렐, 스미치로 해석된다. 작성자 투표(마감, 270표)에서는 A티어가 34.1%로 1위, B티어가 30.7%로 2위다.",
       "body_ko": "🪶 자야 조합 가이드 | 19.2b\n\n초반 자야가 안 나왔나요? 4 고풍이 없나요? 문제없습니다.\n재즈가 자야를 굴리는 완전히 새로운 길을 열어 줍니다. 🎷\n\n#TFT",
       "body_original": "🪶 XAYAH COMP GUIDE | 19.2b\n\nNo early Xayah? No 4 Gu Feng? No problem.\nJazz opens up a whole new way to play her. 🎷\n\n#TFT https://t.co/rWFiMLzZ6V",
       "team_code": "0240541540043b43c43e44142242a000TFTSet19",
@@ -3437,9 +3570,9 @@
       "poll": {
         "question_ko": "재즈 자야는 몇 티어인가요?",
         "question_original": "What tier is Jazz Xayah?",
-        "status": "open",
+        "status": "closed",
         "closes_at": "2026-12-23T20:31:00+09:00",
-        "total_votes": 201,
+        "total_votes": 270,
         "leading_option": "💪 A티어",
         "leading_tier": "A",
         "reply_id": "2135337524658606144",
@@ -3448,26 +3581,26 @@
           {
             "label": "🔥 S티어",
             "label_original": "🔥 S Tier",
-            "votes": 23,
-            "pct": 11.4
+            "votes": 32,
+            "pct": 11.9
           },
           {
             "label": "💪 A티어",
             "label_original": "💪 A Tier",
-            "votes": 70,
-            "pct": 34.8
+            "votes": 92,
+            "pct": 34.1
           },
           {
             "label": "👌 B티어",
             "label_original": "👌 B Tier",
-            "votes": 61,
-            "pct": 30.3
+            "votes": 83,
+            "pct": 30.7
           },
           {
             "label": "💀 C티어 이하",
             "label_original": "💀 C Tier or below",
-            "votes": 47,
-            "pct": 23.4
+            "votes": 63,
+            "pct": 23.3
           }
         ]
       },
@@ -3533,11 +3666,11 @@
         }
       ],
       "metrics": {
-        "likes": 342,
-        "reposts": 17,
+        "likes": 452,
+        "reposts": 20,
         "replies": 3,
-        "quotes": 1,
-        "bookmarks": 225
+        "quotes": 2,
+        "bookmarks": 296
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -3577,13 +3710,13 @@
             "label": "🎯 한 능력치에 몰빵",
             "label_original": "🎯 Max out one stat",
             "votes": 62,
-            "pct": 30.0
+            "pct": 30
           },
           {
             "label": "⚖️ 균형 분배",
             "label_original": "⚖️ Balanced distribution",
             "votes": 91,
-            "pct": 44.0
+            "pct": 44
           },
           {
             "label": "🪙 골드 우선",
@@ -8962,25 +9095,25 @@
             "label": "🔥 S티어",
             "label_original": "🔥 S Tier",
             "votes": 13,
-            "pct": 31.0
+            "pct": 31
           },
           {
             "label": "💪 A티어",
             "label_original": "💪 A Tier",
             "votes": 21,
-            "pct": 50.0
+            "pct": 50
           },
           {
             "label": "🤔 B티어",
             "label_original": "🤔 B Tier",
             "votes": 8,
-            "pct": 19.0
+            "pct": 19
           },
           {
             "label": "💀 C티어 이하",
             "label_original": "💀 C Tier or below",
             "votes": 0,
-            "pct": 0.0
+            "pct": 0
           }
         ]
       },
@@ -9103,7 +9236,7 @@
             "label": "🤔 B티어",
             "label_original": "🤔 B Tier",
             "votes": 9,
-            "pct": 17.0
+            "pct": 17
           },
           {
             "label": "📉 C티어 이하",
@@ -9207,25 +9340,25 @@
             "label": "🔥 S티어",
             "label_original": "🔥 S Tier",
             "votes": 24,
-            "pct": 60.0
+            "pct": 60
           },
           {
             "label": "💪 A티어",
             "label_original": "💪 A Tier",
             "votes": 10,
-            "pct": 25.0
+            "pct": 25
           },
           {
             "label": "🤔 B티어",
             "label_original": "🤔 B Tier",
             "votes": 2,
-            "pct": 5.0
+            "pct": 5
           },
           {
             "label": "💀 C티어 이하",
             "label_original": "💀 C Tier or below",
             "votes": 4,
-            "pct": 10.0
+            "pct": 10
           }
         ]
       },
@@ -9297,7 +9430,7 @@
             "label": "🔥 좋은 패치",
             "label_original": "🔥 Great patch",
             "votes": 14,
-            "pct": 23.0
+            "pct": 23
           },
           {
             "label": "😐 괜찮다",
@@ -9869,25 +10002,25 @@
             "label": "🔥 S티어",
             "label_original": "🔥 S Tier",
             "votes": 5,
-            "pct": 25.0
+            "pct": 25
           },
           {
             "label": "💪 A티어",
             "label_original": "💪 A Tier",
             "votes": 11,
-            "pct": 55.0
+            "pct": 55
           },
           {
             "label": "👍 B티어",
             "label_original": "👍 B Tier",
             "votes": 2,
-            "pct": 10.0
+            "pct": 10
           },
           {
             "label": "💀 C티어 이하",
             "label_original": "💀 C Tier or below",
             "votes": 2,
-            "pct": 10.0
+            "pct": 10
           }
         ]
       },
@@ -10009,7 +10142,7 @@
             "label": "💀 C티어 이하",
             "label_original": "💀 C Tier or below",
             "votes": 11,
-            "pct": 20.0
+            "pct": 20
           }
         ]
       },
@@ -10317,7 +10450,7 @@
             "label": "📈 상향이 필요하다",
             "label_original": "📈 Needs a buff",
             "votes": 27,
-            "pct": 29.0
+            "pct": 29
           }
         ]
       },
@@ -10554,7 +10687,7 @@
             "label": "👍 B티어",
             "label_original": "👍 B Tier",
             "votes": 16,
-            "pct": 19.0
+            "pct": 19
           },
           {
             "label": "💀 C티어 이하",
@@ -11149,7 +11282,7 @@
             "label": "거인의 결의",
             "label_original": "Titan's Resolve",
             "votes": 0,
-            "pct": 0.0
+            "pct": 0
           },
           {
             "label": "푸른 파수꾼",
