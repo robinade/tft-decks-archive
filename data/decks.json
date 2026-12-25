@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:26:00+09:00",
+  "updated_at": "2026-12-25T10:26:53+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -53,7 +53,7 @@
       "posted_at": "2026-12-24T04:14:43+09:00",
       "x_url": "https://x.com/comtftcom/status/2135816391278178617",
       "external_links": [],
-      "summary_ko": "19.2b 기준 '5 True Damage 세나' 3단계 리롤 조합(총 비용 135, 물리 피해). 케넨·아무무·에코·세나·자야·야스오·요네·아칼리로 1 이모코어·5 True Damage·2 스타 제조기·2 학살자·1 HEARTSTEEL을 맞춘다. B.F. 대검이 많이 나올 때 세나를 메인 캐리로, 야스오를 보조 캐리로 쓰고 아무무·에코 3성 앞라인을 세운다. 야스오(7레벨 이상 True Damage 또는 학살자 챔피언 고유 성급 합계 6)와 True Damage 아칼리(K/DA 아칼리 미해제 상태에서 True Damage 반짝임 320 획득)를 잠금 해제한다. 작성자는 9레벨에 잔나를 넣기 위해 미스 포츈 대신 자야를 쓰지만 미스 포츈도 좋은 선택이라고 덧붙였다. 팀 코드는 케넨, 아무무, 에코, 세나, 자야, 야스오, 요네, 아칼리로 해석된다. 작성자 투표(진행 중, 32표)에서는 B티어가 37.5%로 1위, A티어가 34.4%로 2위다.",
+      "summary_ko": "19.2b 기준 '5 True Damage 세나' 3단계 리롤 조합(총 비용 135, 물리 피해). 케넨·아무무·에코·세나·자야·야스오·요네·아칼리로 1 이모코어·5 True Damage·2 스타 제조기·2 학살자·1 HEARTSTEEL을 맞춘다. B.F. 대검이 많이 나올 때 세나를 메인 캐리로, 야스오를 보조 캐리로 쓰고 아무무·에코 3성 앞라인을 세운다. 야스오(7레벨 이상 True Damage 또는 학살자 챔피언 고유 성급 합계 6)와 True Damage 아칼리(K/DA 아칼리 미해제 상태에서 True Damage 반짝임 320 획득)를 잠금 해제한다. 작성자는 9레벨에 잔나를 넣기 위해 미스 포츈 대신 자야를 쓰지만 미스 포츈도 좋은 선택이라고 덧붙였다. 팀 코드는 케넨, 아무무, 에코, 세나, 자야, 야스오, 요네, 아칼리로 해석된다. 작성자 투표(마감, 67표)에서는 A티어가 34.3%로 1위, B티어가 26.9%로 2위다.",
       "body_ko": "🔫 세나 조합 가이드 | 19.2b\n\nB.F. 대검이 너무 많이 나왔나요? 세나가 최고의 선택입니다!\n세나가 1등까지 캐리해 줄 수 있을까요? 👀\n\n#TFT",
       "body_original": "🔫 SENNA COMP GUIDE | 19.2b\n\nToo many B.F ? Senna is your best bet!\nCan she carry you to a first place? 👀\n\n#TFT https://t.co/m2r2uS2UsU",
       "team_code": "0240f3ef3fc42643c43d43e3ea000000TFTSet19",
@@ -87,41 +87,41 @@
       "poll": {
         "question_ko": "세나는 몇 티어인가요? 👀",
         "question_original": "What tier is Senna? 👀",
-        "status": "open",
+        "status": "closed",
         "closes_at": "2026-12-25T04:15:00+09:00",
-        "total_votes": 32,
-        "leading_option": "🤔 B티어",
-        "leading_tier": "B",
+        "total_votes": 67,
+        "leading_option": "💪 A티어",
+        "leading_tier": "A",
         "reply_id": "2135816561407746490",
         "reply_url": "https://x.com/comtftcom/status/2135816561407746490",
         "options": [
           {
             "label": "🔥 S티어",
             "label_original": "🔥 S Tier",
-            "votes": 3,
-            "pct": 9.4
+            "votes": 14,
+            "pct": 20.9
           },
           {
             "label": "💪 A티어",
             "label_original": "💪 A Tier",
-            "votes": 11,
-            "pct": 34.4
+            "votes": 23,
+            "pct": 34.3
           },
           {
             "label": "🤔 B티어",
             "label_original": "🤔 B Tier",
-            "votes": 12,
-            "pct": 37.5
+            "votes": 18,
+            "pct": 26.9
           },
           {
             "label": "💀 C티어 이하",
             "label_original": "💀 C Tier or below",
-            "votes": 6,
-            "pct": 18.8
+            "votes": 12,
+            "pct": 17.9
           }
         ]
       },
-      "tier": "B",
+      "tier": "A",
       "images": [
         {
           "path": "images/x_comtftcom_2135816391278178617_1_HaPxUHXW4AEyH6a.jpg",
@@ -166,11 +166,11 @@
         }
       ],
       "metrics": {
-        "likes": 106,
-        "reposts": 7,
+        "likes": 191,
+        "reposts": 9,
         "replies": 3,
         "quotes": 0,
-        "bookmarks": 43
+        "bookmarks": 91
       },
       "language_original": "en",
       "set": "TFTSet19"
