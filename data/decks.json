@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:26:53+09:00",
+  "updated_at": "2026-12-26T10:25:22+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -24,15 +24,15 @@
       "content": "해외 고수 해설 영상을 일본어로 번역한 노션 공략(본문 전체 + 이미지)"
     }
   ],
-  "total_decks": 35,
+  "total_decks": 36,
   "counts": {
-    "entries": 35,
+    "entries": 36,
     "deck_cards": 19,
-    "patch_notes": 6,
+    "patch_notes": 7,
     "notion_guides": 10,
     "polls": 23,
     "team_codes": 10,
-    "images": 252,
+    "images": 253,
     "author_replies": 44
   },
   "terminology": "챔피언·특성·아이템·증강 이름은 data/glossary.json(라이엇 세트 19 클라이언트 데이터 기준 공식 한국어)을 따른다. \"팀 코드(Team Code)\"는 공식 한국어 UI 표기를 확인하지 못해 영문을 병기한다.",
@@ -42,6 +42,62 @@
     "이미지는 저장소 기준 상대 경로(images/...)다."
   ],
   "decks": [
+    {
+      "id": "comtftcom-2136353304577974674",
+      "source_handle": "comtftcom",
+      "source_name": "ComTFT",
+      "source_type": "patch_note",
+      "title_ko": "19.2b 인기 급상승 메타 조합 TOP 5",
+      "title_original": "🔥 TOP 5 TRENDING COMPS | 19.2b",
+      "patch": "19.2b",
+      "posted_at": "2026-12-25T15:48:13+09:00",
+      "x_url": "https://x.com/comtftcom/status/2136353304577974674",
+      "external_links": [],
+      "summary_ko": "19.2b 패치 기준 현재 메타에서 가장 주목받는 인기 조합 5선 요약 카드. 1) 4 전쟁기계 베인 & 그레이브즈, 2) 4 무법자 키아나 & 이블린, 3) 4 클래식 진 & 쓰레쉬, 4) 3 신속타격대 케일 & 로크, 5) 4 일류 비트 드레이븐 & 카이사의 핵심 배치 기물과 추천 아이템 구성을 한눈에 정리했다.",
+      "body_ko": "🔥 인기 급상승 조합 TOP 5 | 19.2b\n\n현재 TFT 메타에서 주목받고 있는 조합 5가지를 정리했습니다!\n지금 어떤 조합을 플레이하고 계신가요? 👀\n\n#TFT",
+      "body_original": "🔥 TOP 5 TRENDING COMPS | 19.2b\n\nHere's what's trending in the current TFT meta!\nWhich comp are you playing right now? 👀\n\n#TFT https://t.co/BnOdCbutgP",
+      "team_code": null,
+      "team_code_units_ko": [],
+      "champions_ko": [
+        "베인",
+        "그레이브즈",
+        "키아나",
+        "이블린",
+        "진",
+        "쓰레쉬",
+        "케일",
+        "로크",
+        "드레이븐",
+        "카이사"
+      ],
+      "traits_ko": [
+        "전쟁기계",
+        "무법자",
+        "클래식",
+        "신속타격대",
+        "일류 비트"
+      ],
+      "poll": null,
+      "tier": null,
+      "images": [
+        {
+          "path": "images/x_comtftcom_2136353304577974674_1_HaXZqx_XQAAnYzR.jpg",
+          "caption_ko": "19.2b 인기 급상승 메타 조합 TOP 5: 4 전쟁기계 베인 & 그레이브즈 / 4 무법자 키아나 & 이블린 / 4 클래식 진 & 쓰레쉬 / 3 신속타격대 케일 & 로크 / 4 일류 비트 드레이븐 & 카이사",
+          "original_url": "https://pbs.twimg.com/media/HaXZqx_XQAAnYzR.jpg"
+        }
+      ],
+      "guide_sections_ko": [],
+      "author_replies": [],
+      "metrics": {
+        "likes": 112,
+        "reposts": 6,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 41
+      },
+      "language_original": "en",
+      "set": "TFTSet19"
+    },
     {
       "id": "comtftcom-2135816391278178617",
       "source_handle": "comtftcom",
