@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:25:22+09:00",
+  "updated_at": "2026-12-28T01:30:00+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -22,17 +22,23 @@
       "name": "Scilla",
       "url": "https://x.com/scilla_tftft",
       "content": "해외 고수 해설 영상을 일본어로 번역한 노션 공략(본문 전체 + 이미지)"
+    },
+    {
+      "handle": "Ginya_76",
+      "name": "Ginya_76",
+      "url": "https://x.com/Ginya_76",
+      "content": "EvilKiddoo의 빠른 9레벨 True Damage·재즈 영상 공략 소개 글과 스레드 보드 이미지"
     }
   ],
-  "total_decks": 36,
+  "total_decks": 37,
   "counts": {
-    "entries": 36,
+    "entries": 37,
     "deck_cards": 19,
     "patch_notes": 7,
-    "notion_guides": 10,
+    "notion_guides": 11,
     "polls": 23,
     "team_codes": 10,
-    "images": 253,
+    "images": 265,
     "author_replies": 44
   },
   "terminology": "챔피언·특성·아이템·증강 이름은 data/glossary.json(라이엇 세트 19 클라이언트 데이터 기준 공식 한국어)을 따른다. \"팀 코드(Team Code)\"는 공식 한국어 UI 표기를 확인하지 못해 영문을 병기한다.",
@@ -42,6 +48,547 @@
     "이미지는 저장소 기준 상대 경로(images/...)다."
   ],
   "decks": [
+    {
+      "id": "ginya_76-2137016638809760035",
+      "source_handle": "Ginya_76",
+      "source_name": "Ginya_76",
+      "source_type": "notion_guide",
+      "title_ko": "빠른 9레벨 True Damage·재즈 스미치 공략 — EvilKiddoo 영상 (세트 19)",
+      "title_original": "How I Hit Rank 5 by One-Tricking This Secret Fast 9 True Damage Comp | TFT Set 19 (High Detail Guide)",
+      "patch": "세트 19",
+      "posted_at": "2026-12-27T11:44:05+09:00",
+      "x_url": "https://x.com/Ginya_76/status/2137016638809760035",
+      "notion_url": null,
+      "external_links": [
+        {
+          "label": "원본 영상 (YouTube)",
+          "url": "https://youtu.be/2k0hIy4wtUU"
+        },
+        {
+          "label": "스레드 첫 글",
+          "url": "https://x.com/Ginya_76/status/2136920115455447274"
+        },
+        {
+          "label": "스미치 해금 보드 글",
+          "url": "https://x.com/Ginya_76/status/2136920551000268818"
+        },
+        {
+          "label": "영상 요약 글",
+          "url": "https://x.com/Ginya_76/status/2137025740097139038"
+        }
+      ],
+      "summary_ko": "EUNE 5위 EvilKiddoo(TheBeastKid)가 원챔으로 쓴 빠른 9레벨 True Damage·재즈 조합 영상 공략. 2·3스테이지는 연승하고 3스테이지에 일찍 7레벨로 올려 야스오를 해금한다. 4스테이지에는 True Damage 5로 B사이드에서 일부러 지고(체력 75가 이상적, 65 미만이면 포기), PvE에서 스미치를 해금한 뒤 A사이드로 돌아가 9레벨을 간다. 캐리는 스미치·야스오·바이·아칼리이며, 후반에는 라칸과 조건부 소나로 10레벨 고점을 노린다. 실버·골드·프리즘 증강, 완성 아이템, 유물 티어표를 함께 정리했다.",
+      "body_ko": "Ginya_76의 X 글과 연결된 EvilKiddoo의 유튜브 공략 영상을 확인해 한국어로 정리했다.",
+      "body_original": "今世紀最高のOTP伝説\n【EUNE5位ファスト9ジャズアカリOTP】\n構想研究開発30日\n修練は遂に大いなる果実を宿した\n誰も真似出来ない常識はずれのfreestyleTFT\n例\n・テンポセラフィーン\n・3-1/オールインファスト9\n・3-2/7レベル/10G\n・勝ち進行→ステ4TDBサイド負け\n\n動画でUPUPWIN‼️",
+      "language_original": "en",
+      "team_code": null,
+      "team_code_units_ko": [],
+      "champions_ko": [
+        "스미치",
+        "야스오",
+        "바이",
+        "아칼리",
+        "케넨",
+        "잭스",
+        "카밀",
+        "키아나",
+        "에코",
+        "갈리오",
+        "누누와 윌럼프",
+        "바드",
+        "라칸",
+        "소나"
+      ],
+      "traits_ko": [
+        "True Damage",
+        "재즈",
+        "학살자",
+        "EDM",
+        "프론트맨",
+        "신속타격대"
+      ],
+      "poll": null,
+      "tier": null,
+      "images": [
+        {
+          "path": "images/video_ginya_fas9/x_post_record.jpg",
+          "caption_ko": "X 글 이미지: TheBeastKid의 랭크 전적 목록",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/x_final_board.jpg",
+          "caption_ko": "스레드 첫 글의 최종 보드: 야스오·에코·스미치·잭스·아칼리·갈리오·바이·누누와 윌럼프·바드",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/x_smeech_board.jpg",
+          "caption_ko": "스레드 글의 스미치 해금 보드(②): 야스오·에코·요네·잭스·케넨·갈리오·바이·누누와 윌럼프·케인·바드",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/x_summary_board.jpg",
+          "caption_ko": "관련 글의 최종 보드 이미지",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/x_stage_notes.jpg",
+          "caption_ko": "관련 글의 스테이지별 메모 이미지(일본어)",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/video_final_board.jpg",
+          "caption_ko": "영상 00:46 팀 빌더 최종 보드",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/video_smeech_board.jpg",
+          "caption_ko": "영상 07:16 팀 빌더 스미치 해금 보드",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/tier_silver.jpg",
+          "caption_ko": "영상 실버 증강 티어표 (True Damage)",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/tier_gold.jpg",
+          "caption_ko": "영상 골드 증강 티어표",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/tier_prismatic.jpg",
+          "caption_ko": "영상 프리즘 증강 티어표",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/tier_items.jpg",
+          "caption_ko": "영상 완성 아이템 티어표",
+          "original_url": null
+        },
+        {
+          "path": "images/video_ginya_fas9/tier_artifacts.jpg",
+          "caption_ko": "영상 유물 티어표",
+          "original_url": null
+        }
+      ],
+      "guide_sections_ko": [
+        {
+          "type": "heading",
+          "text_ko": "원본 영상: https://youtu.be/2k0hIy4wtUU / 게시자: EvilKiddoo (TheBeastKid)",
+          "links": [
+            "https://youtu.be/2k0hIy4wtUU",
+            "https://x.com/Ginya_76/status/2137016638809760035"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "Ginya_76의 X 글과 그 글이 소개한 EvilKiddoo의 유튜브 영상(10분 46초)을 프레임 단위로 확인해 한국어로 정리한 빠른 9레벨 True Damage·재즈 공략이다. 영상 자막은 영어 자동 자막이라 일부 이름이 잘못 인식되어 있고(예: Smolder→스미치), 문맥과 화면으로 바로잡았다. 화면에서 확인하지 못한 이름은 불확실로 표시했다."
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/x_post_record.jpg",
+          "caption_ko": "X 글 이미지: TheBeastKid의 랭크 전적 목록"
+        },
+        {
+          "type": "heading",
+          "text_ko": "X 글 내용"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "글 제목 요지: EUNE 5위, 빠른 9레벨 재즈 아칼리 원챔. 구상과 연구에 30일을 썼다고 한다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "글에 적힌 예시: 템포 세라핀 / 3-1 올인 빠른 9레벨 / 3-2에 7레벨·10골드 / 이기면서 진행하다가 4스테이지 True Damage B사이드에서 진다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "같은 스레드 첫 글: 'EUNE식 재즈 True Damage', 방어구 0·내구 0·무기 무한이라는 표현의 최종 보드."
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/x_final_board.jpg",
+          "caption_ko": "스레드 첫 글의 최종 보드: 야스오·에코·스미치·잭스·아칼리·갈리오·바이·누누와 윌럼프·바드"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "최종 보드 특성: 재즈 3, True Damage 3, EDM 2, 프론트맨 2, 신속타격대 2, 학살자 2, 전쟁기계 2. 스미치·아칼리·누누와 윌럼프가 아이템 3개씩 들고 있다(아이템 이름은 아이콘만으로 확정하지 못해 불확실)."
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/x_smeech_board.jpg",
+          "caption_ko": "스레드 글의 스미치 해금 보드(②): 야스오·에코·요네·잭스·케넨·갈리오·바이·누누와 윌럼프·케인·바드"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "스레드 글의 스미치 해금 보드 특성: 학살자 3, True Damage 3, EDM 2, 재즈 2, 프론트맨 2, 경호대 2, 전쟁기계 2, HEARTSTEEL 2, 신속타격대 2."
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/x_stage_notes.jpg",
+          "caption_ko": "관련 글의 스테이지별 메모 이미지(일본어)"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "관련 요약 글(작성자가 '오역'이라고 표시): 2스테이지에는 학살자와 True Damage를 사고 잭스·키아나·카밀이 핵심. 3-2에 7레벨 올인으로 True Damage를 띄우고 야스오를 해금해 이긴다. 4스테이지에는 True Damage 5를 내고 B사이드로 뒤집어 5번 진다. 체력 65 이하면 무리라서 A사이드. 5스테이지에 다시 뒤집고 해금한다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "스테이지 메모: 4-1이 뒤집는 기준. 체력 75면 진행, 70이면 위험하지만 진행, 65면 B사이드는 무리이니 A사이드. 5스테이지 레벨 9에서 전부 해금하고, 대기석에 잭스와 재즈 기물을 남겨 둔다."
+        },
+        {
+          "type": "heading",
+          "text_ko": "조합 소개 (00:00~01:40)"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "고점이 높은 빠른 9레벨 조합이다. 메인 캐리는 스미치, 야스오, 바이, 아칼리다. 아칼리를 해금하지 못하면 케넨을 계속 써도 보드는 강하다. 제작자는 PBE 초기에 이 조합을 만들었고, 이후 스미치와 재즈가 너프됐지만 조합은 살아남았다고 설명한다. 최근 스미치가 다시 버프되어 다시 좋아졌다고 한다."
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/video_final_board.jpg",
+          "caption_ko": "영상 00:46 팀 빌더 최종 보드"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "영상 최종 보드(9레벨): 앞줄 에코·스미치·야스오·아칼리·바이·갈리오, 중간 잭스·누누와 윌럼프, 뒷줄 바드."
+        },
+        {
+          "type": "heading",
+          "text_ko": "2~3스테이지: 연승 운영 (01:59~03:20)"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "가장 큰 규칙: 연승으로 운영한다. 2·3스테이지에서 최대한 많이 이긴다. 상황에 따라 True Damage를 띄우고, B사이드는 아주 드물게만 간다. 보통은 A사이드가 정답이다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "초반에는 학살자와 True Damage 기물을 남긴다. 2성 케인·카타리나는 좋고, 2성 카밀·키아나는 아주 좋다. 2성을 노리고 잭스도 남기고, 경호대 시작이면 나서스도 남긴다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "너프 전에는 2-3에 세라핀 해금을 위해 리롤하며 True Damage 기물을 모았지만, 세라핀을 쓰면 전투력이 떨어져 지금은 쓰지 않는다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "3스테이지에 아주 일찍 7레벨로 올리고 골드를 써서 야스오를 해금한다. 영상 03:20 화면은 3-5, 레벨 7, 골드 30이다. 7기물과 다음 라운드의 야스오로 전투력이 크게 오른다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "2성 카밀이나 2성 브라이어가 아니면 아이템은 바로 올린다. 야스오 해금 뒤에는 True Damage 5를 쓸 수 있고, 4스테이지 내내 True Damage 5가 필수다."
+        },
+        {
+          "type": "heading",
+          "text_ko": "4스테이지: B사이드에서 지기 (03:50~07:13)"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "4스테이지 시작 때 체력은 최대한 높고, 골드는 최소 20~30이 좋다. 체력 75가 가장 좋고, 65 미만이면 이 운영을 포기한다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "True Damage 5기물이 있어야 한다. 없으면 리롤해서 채운다. 야스오는 그 전이나 3스테이지 PvE 라운드에 해금해 둔다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "B사이드로 뒤집고 일부러 진다. 아주 드물게 보드가 강하면 4-1은 A사이드에 남아 이길 수도 있다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "체력 76이면 5라운드를 모두 져도 4스테이지 끝에 살아남는다. True Damage 5의 회복과 배치를 잘하면 5스테이지에 체력 20 정도로 끝날 수 있다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "True Damage 5는 라운드마다 경험치 2(합계 10)와 정산 보상을 준다. 정산은 보통 4-5~5-1에 한다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "초반에 강하게 버티는 것이 이 조합의 어려운 점이다. 노리면 50~70%는 되고, 10~20%는 안 되며, 나머지는 2성을 위한 리롤에 달렸다. 정찰, 체력 계산, 보드 강도 판단이 중요하다."
+        },
+        {
+          "type": "heading",
+          "text_ko": "스미치 해금과 9레벨 (07:16~08:50)"
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/video_smeech_board.jpg",
+          "caption_ko": "영상 07:16 팀 빌더 스미치 해금 보드"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "영상 속 스미치 해금 보드(9기물): 에코·케인·야스오·브라움·케넨·갈리오, 잭스·일라오이, 바드. 특성은 True Damage 3, 전쟁기계 2, 학살자 2, 일류 비트 2, 경호대 2, 재즈 2, 프론트맨 2, 신속타격대 2. X 스레드의 해금 보드와는 기물이 다르다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "4스테이지 PvE 전에 해금용 기물을 대기석에 모아 둔다. 3스테이지 끝이나 4스테이지 초부터 모으고, 빠지면 4스테이지 마지막 전투 라운드에 리롤한다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "잭스·갈리오·브라움 리롤을 하는 사람이 있는지 먼저 정찰하고, 있으면 그들이 3성을 찍기 전에 더 일찍 리롤한다. 7레벨에서 리롤한다. 파이크가 해금되지 않도록 주의한다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "4스테이지 끝에 9레벨로 올릴 골드를 남기고, A사이드로 다시 뒤집는 것을 잊지 않는다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "스미치를 해금하면 리롤하고 기물을 교체하며 아이템을 올린다. 팀 플래너처럼 배치하고, 바이는 적 캐리 쪽, 스미치는 반대쪽에 둔다."
+        },
+        {
+          "type": "subheading",
+          "text_ko": "캐리별 아이템"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "스미치: 피바라기, 거인의 결의, 스테락의 도전"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "야스오: 밤의 끝자락, 정의의 손길, 무한의 대검"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "아칼리: 밤의 끝자락, 보석 건틀릿, 정의의 손길"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "누누와 윌럼프: 이온 충격기, 저녁갑주"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "자막에 피바라기·거인의 결의·스테락의 도전을 주는 기물이 하나 더 나오지만 이름이 불분명하다(불확실). 어떻게 나눠 줘도 대체로 괜찮다고 한다."
+        },
+        {
+          "type": "heading",
+          "text_ko": "후반 고점: 라칸과 소나 (09:00~10:10)"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "PvE 다음 라운드가 손을 빨리 써야 하는 가장 중요한 라운드다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "5스테이지 끝~6스테이지 초에 라칸으로 보드 고점을 올린다. 라칸 해금은 4스테이지에 8레벨로 올리고 그 상태로 3라운드를 지는 것이다. 8레벨로 올리기 전에 필요한 기물을 한 장씩은 갖고 있어야 한다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "라칸이 2성이면 10레벨에 넣거나 누누와 윌럼프 또는 갈리오 대신 넣고, 누누와 윌럼프 아이템을 준다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "소나는 10레벨 보드에 잘 맞고 True Damage로 만들 수 있다. 보드가 강하고 경제 증강으로 10레벨까지 바로 갈 수 있을 때 노린다. 소나를 노리면 마나 아이템을 남긴다. 자막의 나머지 조건은 불확실하다."
+        },
+        {
+          "type": "heading",
+          "text_ko": "증강"
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "제작자가 가장 좋아하는 증강은 어수선한 마음이다. 꼭 집는 증강으로 후반 전문가, 끈질긴 연구, 수완가, 챔피언 공중 보급, 재빠른 무장, True Damage 왕관, 출세가도, 파묻힌 보물, 길을 내라, 챔피언 배달, 반짝이는 것들을 꼽았다. 나 혼자 레벨업은 브라이어 같은 강한 기물, 아이템이 많은 시작, 2성 카타리나·케인, 2성 2코스트(카밀·키아나·잭스)가 있을 때 좋다."
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "경제 증강(S티어류)이 있으면 9레벨 보드까지 대체로 충분하고, 나머지 둘은 전투 증강이어도 된다. 없으면 전투 증강을 골라 연승하고, 경제와 골드 증강 최소 1개를 섞어 5스테이지까지 9레벨에 도달한다. 4스테이지에 좋은 증강은 아이템과 경제를 함께 주는 세 발짝 더 빠르게, 붉고 푸른 효과, 마트료시카 모루, 극대화 빌드 등이다. 높은 곳을 향에는 아칼리를 해금할 때 좋다."
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "티어 안에서도 왼쪽이 더 우선이다."
+        },
+        {
+          "type": "subheading",
+          "text_ko": "실버 증강"
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/tier_silver.jpg",
+          "caption_ko": "영상 실버 증강 티어표 (True Damage)"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "S: 길을 내라, 챔피언 배달"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "A: 챔피언 배달 계열(불확실, 라벨 'Champ D…'), 도둑 무리, 아이템 꾸러미, 권투 교습, 기묘한 이중주, 단체 포옹, 천상의 축복, 전사 출격, 하나·둘 계열(불확실, 라벨 'One Two…'), 다 쓸 데가 있다니까, 지식 다운로드, 불확실(라벨 'Bundle o'…', 꾸러미 계열 아이콘), 빠른 연승 및 연패, 탱커 수습생, 유용한 금속, 작은 꾸러미, 검 제작자, 행운의 기운, 은수저, 3/4박자, 4/4박자, 증강된 힘, 치명타 룬"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "B: 중심 잡기, 화력 집중, 젊음, 광란, 자유, 하나·둘 계열(불확실, 라벨 'One, Two…'), 신중한 제작, 부식, 치트 코드, 후반 전문가, 원거리 딜러 수습생, 끈끈한 우정, 추가 버클, 전사 수습생, 예비 활, 시동 걸기"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "C: 없음"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "D: 템포 유지"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "골드 증강"
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/tier_gold.jpg",
+          "caption_ko": "영상 골드 증강 티어표"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "S: 어수선한 마음, 높은 곳을 향해, 극대화 빌드, 불확실(라벨 'Late Ga…', 후반 성장으로 보이나 자막은 late game specialist라고 말함), 끈질긴 연구, 수완가, 추가 선물, 챔피언 공중 보급"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "A: 재빠른 무장, 큰 꾸러미, 유리한 조건, 시간 건너뛰기, 반짝이는 것들, 나 혼자 레벨업, 보석 연꽃, 구덩이에 굴복하라, 검 제작자 II, 천상의 축복 II, 재활용 쓰레기통, 단체 포옹 II, 불확실(라벨 'Cybernet…', 사이버네틱 이식술 또는 사이버네틱 통신), 지크의 전령, 전사 출격 II, 휴대용 대장간, 기묘한 이중주 II, 엄청나게 이로운 효과!, 21골드 획득"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "B: 새로운 시대, 계산된 패배, 교환의 장, 경호대 훈련, 도전자의 은총, 생일 모임, 무작위 상자 II, 2인조, 마법 주사위, 돈독, 인지 과부하, 부스터 팩, 부스터 팩 계열(불확실, + 여부), 즈롯 차원문, 특별 맞춤 설정, 임시변통 방어구 II, 치트 코드 II, 맑은 정신"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "C: 갑옷 받침대, 허리띠 제작자 II, 주인공 버프, 복제, 피냐타"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "D: 없음"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "프리즘 증강"
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/tier_prismatic.jpg",
+          "caption_ko": "영상 프리즘 증강 티어표"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "S: 세 발짝 더 빠르게, True Damage 왕관(라벨은 'True Da…'로 잘렸지만 자막에서 crown이라고 말함)"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "A: 출세가도, 힘을 실은 제련, 붉고 푸른 효과, 마트료시카 모루, 파묻힌 보물 III, 장기 투자, 보석 연꽃 II, 레벨 업!, 거대하고 강력한, 경품 추첨"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "B: 고통을 열정으로, 역전의 서막, 예상된 예상 밖의 결과, 혼돈의 부름, 기묘한 이중주 III, 미친 과학, 영혼 각성, 천상의 축복 III, 불확실(라벨 'Radiant R…', 찬란한 장난꾸러기 또는 찬란한 유물), 불확실(라벨 'Radiant R…', 나머지 하나), 행운의 장갑, 부스터 박스, 조합 아이템 퀘스트"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "C: 생일 선물, 달콤한 간식, 도둑 무리 II, 넘치는 대검, 거래 중심지"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "D: 없음"
+        },
+        {
+          "type": "heading",
+          "text_ko": "아이템과 유물"
+        },
+        {
+          "type": "subheading",
+          "text_ko": "완성 아이템"
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/tier_items.jpg",
+          "caption_ko": "영상 완성 아이템 티어표"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "S: 피바라기, 거인의 결의, 스테락의 도전, 태양불꽃 망토, 저녁갑주, 밤의 끝자락, 정의의 손길, 보석 건틀릿, 무한의 대검, 모렐로노미콘"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "A: 이온 충격기, 죽음의 검, 도적의 장갑, 구인수의 격노검, 크라켄의 분노, 거인 학살자"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "B: 라바돈의 죽음모자, 적응형 투구, 크라운가드, 최후의 속삭임"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "C: 쇼진의 창"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "D: 없음"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "바로 올리는 아이템: 피바라기, 거인의 결의, 스테락의 도전, 태양불꽃 망토, 저녁갑주, 무한의 대검, 정의의 손길, 이온 충격기. 일찍부터 쌓는 운영이면 보석 건틀릿과, 아칼리·야스오용 밤의 끝자락도 올린다."
+        },
+        {
+          "type": "subheading",
+          "text_ko": "유물"
+        },
+        {
+          "type": "image",
+          "image_path": "images/video_ginya_fas9/tier_artifacts.jpg",
+          "caption_ko": "영상 유물 티어표"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "S: 은빛 여명, 무한한 삼위일체, 죽음의 저항, 거대한 히드라, 지옥불 손도끼"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "A: 생선대가리, 황금 징수의 총, 명멸검, 방한 장갑, 고속 연사포"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "B: 추적자의 팔목 보호대, 존야의 역설, 마나자네, 마법사의 최후, 라이트실드 문장, 공허 건틀릿"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "C: 새벽심장, 새벽의 방패, 황혼의 방패"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "D: 없음"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "자막: 은빛 여명이 최고이고, 거대한 히드라와 무한한 삼위일체도 좋다."
+        },
+        {
+          "type": "subheading",
+          "text_ko": "상징"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "뒤집개가 나오면 HEARTSTEEL 상징을 만든다. 프라이팬이 나오면 신동 상징이나 신속타격대 상징을 만든다. 신속타격대 상징은 야스오나 스미치, 신동 상징은 바이에게 좋다."
+        },
+        {
+          "type": "heading",
+          "text_ko": "정리"
+        },
+        {
+          "type": "bullet",
+          "text_ko": "2·3스테이지는 연승, 3스테이지에 일찍 7레벨로 야스오 해금."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "4스테이지는 True Damage 5로 B사이드에서 일부러 진다. 체력 75가 이상적이고 65 미만이면 포기한다."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "4스테이지 PvE에서 스미치 해금 후 A사이드로 돌아가 9레벨."
+        },
+        {
+          "type": "bullet",
+          "text_ko": "후반에는 라칸, 조건이 되면 소나로 10레벨 고점을 노린다."
+        },
+        {
+          "type": "paragraph",
+          "text_ko": "레벨과 골드는 화면에 표시된 프레임만 확인했다. 방송 화면 오버레이에 가려 확인하지 못한 구간이 있다."
+        }
+      ],
+      "guide_block_count": 99,
+      "author_replies": [],
+      "metrics": null,
+      "set": "세트 19: 프리즘 투어"
+    },
     {
       "id": "comtftcom-2136353304577974674",
       "source_handle": "comtftcom",
