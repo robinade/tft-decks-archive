@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:30:00+09:00",
+  "updated_at": "2026-12-28T10:34:20+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -30,16 +30,16 @@
       "content": "EvilKiddoo의 빠른 9레벨 True Damage·재즈 영상 공략 소개 글과 스레드 보드 이미지"
     }
   ],
-  "total_decks": 37,
+  "total_decks": 38,
   "counts": {
-    "entries": 37,
-    "deck_cards": 19,
+    "entries": 38,
+    "deck_cards": 20,
     "patch_notes": 7,
     "notion_guides": 11,
-    "polls": 23,
-    "team_codes": 10,
-    "images": 265,
-    "author_replies": 44
+    "polls": 24,
+    "team_codes": 11,
+    "images": 269,
+    "author_replies": 45
   },
   "terminology": "챔피언·특성·아이템·증강 이름은 data/glossary.json(라이엇 세트 19 클라이언트 데이터 기준 공식 한국어)을 따른다. \"팀 코드(Team Code)\"는 공식 한국어 UI 표기를 확인하지 못해 영문을 병기한다.",
   "notes": [
@@ -48,6 +48,129 @@
     "이미지는 저장소 기준 상대 경로(images/...)다."
   ],
   "decks": [
+    {
+      "id": "comtftcom-2137288661070762105",
+      "source_handle": "comtftcom",
+      "source_name": "ComTFT",
+      "source_type": "deck_card",
+      "title_ko": "4 전쟁기계 신드라 & 말자하 (19.2b)",
+      "title_original": "🔮 SYNDRA COMP GUIDE | 19.2b",
+      "patch": "19.2b",
+      "posted_at": "2026-12-28T05:45:00+09:00",
+      "x_url": "https://x.com/comtftcom/status/2137288661070762105",
+      "external_links": [],
+      "summary_ko": "19.2b 기준 '4 전쟁기계 신드라 & 말자하' 3단계 리롤 조합(총 비용 117, 마법 피해). 타릭·브라움·에코·말자하·신드라·가렌·자크로 1 작곡가·1 신스웨이브·4 전쟁기계·3 비치 팝·2 안무가·2 신동을 맞춘다. 브라움·자크 중심의 전쟁기계 앞라인이 버티는 동안 3성 신드라와 말자하가 후열에서 딜을 넣는다. 자크는 7레벨 이상에서 서로 다른 비치 팝 또는 전쟁기계 챔피언 5명으로 잠금 해제한다. 신드라 추천 아이템은 타격대의 철퇴·보석 건틀릿·라바돈의 죽음모자, 말자하는 모렐로노미콘·보석 건틀릿·푸른 파수꾼, 브라움과 자크는 정령의 형상·가고일 돌갑옷·워모그의 갑옷이다. 팀 코드(Team Code) 024303f63fc41842e401442000000000TFTSet19는 타릭, 브라움, 에코, 말자하, 신드라, 가렌, 자크로 해석된다. 작성자 투표(진행 중, 297표, 2026-12-29 05:46 KST 마감)에서는 C티어 이하가 145표(48.8%)로 1위, B티어가 98표(33.0%)로 2위이며 A티어 33표(11.1%), S티어 21표(7.1%)다.",
+      "body_ko": "🔮 신드라 조합 가이드 | 19.2b\n\n다들 신드라를 놓치고 있나요?\n이 조합이 의외로 놀라울 수 있습니다. 👀\n\n#TFT",
+      "body_original": "🔮 SYNDRA COMP GUIDE | 19.2b\n\nIs everyone sleeping on Syndra?\nThis comp might surprise you. 👀\n\n#TFT https://twitter.com/comtftcom/status/2137288661070762105/photo/1",
+      "team_code": "024303f63fc41842e401442000000000TFTSet19",
+      "team_code_units_ko": [
+        "타릭",
+        "브라움",
+        "에코",
+        "말자하",
+        "신드라",
+        "가렌",
+        "자크"
+      ],
+      "champions_ko": [
+        "타릭",
+        "브라움",
+        "에코",
+        "말자하",
+        "신드라",
+        "가렌",
+        "자크"
+      ],
+      "traits_ko": [
+        "작곡가",
+        "신스웨이브",
+        "전쟁기계",
+        "비치 팝",
+        "안무가",
+        "신동"
+      ],
+      "poll": {
+        "question_ko": "19.2b에서 신드라는 몇 티어인가요?",
+        "question_original": "How would you rate Syndra in 19.2b?",
+        "status": "open",
+        "closes_at": "2026-12-29T05:46:00+09:00",
+        "total_votes": 297,
+        "leading_option": "💀 C티어 이하",
+        "leading_tier": "C",
+        "reply_id": "2137288918298931320",
+        "reply_url": "https://x.com/comtftcom/status/2137288918298931320",
+        "options": [
+          {
+            "label": "🔥 S티어",
+            "label_original": "🔥 S Tier",
+            "votes": 21,
+            "pct": 7.1
+          },
+          {
+            "label": "💪 A티어",
+            "label_original": "💪 A Tier",
+            "votes": 33,
+            "pct": 11.1
+          },
+          {
+            "label": "🤔 B티어",
+            "label_original": "🤔 B Tier",
+            "votes": 98,
+            "pct": 33.0
+          },
+          {
+            "label": "💀 C티어 이하",
+            "label_original": "💀 C Tier or below",
+            "votes": 145,
+            "pct": 48.8
+          }
+        ]
+      },
+      "tier": "C",
+      "images": [
+        {
+          "path": "images/x_comtftcom_2137288661070762105_1_HaksiS-WEAAmC90.jpg",
+          "caption_ko": "표지: 4 전쟁기계 신드라 & 말자하 (19.2b, 3단계 리롤)",
+          "original_url": "https://pbs.twimg.com/media/HaksiS-WEAAmC90.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2137288661070762105_2_HaksiQ4WgAA-G2E.jpg",
+          "caption_ko": "최종 배치와 추천 증강: 총 비용 117, 마법 피해 / 최전열 브라움, 둘째 줄 타릭·자크, 셋째 줄 가렌·에코와 그 사이 비치 팝 칸, 후열 신드라·말자하 / 실버 끈끈한 우정·지팡이 제작자·새로고침의 날 / 골드 교환의 장·보석 연꽃·시간 건너뛰기 / 프리즘 더욱 치명적인 모자·투자+·피라미드 사기",
+          "original_url": "https://pbs.twimg.com/media/HaksiQ4WgAA-G2E.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2137288661070762105_3_HaksiQ6WQAAFdzQ.jpg",
+          "caption_ko": "레벨별 조합과 잠금 해제 조건: 7레벨(공통 타릭·에코·말자하·신드라·자크 + 브라움·가렌 메인 또는 브라움·니달리 / 가렌·그라가스 대체), 8레벨(공통 타릭·브라움·에코·말자하·신드라·자크 + 내셔 남작 메인 또는 가렌·아리 / 가렌·유미 대체) / 자크 잠금 해제(7레벨 이상, 서로 다른 비치 팝 또는 전쟁기계 챔피언 5명)",
+          "original_url": "https://pbs.twimg.com/media/HaksiQ6WQAAFdzQ.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2137288661070762105_4_HaksiQ7W0AA8q_U.jpg",
+          "caption_ko": "추천 아이템: 신드라(핵심 보석 건틀릿 / 유동 타격대의 철퇴·라바돈의 죽음모자, 타격대의 철퇴·대천사의 지팡이, 내셔의 이빨·라바돈의 죽음모자 / 유물 루덴의 폭풍·새벽심장·마나자네), 말자하(핵심 보석 건틀릿 / 유동 모렐로노미콘·푸른 파수꾼, 모렐로노미콘·쇼진의 창, 푸른 파수꾼·라바돈의 죽음모자 / 유물 은빛 여명·역병의 보석·새벽심장), 브라움(핵심 가고일 돌갑옷 / 유동 정령의 형상·워모그의 갑옷, 정령의 형상·크라운가드, 크라운가드·워모그의 갑옷 / 유물 거물의 갑옷·새벽의 방패·라이트실드 문장), 자크(핵심 가고일 돌갑옷 / 유동 정령의 형상·워모그의 갑옷, 정령의 형상·크라운가드, 크라운가드·워모그의 갑옷 / 유물 거물의 갑옷·불굴·새벽의 방패) / 조합 아이템: 거인의 허리띠 8, 쓸데없이 큰 지팡이 5, 여신의 눈물 4, 연습용 장갑 3, 쇠사슬 조끼 2, 음전자 망토 2",
+          "original_url": "https://pbs.twimg.com/media/HaksiQ7W0AA8q_U.jpg"
+        }
+      ],
+      "guide_sections_ko": [],
+      "author_replies": [
+        {
+          "id": "2137289305303474371",
+          "url": "https://x.com/comtftcom/status/2137289305303474371",
+          "posted_at": "2026-12-28T05:47:33+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_self_reply",
+          "text_ko": "📋 팀 코드(Team Code):\n\n024303f63fc41842e401442000000000TFTSet19\n(해석: 타릭, 브라움, 에코, 말자하, 신드라, 가렌, 자크)",
+          "text_original": "📋 Team Code:\n\n024303f63fc41842e401442000000000TFTSet19"
+        }
+      ],
+      "metrics": {
+        "likes": 287,
+        "reposts": 8,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 220
+      },
+      "language_original": "en",
+      "set": "TFTSet19"
+    },
     {
       "id": "ginya_76-2137016638809760035",
       "source_handle": "Ginya_76",
