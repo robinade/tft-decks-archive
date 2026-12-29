@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:34:20+09:00",
+  "updated_at": "2026-12-29T10:34:33+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -30,16 +30,16 @@
       "content": "EvilKiddoo의 빠른 9레벨 True Damage·재즈 영상 공략 소개 글과 스레드 보드 이미지"
     }
   ],
-  "total_decks": 38,
+  "total_decks": 39,
   "counts": {
-    "entries": 38,
-    "deck_cards": 20,
+    "entries": 39,
+    "deck_cards": 21,
     "patch_notes": 7,
     "notion_guides": 11,
-    "polls": 24,
-    "team_codes": 11,
-    "images": 269,
-    "author_replies": 45
+    "polls": 25,
+    "team_codes": 12,
+    "images": 273,
+    "author_replies": 51
   },
   "terminology": "챔피언·특성·아이템·증강 이름은 data/glossary.json(라이엇 세트 19 클라이언트 데이터 기준 공식 한국어)을 따른다. \"팀 코드(Team Code)\"는 공식 한국어 UI 표기를 확인하지 못해 영문을 병기한다.",
   "notes": [
@@ -48,6 +48,143 @@
     "이미지는 저장소 기준 상대 경로(images/...)다."
   ],
   "decks": [
+    {
+      "id": "comtftcom-2137618531801772114",
+      "source_handle": "comtftcom",
+      "source_name": "ComTFT",
+      "source_type": "deck_card",
+      "title_ko": "3 True Damage 아칼리 & 야스오 (19.2b)",
+      "title_original": "🎧 TRUE DAMAGE AKALI COMP GUIDE | 19.2b",
+      "patch": "19.2b",
+      "posted_at": "2026-12-29T03:35:47+09:00",
+      "x_url": "https://x.com/comtftcom/status/2137618531801772114",
+      "external_links": [],
+      "summary_ko": "19.2b 기준 '3 True Damage 아칼리 & 야스오' 9레벨 고가치 조합(총 비용 111, 하이브리드 피해). 잭스·바드·에코·갈리오·야스오·True Damage 아칼리·누누와 윌럼프·바이·스미치를 쓰며, 최전열에 갈리오·누누와 윌럼프·True Damage 아칼리·바이·잭스·에코를 배치하고 왼쪽 셋째 줄에 야스오·스미치, 그 아래 후열에 바드를 둔다. 2 EDM·3 재즈·3 True Damage·2 프론트맨·2 전쟁기계·2 학살자·2 신속타격대가 활성화된다. 추천 증강은 실버 자본 이익·후반 전문가·치트 코드, 골드 극대화 빌드·검 제작자 II·돈독, 프리즘 고통을 열정으로·출세가도·경품 추첨이다. 9레벨에서는 공통 8기물에 누누와 윌럼프를 더하는 것이 메인이며 케넨이나 일라오이로 대체할 수 있다. 잠금 해제 조건은 야스오(7레벨 이상, 서로 다른 True Damage 또는 학살자 챔피언 별 레벨 총합 6), True Damage 아칼리(K/DA 아칼리가 해금되지 않은 상태에서 True Damage 블링 320개 획득), 스미치(9레벨 이상, 고유 특성이 아닌 특성 9개 이상 활성화)이다. 작성자 답글의 스미치 잠금 해제 안내는 스미치 → 케인 / 요네, 아칼리 → 케넨이다. True Damage 아칼리 추천 아이템은 보석 건틀릿·정의의 손길·밤의 끝자락, 야스오는 무한의 대검·정의의 손길·밤의 끝자락, 스미치는 피바라기·스테락의 도전·거인의 결의, 누누와 윌럼프는 태양불꽃 망토·저녁갑주·이온 충격기다. 팀 코드(Team Code) 024073f43fc40043d3ea41e43842a000TFTSet19는 잭스, 바드, 에코, 갈리오, 야스오, 아칼리, 누누와 윌럼프, 바이, 스미치로 해석된다. 작성자 투표(진행 중, 41표, 2026-12-30 03:36 KST 마감)에서는 S티어와 A티어가 각각 12표(29.3%)로 공동 1위이며 B티어 10표(24.4%), C티어 이하 7표(17.1%)다. 공동 1위라 단일 티어는 지정하지 않았다.",
+      "body_ko": "🎧 True Damage 아칼리 조합 가이드 | 19.2b\n\n새로운 고가치 배치로 아칼리를 새롭게 운용해 보세요!\n아칼리의 다음 메타 조합이 될 수 있을까요? 👀",
+      "body_original": "🎧 TRUE DAMAGE AKALI COMP GUIDE | 19.2b\n\nA fresh take on Akali with a new high-value board!\nCould this be her next meta comp? 👀 https://twitter.com/comtftcom/status/2137618531801772114/photo/1",
+      "team_code": "024073f43fc40043d3ea41e43842a000TFTSet19",
+      "team_code_units_ko": [
+        "잭스",
+        "바드",
+        "에코",
+        "갈리오",
+        "야스오",
+        "아칼리",
+        "누누와 윌럼프",
+        "바이",
+        "스미치"
+      ],
+      "champions_ko": [
+        "잭스",
+        "바드",
+        "에코",
+        "갈리오",
+        "야스오",
+        "아칼리",
+        "누누와 윌럼프",
+        "바이",
+        "스미치"
+      ],
+      "traits_ko": [
+        "EDM",
+        "재즈",
+        "True Damage",
+        "프론트맨",
+        "전쟁기계",
+        "학살자",
+        "신속타격대"
+      ],
+      "poll": {
+        "question_ko": "이 아칼리 조합을 어떻게 평가하시겠어요? 👀",
+        "question_original": "How would you rate this Akali comp? 👀",
+        "status": "open",
+        "closes_at": "2026-12-30T03:36:00+09:00",
+        "total_votes": 41,
+        "leading_option": "🔥 S티어 / 💪 A티어",
+        "leading_tier": null,
+        "reply_id": "2137618774589419549",
+        "reply_url": "https://x.com/comtftcom/status/2137618774589419549",
+        "options": [
+          {
+            "label": "🔥 S티어",
+            "label_original": "🔥 S Tier",
+            "votes": 12,
+            "pct": 29.3
+          },
+          {
+            "label": "💪 A티어",
+            "label_original": "💪 A Tier",
+            "votes": 12,
+            "pct": 29.3
+          },
+          {
+            "label": "🤔 B티어",
+            "label_original": "🤔 B Tier",
+            "votes": 10,
+            "pct": 24.4
+          },
+          {
+            "label": "💀 C티어 이하",
+            "label_original": "💀 C Tier or below",
+            "votes": 7,
+            "pct": 17.1
+          }
+        ]
+      },
+      "tier": null,
+      "images": [
+        {
+          "path": "images/x_comtftcom_2137618531801772114_1_HapYU0BXAAE5itC.jpg",
+          "caption_ko": "표지: 3 True Damage 아칼리 & 야스오 (19.2b, 고가치 조합)",
+          "original_url": "https://pbs.twimg.com/media/HapYU0BXAAE5itC.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2137618531801772114_2_HapYUv5XsAABFg6.jpg",
+          "caption_ko": "최종 배치와 추천 증강: 총 비용 111, 하이브리드 피해 / 최전열 왼쪽부터 갈리오·누누와 윌럼프·True Damage 아칼리·바이·잭스·에코, 셋째 줄 왼쪽 야스오·스미치, 후열 바드 / 2 EDM·3 재즈·3 True Damage·2 프론트맨·2 전쟁기계·2 학살자·2 신속타격대 / 실버 자본 이익·후반 전문가·치트 코드 / 골드 극대화 빌드·검 제작자 II·돈독 / 프리즘 고통을 열정으로·출세가도·경품 추첨",
+          "original_url": "https://pbs.twimg.com/media/HapYUv5XsAABFg6.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2137618531801772114_3_HapYU4jWkAA0SP2.jpg",
+          "caption_ko": "레벨별 조합과 잠금 해제 조건: 9레벨(공통 잭스·바드·에코·갈리오·야스오·True Damage 아칼리·바이·스미치 + 누누와 윌럼프 메인 또는 케넨 / 일라오이 대체) / 잠금 해제: 야스오(7레벨 이상, 서로 다른 True Damage 또는 학살자 챔피언 별 레벨 총합 6), True Damage 아칼리(K/DA 아칼리가 해금되지 않은 상태에서 True Damage 블링 320개 획득), 스미치(9레벨 이상, 고유 특성이 아닌 특성 9개 이상 활성화)",
+          "original_url": "https://pbs.twimg.com/media/HapYU4jWkAA0SP2.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2137618531801772114_4_HapYUwKW8AA1yba.jpg",
+          "caption_ko": "추천 아이템: True Damage 아칼리(핵심 보석 건틀릿·정의의 손길 / 유동 밤의 끝자락, 라바돈의 죽음모자, 타격대의 철퇴 / 유물 추적자의 팔목 보호대·황금 징수의 총·존야의 역설), 야스오(유동 무한의 대검·정의의 손길·밤의 끝자락, 무한의 대검·거인의 결의·정의의 손길, 피바라기·스테락의 도전·거인의 결의 / 유물 황금 징수의 총·무한한 삼위일체·죽음의 저항), 스미치(핵심 거인의 결의 / 유동 피바라기·스테락의 도전, 피바라기·정의의 손길, 스테락의 도전·정의의 손길 / 유물 황금 징수의 총·무한한 삼위일체·죽음의 저항), 누누와 윌럼프(핵심 저녁갑주 / 유동 태양불꽃 망토·이온 충격기, 모렐로노미콘·이온 충격기, 태양불꽃 망토·신동 상징 / 유물 거물의 갑옷·방한 장갑) / 조합 아이템: B.F. 대검 5, 쇠사슬 조끼 4, 연습용 장갑 4, 거인의 허리띠 3, 음전자 망토 3, 쓸데없이 큰 지팡이 2, 여신의 눈물 2, 곡궁 1",
+          "original_url": "https://pbs.twimg.com/media/HapYUwKW8AA1yba.jpg"
+        }
+      ],
+      "guide_sections_ko": [],
+      "author_replies": [
+        {
+          "id": "2137619227737571513",
+          "url": "https://x.com/comtftcom/status/2137619227737571513",
+          "posted_at": "2026-12-29T03:38:33+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_self_reply",
+          "text_ko": "📋 팀 코드(Team Code):\n\n024073f43fc40043d3ea41e43842a000TFTSet19\n(해석: 잭스, 바드, 에코, 갈리오, 야스오, 아칼리, 누누와 윌럼프, 바이, 스미치)",
+          "text_original": "📋 Team Code:\n\n024073f43fc40043d3ea41e43842a000TFTSet19"
+        },
+        {
+          "id": "2137619367823131093",
+          "url": "https://x.com/comtftcom/status/2137619367823131093",
+          "posted_at": "2026-12-29T03:39:06+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_self_reply",
+          "text_ko": "스미치 잠금 해제:\n\n스미치 → 케인 / 요네\n아칼리 → 케넨",
+          "text_original": "Smeech Unlock:\n\nSmeech → Kayn / Yone\nAkali → Kennen"
+        }
+      ],
+      "metrics": {
+        "likes": 91,
+        "reposts": 3,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 30
+      },
+      "language_original": "en",
+      "set": "TFTSet19"
+    },
     {
       "id": "comtftcom-2137288661070762105",
       "source_handle": "comtftcom",
@@ -59,7 +196,7 @@
       "posted_at": "2026-12-28T05:45:00+09:00",
       "x_url": "https://x.com/comtftcom/status/2137288661070762105",
       "external_links": [],
-      "summary_ko": "19.2b 기준 '4 전쟁기계 신드라 & 말자하' 3단계 리롤 조합(총 비용 117, 마법 피해). 타릭·브라움·에코·말자하·신드라·가렌·자크로 1 작곡가·1 신스웨이브·4 전쟁기계·3 비치 팝·2 안무가·2 신동을 맞춘다. 브라움·자크 중심의 전쟁기계 앞라인이 버티는 동안 3성 신드라와 말자하가 후열에서 딜을 넣는다. 자크는 7레벨 이상에서 서로 다른 비치 팝 또는 전쟁기계 챔피언 5명으로 잠금 해제한다. 신드라 추천 아이템은 타격대의 철퇴·보석 건틀릿·라바돈의 죽음모자, 말자하는 모렐로노미콘·보석 건틀릿·푸른 파수꾼, 브라움과 자크는 정령의 형상·가고일 돌갑옷·워모그의 갑옷이다. 팀 코드(Team Code) 024303f63fc41842e401442000000000TFTSet19는 타릭, 브라움, 에코, 말자하, 신드라, 가렌, 자크로 해석된다. 작성자 투표(진행 중, 297표, 2026-12-29 05:46 KST 마감)에서는 C티어 이하가 145표(48.8%)로 1위, B티어가 98표(33.0%)로 2위이며 A티어 33표(11.1%), S티어 21표(7.1%)다.",
+      "summary_ko": "19.2b 기준 '4 전쟁기계 신드라 & 말자하' 3단계 리롤 조합(총 비용 117, 마법 피해). 타릭·브라움·에코·말자하·신드라·가렌·자크로 1 작곡가·1 신스웨이브·4 전쟁기계·3 비치 팝·2 안무가·2 신동을 맞춘다. 브라움·자크 중심의 전쟁기계 앞라인이 버티는 동안 3성 신드라와 말자하가 후열에서 딜을 넣는다. 자크는 7레벨 이상에서 서로 다른 비치 팝 또는 전쟁기계 챔피언 5명으로 잠금 해제한다. 신드라 추천 아이템은 타격대의 철퇴·보석 건틀릿·라바돈의 죽음모자, 말자하는 모렐로노미콘·보석 건틀릿·푸른 파수꾼, 브라움과 자크는 정령의 형상·가고일 돌갑옷·워모그의 갑옷이다. 팀 코드(Team Code) 024303f63fc41842e401442000000000TFTSet19는 타릭, 브라움, 에코, 말자하, 신드라, 가렌, 자크로 해석된다. 작성자 투표(마감, 699표, 2026-12-29 05:46 KST 마감)에서는 C티어 이하가 323표(46.2%)로 1위, B티어가 234표(33.5%)로 2위이며 A티어 93표(13.3%), S티어 49표(7.0%)다.",
       "body_ko": "🔮 신드라 조합 가이드 | 19.2b\n\n다들 신드라를 놓치고 있나요?\n이 조합이 의외로 놀라울 수 있습니다. 👀\n\n#TFT",
       "body_original": "🔮 SYNDRA COMP GUIDE | 19.2b\n\nIs everyone sleeping on Syndra?\nThis comp might surprise you. 👀\n\n#TFT https://twitter.com/comtftcom/status/2137288661070762105/photo/1",
       "team_code": "024303f63fc41842e401442000000000TFTSet19",
@@ -92,9 +229,9 @@
       "poll": {
         "question_ko": "19.2b에서 신드라는 몇 티어인가요?",
         "question_original": "How would you rate Syndra in 19.2b?",
-        "status": "open",
+        "status": "closed",
         "closes_at": "2026-12-29T05:46:00+09:00",
-        "total_votes": 297,
+        "total_votes": 699,
         "leading_option": "💀 C티어 이하",
         "leading_tier": "C",
         "reply_id": "2137288918298931320",
@@ -103,26 +240,26 @@
           {
             "label": "🔥 S티어",
             "label_original": "🔥 S Tier",
-            "votes": 21,
-            "pct": 7.1
+            "votes": 49,
+            "pct": 7.0
           },
           {
             "label": "💪 A티어",
             "label_original": "💪 A Tier",
-            "votes": 33,
-            "pct": 11.1
+            "votes": 93,
+            "pct": 13.3
           },
           {
             "label": "🤔 B티어",
             "label_original": "🤔 B Tier",
-            "votes": 98,
-            "pct": 33.0
+            "votes": 234,
+            "pct": 33.5
           },
           {
             "label": "💀 C티어 이하",
             "label_original": "💀 C Tier or below",
-            "votes": 145,
-            "pct": 48.8
+            "votes": 323,
+            "pct": 46.2
           }
         ]
       },
@@ -159,6 +296,58 @@
           "kind": "author_self_reply",
           "text_ko": "📋 팀 코드(Team Code):\n\n024303f63fc41842e401442000000000TFTSet19\n(해석: 타릭, 브라움, 에코, 말자하, 신드라, 가렌, 자크)",
           "text_original": "📋 Team Code:\n\n024303f63fc41842e401442000000000TFTSet19"
+        },
+        {
+          "id": "2137488908942279018",
+          "url": "https://x.com/comtftcom/status/2137488908942279018",
+          "posted_at": "2026-12-28T19:00:43+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "@Saul__Goode 네, 확실히 신드라의 가장 큰 약점 중 하나예요 😂",
+          "text_original": "@Saul__Goode Yeah, that's definitely one of her biggest weaknesses 😂",
+          "reply_to_handle": "Saul__Goode",
+          "reply_to_url": "https://x.com/Saul__Goode/status/2137311556501442785",
+          "reply_to_text_original": "@comtftcom other champs suffer from it too, but her ability cast animation is so long, she gets insta KO'd before it goes off",
+          "reply_to_text_ko": "@comtftcom 다른 챔피언들도 비슷한 문제가 있지만, 신드라는 스킬 시전 애니메이션이 너무 길어서 스킬이 나가기도 전에 순식간에 처치돼요"
+        },
+        {
+          "id": "2137489216372170960",
+          "url": "https://x.com/comtftcom/status/2137489216372170960",
+          "posted_at": "2026-12-28T19:01:56+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "@mileenalol3 핵심은 시원하게 터지는 스킬 한 번이에요 👀",
+          "text_original": "@mileenalol3 It's all about that one big cast 👀",
+          "reply_to_handle": "mileenalol3",
+          "reply_to_url": "https://x.com/mileenalol3/status/2137368617658589568",
+          "reply_to_text_original": "@comtftcom 3 beach pop is enough mana for syndra?",
+          "reply_to_text_ko": "@comtftcom 비치 팝 3이면 신드라 마나가 충분한가요?"
+        },
+        {
+          "id": "2137489948727263615",
+          "url": "https://x.com/comtftcom/status/2137489948727263615",
+          "posted_at": "2026-12-28T19:04:51+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "@johnnytest1990 가끔은 메타에서 벗어난 조합을 만들어 보는 것도 재밌어요 😂",
+          "text_original": "@johnnytest1990 Sometimes it's fun to cook outside the meta 😂",
+          "reply_to_handle": "johnnytest1990",
+          "reply_to_url": "https://x.com/johnnytest1990/status/2137362608701268410",
+          "reply_to_text_original": "@comtftcom ain't no way this is good",
+          "reply_to_text_ko": "@comtftcom 이게 좋을 리가 없는데"
+        },
+        {
+          "id": "2137490346116588007",
+          "url": "https://x.com/comtftcom/status/2137490346116588007",
+          "posted_at": "2026-12-28T19:06:25+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "@xxetamine 형님, 일단 내 말을 한번 들어 봐… 😂",
+          "text_original": "@xxetamine Hear me out, bro… 😂",
+          "reply_to_handle": "xxetamine",
+          "reply_to_url": "https://x.com/xxetamine/status/2137480380605436078",
+          "reply_to_text_original": "@comtftcom https://twitter.com/xxetamine/status/2137480380605436078/photo/1",
+          "reply_to_text_ko": "@comtftcom https://twitter.com/xxetamine/status/2137480380605436078/photo/1"
         }
       ],
       "metrics": {
