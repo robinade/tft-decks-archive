@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:34:14+09:00",
+  "updated_at": "2026-12-31T10:32:14+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -30,16 +30,16 @@
       "content": "EvilKiddoo의 빠른 9레벨 True Damage·재즈 영상 공략 소개 글과 스레드 보드 이미지"
     }
   ],
-  "total_decks": 40,
+  "total_decks": 41,
   "counts": {
-    "entries": 40,
-    "deck_cards": 22,
+    "entries": 41,
+    "deck_cards": 23,
     "patch_notes": 7,
     "notion_guides": 11,
-    "polls": 26,
-    "team_codes": 13,
-    "images": 277,
-    "author_replies": 53
+    "polls": 27,
+    "team_codes": 14,
+    "images": 281,
+    "author_replies": 56
   },
   "terminology": "챔피언·특성·아이템·증강 이름은 data/glossary.json(라이엇 세트 19 클라이언트 데이터 기준 공식 한국어)을 따른다. \"팀 코드(Team Code)\"는 공식 한국어 UI 표기를 확인하지 못해 영문을 병기한다.",
   "notes": [
@@ -48,6 +48,129 @@
     "이미지는 저장소 기준 상대 경로(images/...)다."
   ],
   "decks": [
+    {
+      "id": "comtftcom-2138328852883554389",
+      "source_handle": "comtftcom",
+      "source_name": "ComTFT",
+      "source_type": "deck_card",
+      "title_ko": "도끼 크레센도 올라프 (19.2b)",
+      "title_original": "⚔️ Axe Crescendo Olaf | 19.2b",
+      "patch": "19.2b",
+      "posted_at": "2026-12-31T02:38:21+09:00",
+      "x_url": "https://x.com/comtftcom/status/2138328852883554389",
+      "external_links": [],
+      "summary_ko": "19.2b 기준 실버 증강 '도끼 크레센도'로 올라프를 캐리로 키우는 저비용 리롤 조합(총 비용 99, 물리 피해). 올라프·타릭·애니·카서스·브라움·그레이브즈·요릭·자크로 6 전쟁기계·3 비치 팝·3 펜타킬·2 비전 마법사를 맞춘다. 최종 배치에서 3성 목표는 올라프·카서스·타릭·애니이며, 최전열에 요릭·타릭·애니, 둘째 줄에 자크와 브라움(사이에 비치 팝 칸), 셋째 줄에 그레이브즈, 맨 뒷줄 오른쪽 구석에 카서스·올라프를 둔다. 추천 증강은 실버 도끼 크레센도·판도라의 아이템·화력 집중, 골드 구원의 영혼·초월·휴대용 대장간, 프리즘 남작의 소굴·거대하고 강력한·경품 추첨++이다. 7레벨은 공통 올라프·타릭·애니·카서스·브라움·자크에 요릭(메인) 또는 그레이브즈·그라가스, 8레벨은 공통 올라프·타릭·애니·카서스·그레이브즈·요릭·자크에 브라움(메인) 또는 모데카이저·그라가스를 더한다. 자크 잠금 해제 조건은 7레벨 이상에서 서로 다른 비치 팝 또는 전쟁기계 챔피언 5명이다. 추천 아이템은 올라프·카서스·애니·타릭 4명 기준으로 이미지에 정리돼 있다. 팀 코드(Team Code) 024474303f040b3f644943f442000000TFTSet19는 올라프, 타릭, 애니, 카서스, 브라움, 그레이브즈, 요릭, 자크로 해석된다. 작성자 투표(진행 중, 43표, 2027-01-01 02:39 KST 마감)에서는 C티어 이하가 21표(48.8%)로 1위, B티어 12표(27.9%), A티어 6표(14.0%), S티어 4표(9.3%)다.",
+      "body_ko": "⚔️ 도끼 크레센도 올라프 | 19.2b\n\n이 실버 증강을 무시하지 마세요.\n전쟁기계 6이 뒷받침해 주면 올라프는 괴물 같은 리롤 캐리가 됩니다.\n\n#TFT",
+      "body_original": "⚔️ Axe Crescendo Olaf | 19.2b\n\nDon't sleep on this Silver augment.\nWith 6 Juggernauts backing him up, Olaf becomes a monster reroll carry.\n\n#TFT https://twitter.com/comtftcom/status/2138328852883554389/photo/1",
+      "team_code": "024474303f040b3f644943f442000000TFTSet19",
+      "team_code_units_ko": [
+        "올라프",
+        "타릭",
+        "애니",
+        "카서스",
+        "브라움",
+        "그레이브즈",
+        "요릭",
+        "자크"
+      ],
+      "champions_ko": [
+        "올라프",
+        "타릭",
+        "애니",
+        "카서스",
+        "브라움",
+        "그레이브즈",
+        "요릭",
+        "자크"
+      ],
+      "traits_ko": [
+        "전쟁기계",
+        "비치 팝",
+        "펜타킬",
+        "비전 마법사"
+      ],
+      "poll": {
+        "question_ko": "이 조합은 몇 티어라고 보시나요?",
+        "question_original": "What tier would you put this comp in?",
+        "status": "open",
+        "closes_at": "2027-01-01T02:39:00+09:00",
+        "total_votes": 43,
+        "leading_option": "📉 C티어 이하",
+        "leading_tier": "C",
+        "reply_id": "2138329154298708357",
+        "reply_url": "https://x.com/comtftcom/status/2138329154298708357",
+        "options": [
+          {
+            "label": "🔥 S티어",
+            "label_original": "🔥 S Tier",
+            "votes": 4,
+            "pct": 9.3
+          },
+          {
+            "label": "💪 A티어",
+            "label_original": "💪 A Tier",
+            "votes": 6,
+            "pct": 14.0
+          },
+          {
+            "label": "👍 B티어",
+            "label_original": "👍 B Tier",
+            "votes": 12,
+            "pct": 27.9
+          },
+          {
+            "label": "📉 C티어 이하",
+            "label_original": "📉 C Tier or below",
+            "votes": 21,
+            "pct": 48.8
+          }
+        ]
+      },
+      "tier": "C",
+      "images": [
+        {
+          "path": "images/x_comtftcom_2138328852883554389_1_HazeW13WgAAQaZD.jpg",
+          "caption_ko": "표지: 도끼 크레센도 올라프 (19.2b, 저비용 리롤) / 6 전쟁기계·3 비치 팝·3 펜타킬·2 비전 마법사 / 올라프·타릭·애니·카서스·브라움·그레이브즈·요릭·자크(잠금)",
+          "original_url": "https://pbs.twimg.com/media/HazeW13WgAAQaZD.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2138328852883554389_2_HazeW1-WMAAQLy3.jpg",
+          "caption_ko": "최종 배치와 추천 증강: 총 비용 99, 물리 피해 / 최전열 요릭·3성 타릭·3성 애니, 둘째 줄 자크·(비치 팝 칸)·브라움, 셋째 줄 그레이브즈, 맨 뒷줄 오른쪽 3성 카서스·3성 올라프 / 실버 도끼 크레센도·판도라의 아이템·화력 집중 / 골드 구원의 영혼·초월·휴대용 대장간 / 프리즘 남작의 소굴·거대하고 강력한·경품 추첨++",
+          "original_url": "https://pbs.twimg.com/media/HazeW1-WMAAQLy3.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2138328852883554389_3_HazeW2FWEAAjF7k.jpg",
+          "caption_ko": "레벨별 조합과 잠금 해제 조건: 7레벨(공통 올라프·타릭·애니·카서스·브라움·자크 + 요릭 메인 또는 그레이브즈 / 그라가스 대체), 8레벨(공통 올라프·타릭·애니·카서스·그레이브즈·요릭·자크 + 브라움 메인 또는 모데카이저 / 그라가스 대체) / 잠금 해제: 자크(7레벨 이상, 서로 다른 비치 팝 또는 전쟁기계 챔피언 5명)",
+          "original_url": "https://pbs.twimg.com/media/HazeW2FWEAAjF7k.jpg"
+        },
+        {
+          "path": "images/x_comtftcom_2138328852883554389_4_HazeW2CWIAAhieJ.jpg",
+          "caption_ko": "추천 아이템: 올라프·카서스·애니·타릭별 핵심·유동·유물 아이템과 조합 아이템 개수 (아이템은 이미지 아이콘으로만 표기)",
+          "original_url": "https://pbs.twimg.com/media/HazeW2CWIAAhieJ.jpg"
+        }
+      ],
+      "guide_sections_ko": [],
+      "author_replies": [
+        {
+          "id": "2138329349120270402",
+          "url": "https://x.com/comtftcom/status/2138329349120270402",
+          "posted_at": "2026-12-31T02:40:19+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_self_reply",
+          "text_ko": "📋 팀 코드(Team Code):\n\n024474303f040b3f644943f442000000TFTSet19\n(해석: 올라프, 타릭, 애니, 카서스, 브라움, 그레이브즈, 요릭, 자크)",
+          "text_original": "📋 Team Code:\n\n024474303f040b3f644943f442000000TFTSet19"
+        }
+      ],
+      "metrics": {
+        "likes": 88,
+        "reposts": 5,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 42
+      },
+      "language_original": "en",
+      "set": "TFTSet19"
+    },
     {
       "id": "comtftcom-2137970674530697393",
       "source_handle": "comtftcom",
@@ -59,7 +182,7 @@
       "posted_at": "2026-12-30T02:55:05+09:00",
       "x_url": "https://x.com/comtftcom/status/2137970674530697393",
       "external_links": [],
-      "summary_ko": "19.2b 기준 '2 재즈 블라디미르' 9레벨 고가치 조합(총 비용 114, 마법 피해). 잭스·바드·크산테·멜·쓰레쉬·누누와 윌럼프·바이·블라디미르·스미치로 1 디스코·2 EDM·2 비전 마법사·2 경호대·2 클래식·2 프론트맨·2 재즈·2 전쟁기계·2 신속타격대·1 HEARTSTEEL·1 R&B 특성을 맞춘다. 최전열 왼쪽부터 3성 쓰레쉬·바이·누누와 윌럼프·크산테를 배치하고, 둘째 줄 왼쪽에 잭스, 셋째 줄 왼쪽에 스미치와 메인 캐리 블라디미르, 후열에 바드·멜을 둔다. 추천 증강은 실버 후반 전문가·치트 코드·판도라의 아이템, 골드 구원의 영혼·극대화 빌드·치트 코드 II, 프리즘 레벨 업!·피라미드 사기·판도라의 아이템 III이다. 9레벨에서는 공통 8기물에 스미치를 더하는 것이 메인이며 진이나 세나로 대체할 수 있다. 잠금 해제 조건은 쓰레쉬(클래식으로 적 275초 동안 매료 상태로 만들기), 블라디미르(8레벨 이상, 전장 전방 가로 2열에 챔피언 1명만 배치), 스미치(9레벨 이상, 고유 특성이 아닌 특성 9개 이상 활성화)이다. 작성자 답글의 스미치 잠금 해제 안내는 누누와 윌럼프 → 갈리오이다. 블라디미르 추천 아이템은 쇼진의 창 2개·보석 건틀릿, 바드는 모렐로노미콘·공허의 지팡이·쇼진의 창, 스미치는 피바라기·스테락의 도전·전쟁기계 상징, 쓰레쉬는 정령의 형상·가고일 돌갑옷·크라운가드이다. 팀 코드(Team Code) 024073f441141943241e43843a42a000TFTSet19는 잭스, 바드, 크산테, 멜, 쓰레쉬, 누누와 윌럼프, 바이, 블라디미르, 스미치로 해석된다. 작성자 투표(진행 중, 100표, 2026-12-31 02:55 KST 마감)에서는 S티어가 40표(40.0%)로 1위, A티어가 26표(26.0%)로 2위이며 B티어 19표(19.0%), C티어 이하 15표(15.0%)다.",
+      "summary_ko": "19.2b 기준 '2 재즈 블라디미르' 9레벨 고가치 조합(총 비용 114, 마법 피해). 잭스·바드·크산테·멜·쓰레쉬·누누와 윌럼프·바이·블라디미르·스미치로 1 디스코·2 EDM·2 비전 마법사·2 경호대·2 클래식·2 프론트맨·2 재즈·2 전쟁기계·2 신속타격대·1 HEARTSTEEL·1 R&B 특성을 맞춘다. 최전열 왼쪽부터 3성 쓰레쉬·바이·누누와 윌럼프·크산테를 배치하고, 둘째 줄 왼쪽에 잭스, 셋째 줄 왼쪽에 스미치와 메인 캐리 블라디미르, 후열에 바드·멜을 둔다. 추천 증강은 실버 후반 전문가·치트 코드·판도라의 아이템, 골드 구원의 영혼·극대화 빌드·치트 코드 II, 프리즘 레벨 업!·피라미드 사기·판도라의 아이템 III이다. 9레벨에서는 공통 8기물에 스미치를 더하는 것이 메인이며 진이나 세나로 대체할 수 있다. 잠금 해제 조건은 쓰레쉬(클래식으로 적 275초 동안 매료 상태로 만들기), 블라디미르(8레벨 이상, 전장 전방 가로 2열에 챔피언 1명만 배치), 스미치(9레벨 이상, 고유 특성이 아닌 특성 9개 이상 활성화)이다. 작성자 답글의 스미치 잠금 해제 안내는 누누와 윌럼프 → 갈리오이다. 블라디미르 추천 아이템은 쇼진의 창 2개·보석 건틀릿, 바드는 모렐로노미콘·공허의 지팡이·쇼진의 창, 스미치는 피바라기·스테락의 도전·전쟁기계 상징, 쓰레쉬는 정령의 형상·가고일 돌갑옷·크라운가드이다. 팀 코드(Team Code) 024073f441141943241e43843a42a000TFTSet19는 잭스, 바드, 크산테, 멜, 쓰레쉬, 누누와 윌럼프, 바이, 블라디미르, 스미치로 해석된다. 작성자 투표(마감, 184표, 2026-12-31 02:55 KST 종료) 결과 S티어가 81표(44.0%)로 1위, A티어 49표(26.6%), B티어 30표(16.3%), C티어 이하 24표(13.0%)다.",
       "body_ko": "🩸 재즈 블라디미르 조합 가이드 | 19.2b\n\n재즈를 다른 방식으로 플레이하고 싶나요?\n이 후반 고가치 조합은 블라디미르가 메인 캐리입니다. 🎷\n\n#TFT",
       "body_original": "🩸 JAZZ VLADIMIR COMP GUIDE | 19.2b\n\nLooking for a different way to play Jazz?\nThis high-value late-game comp features Vladimir as the main carry. 🎷\n\n#TFT https://twitter.com/comtftcom/status/2137970674530697393/photo/1",
       "team_code": "024073f441141943241e43843a42a000TFTSet19",
@@ -101,9 +224,9 @@
       "poll": {
         "question_ko": "이 조합을 어떻게 평가하시겠어요?",
         "question_original": "How would you rate this comp?",
-        "status": "open",
+        "status": "closed",
         "closes_at": "2026-12-31T02:55:00+09:00",
-        "total_votes": 100,
+        "total_votes": 184,
         "leading_option": "🔥 S티어",
         "leading_tier": "S",
         "reply_id": "2137970838007885983",
@@ -112,26 +235,26 @@
           {
             "label": "🔥 S티어",
             "label_original": "🔥 S Tier",
-            "votes": 40,
-            "pct": 40.0
+            "votes": 81,
+            "pct": 44.0
           },
           {
             "label": "💪 A티어",
             "label_original": "💪 A Tier",
-            "votes": 26,
-            "pct": 26.0
+            "votes": 49,
+            "pct": 26.6
           },
           {
             "label": "🤔 B티어",
             "label_original": "🤔 B Tier",
-            "votes": 19,
-            "pct": 19.0
+            "votes": 30,
+            "pct": 16.3
           },
           {
             "label": "💀 C티어 이하",
             "label_original": "💀 C Tier or below",
-            "votes": 15,
-            "pct": 15.0
+            "votes": 24,
+            "pct": 13.0
           }
         ]
       },
@@ -177,14 +300,40 @@
           "kind": "author_self_reply",
           "text_ko": "스미치 잠금 해제:\n\n누누와 윌럼프 → 갈리오",
           "text_original": "Smeech Unlock:\n\nNunu → Galio"
+        },
+        {
+          "id": "2138310256883302827",
+          "url": "https://x.com/comtftcom/status/2138310256883302827",
+          "posted_at": "2026-12-31T01:24:27+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "@_Azumashi_ 좋은 제안 감사합니다!🙌",
+          "text_original": "@_Azumashi_ Great suggestion, thanks!🙌",
+          "reply_to_handle": "_Azumashi_",
+          "reply_to_url": "https://x.com/_Azumashi_/status/2138145298429968695",
+          "reply_to_text_original": "@comtftcom If you wait for Vi to drop in order to unlock Smeech it's usually too late already.\n\nEasier to sack 1 round and do something like 2x Slayer/2x Jugg or w/e u can get your hands on as soon as you get to 9.\nThis is 8 traits with 7 units so you can throw in any 2 matching units. https://twitter.com/_Azumashi_/status/2138145298429968695/photo/1",
+          "reply_to_text_ko": "@comtftcom 스미치 잠금 해제를 위해 바이가 나올 때까지 기다리면 보통 이미 늦어요.\n\n9레벨이 되자마자 한 라운드 내주더라도 학살자 2·전쟁기계 2처럼 손에 들어오는 대로 맞추는 게 더 쉬워요.\n이 조합은 7기물로 특성 8개가 켜지니까, 짝이 맞는 챔피언 2명을 아무나 넣으면 돼요. https://twitter.com/_Azumashi_/status/2138145298429968695/photo/1"
+        },
+        {
+          "id": "2138310743774708030",
+          "url": "https://x.com/comtftcom/status/2138310743774708030",
+          "posted_at": "2026-12-31T01:26:23+09:00",
+          "author_handle": "comtftcom",
+          "kind": "author_answer_to_comment",
+          "text_ko": "@CobaltCrest 맞아요! 바드 덕분에 블라디미르 스택이 엄청 빨리 쌓여요 🙌",
+          "text_original": "@CobaltCrest Exactly! Bard makes Vlad stack so fast 🙌",
+          "reply_to_handle": "CobaltCrest",
+          "reply_to_url": "https://x.com/CobaltCrest/status/2138029790430892209",
+          "reply_to_text_original": "@comtftcom You probably need to play classical from 2-1 with this one too for the thresh unlock right? Istg unlocking that unit is so ass",
+          "reply_to_text_ko": "@comtftcom 이 조합도 쓰레쉬 잠금 해제하려면 2-1부터 클래식을 해야 하는 거죠? 진짜 그 챔피언 잠금 해제하는 거 너무 힘들어요"
         }
       ],
       "metrics": {
-        "likes": 137,
-        "reposts": 9,
-        "replies": 4,
-        "quotes": 0,
-        "bookmarks": 79
+        "likes": 258,
+        "reposts": 14,
+        "replies": 5,
+        "quotes": 1,
+        "bookmarks": 190
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -317,11 +466,11 @@
         }
       ],
       "metrics": {
-        "likes": 91,
-        "reposts": 3,
+        "likes": 256,
+        "reposts": 8,
         "replies": 3,
-        "quotes": 0,
-        "bookmarks": 30
+        "quotes": 1,
+        "bookmarks": 138
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -492,11 +641,11 @@
         }
       ],
       "metrics": {
-        "likes": 287,
-        "reposts": 8,
-        "replies": 3,
-        "quotes": 0,
-        "bookmarks": 220
+        "likes": 679,
+        "reposts": 27,
+        "replies": 9,
+        "quotes": 4,
+        "bookmarks": 603
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -1089,11 +1238,11 @@
       "guide_sections_ko": [],
       "author_replies": [],
       "metrics": {
-        "likes": 112,
+        "likes": 120,
         "reposts": 6,
         "replies": 1,
         "quotes": 0,
-        "bookmarks": 41
+        "bookmarks": 48
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -1222,11 +1371,11 @@
         }
       ],
       "metrics": {
-        "likes": 191,
-        "reposts": 9,
+        "likes": 193,
+        "reposts": 10,
         "replies": 3,
         "quotes": 0,
-        "bookmarks": 91
+        "bookmarks": 95
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -4722,11 +4871,11 @@
         }
       ],
       "metrics": {
-        "likes": 452,
-        "reposts": 20,
+        "likes": 487,
+        "reposts": 21,
         "replies": 3,
         "quotes": 2,
-        "bookmarks": 296
+        "bookmarks": 307
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -4799,11 +4948,11 @@
       "guide_sections_ko": [],
       "author_replies": [],
       "metrics": {
-        "likes": 32,
+        "likes": 62,
         "reposts": 5,
-        "replies": 1,
+        "replies": 2,
         "quotes": 0,
-        "bookmarks": 25
+        "bookmarks": 44
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -4965,11 +5114,11 @@
         }
       ],
       "metrics": {
-        "likes": 463,
-        "reposts": 23,
+        "likes": 487,
+        "reposts": 26,
         "replies": 5,
         "quotes": 3,
-        "bookmarks": 321
+        "bookmarks": 329
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -5161,11 +5310,11 @@
         }
       ],
       "metrics": {
-        "likes": 608,
-        "reposts": 24,
+        "likes": 642,
+        "reposts": 25,
         "replies": 6,
         "quotes": 2,
-        "bookmarks": 493
+        "bookmarks": 499
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -10209,11 +10358,11 @@
         }
       ],
       "metrics": {
-        "likes": 133,
+        "likes": 132,
         "reposts": 6,
         "replies": 2,
         "quotes": 1,
-        "bookmarks": 68
+        "bookmarks": 69
       },
       "language_original": "en",
       "set": "TFTSet19"
