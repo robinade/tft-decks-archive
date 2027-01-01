@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:32:14+09:00",
+  "updated_at": "2027-01-01T10:27:02+09:00",
   "set_name": "세트 19: 프리즘 투어",
   "patches": [
     "세트 19",
@@ -92,9 +92,9 @@
       "poll": {
         "question_ko": "이 조합은 몇 티어라고 보시나요?",
         "question_original": "What tier would you put this comp in?",
-        "status": "open",
+        "status": "closed",
         "closes_at": "2027-01-01T02:39:00+09:00",
-        "total_votes": 43,
+        "total_votes": 88,
         "leading_option": "📉 C티어 이하",
         "leading_tier": "C",
         "reply_id": "2138329154298708357",
@@ -103,26 +103,26 @@
           {
             "label": "🔥 S티어",
             "label_original": "🔥 S Tier",
-            "votes": 4,
-            "pct": 9.3
+            "votes": 7,
+            "pct": 8.0
           },
           {
             "label": "💪 A티어",
             "label_original": "💪 A Tier",
-            "votes": 6,
-            "pct": 14.0
+            "votes": 15,
+            "pct": 17.0
           },
           {
             "label": "👍 B티어",
             "label_original": "👍 B Tier",
-            "votes": 12,
-            "pct": 27.9
+            "votes": 29,
+            "pct": 33.0
           },
           {
             "label": "📉 C티어 이하",
             "label_original": "📉 C Tier or below",
-            "votes": 21,
-            "pct": 48.8
+            "votes": 37,
+            "pct": 42.0
           }
         ]
       },
@@ -162,11 +162,11 @@
         }
       ],
       "metrics": {
-        "likes": 88,
+        "likes": 140,
         "reposts": 5,
         "replies": 2,
-        "quotes": 0,
-        "bookmarks": 42
+        "quotes": 1,
+        "bookmarks": 74
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -329,11 +329,11 @@
         }
       ],
       "metrics": {
-        "likes": 258,
+        "likes": 261,
         "reposts": 14,
         "replies": 5,
         "quotes": 1,
-        "bookmarks": 190
+        "bookmarks": 194
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -466,11 +466,11 @@
         }
       ],
       "metrics": {
-        "likes": 256,
-        "reposts": 8,
+        "likes": 257,
+        "reposts": 9,
         "replies": 3,
         "quotes": 1,
-        "bookmarks": 138
+        "bookmarks": 137
       },
       "language_original": "en",
       "set": "TFTSet19"
@@ -643,9 +643,9 @@
       "metrics": {
         "likes": 679,
         "reposts": 27,
-        "replies": 9,
+        "replies": 8,
         "quotes": 4,
-        "bookmarks": 603
+        "bookmarks": 597
       },
       "language_original": "en",
       "set": "TFTSet19"
